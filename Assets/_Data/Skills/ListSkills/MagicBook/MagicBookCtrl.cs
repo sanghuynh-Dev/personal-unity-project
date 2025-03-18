@@ -1,0 +1,21 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class MagicBookCtrl : SkillCtrlAbstract
+{
+    [SerializeField] protected DamageSender damageSender;
+    public DamageSender DamageSender => damageSender;
+   
+    protected override void LoadComponent()
+    {
+        base.LoadComponent();
+        this.LoadDamageSender();
+    }
+    protected virtual void LoadDamageSender()
+    {
+        if (this.damageSender != null) return;
+        this.damageSender = transform.GetComponentInChildren<DamageSender>();
+        Debug.Log(transform.name + ": LoadDamageSender", gameObject);
+    }
+}

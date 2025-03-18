@@ -1,0 +1,67 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class GameManager : MonoBehaviourCtrl
+{
+    protected static GameManager instance; 
+    public static GameManager Instance => instance;
+
+    [SerializeField] protected Level level;
+    public Level Level => level;
+    [SerializeField] protected SkillCtrl skillCtrl;
+    public SkillCtrl SkillCtrl => skillCtrl;
+    [SerializeField] protected ListTarget listTarget;
+    public ListTarget ListTarget => listTarget;
+
+    [SerializeField] protected TimerCtrl timerCtrl;
+    public TimerCtrl TimerCtrl => timerCtrl;
+
+    [SerializeField] protected bool isShow;
+    public bool IsShow => isShow;
+    protected override void Awake()
+    {
+        base.Awake();
+        if(GameManager.instance != null) Debug.Log("only one singleton");
+        GameManager.instance = this;
+    }
+
+    protected override void LoadComponent()
+    {
+        base.LoadComponent();
+        this.LoadLevel();
+        this.LoadSkillCtrl();
+        this.LoadListTarget();
+        this.LoadTimerCtrl();
+    }
+    protected virtual void LoadTimerCtrl()
+    {
+        if (this.timerCtrl != null) return;
+        this.timerCtrl = transform.GetComponentInChildren<TimerCtrl>();
+        Debug.Log(transform.name + ": LoadTimerCtrl", gameObject);
+    }
+    protected virtual void LoadSkillCtrl()
+    {
+        if (this.skillCtrl != null) return;
+        this.skillCtrl = transform.GetComponentInChildren<SkillCtrl>();
+        Debug.Log(transform.name + ": LoadSkillCtrl", gameObject);
+    }
+    protected virtual void LoadLevel()
+    {
+        if (this.level != null) return;
+        this.level = transform.GetComponentInChildren<Level>();
+        Debug.Log(transform.name + ": LoadLevel", gameObject);
+    }
+    protected virtual void LoadListTarget()
+    {
+        if (this.listTarget != null) return;
+        this.listTarget = transform.GetComponentInChildren<ListTarget>();
+        Debug.Log(transform.name + ": LoadListTarget", gameObject);
+    }
+
+    public virtual bool CheckIsShowDetailedInfo()
+    {
+        if (this.isShow == true) return true;
+        return false;
+    }
+}
