@@ -2,13 +2,21 @@ using System.Collections;
 using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class ModelSkillCtrl : MonoBehaviourCtrl
 {
     [SerializeField] protected TextMeshProUGUI textMeshProUGUI;
     public TextMeshProUGUI TextMeshProUGUI => textMeshProUGUI;
-    [SerializeField] protected SpriteRenderer spriteRenderer;
-    public SpriteRenderer Sprite => spriteRenderer;
+    [SerializeField] protected Image image;
+    public Image Image => image;
+
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        this.LoadTextMeshProUGUI();
+        this.LoadSpriteRenderer();
+    }
 
     protected override void LoadComponent()
     {
@@ -25,8 +33,8 @@ public class ModelSkillCtrl : MonoBehaviourCtrl
 
     protected virtual void LoadSpriteRenderer()
     {
-        if (this.spriteRenderer != null) return;
-        this.spriteRenderer = transform.Find("Model").GetComponent<SpriteRenderer>();
+        if (this.image != null) return;
+        this.image = transform.Find("Model").GetComponent<Image>();
         Debug.Log(transform.name + ": LoadSpriteRenderer", gameObject);
     }
 
@@ -37,7 +45,7 @@ public class ModelSkillCtrl : MonoBehaviourCtrl
         Sprite sprite = skillInfo.sprite;
   
         this.textMeshProUGUI.SetText("Lv" + number);
-        this.spriteRenderer.sprite = sprite;
+        this.image.sprite = sprite;
     }
 
   

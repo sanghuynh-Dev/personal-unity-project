@@ -63,6 +63,6 @@ public class EnemyDamageReceiver : DamageReceiver
     public override void Deduct(float deduct)
     {
         base.Deduct(deduct);
-        Debug.LogWarning(transform.name);
+        //Debug.LogWarning(transform.name);
     }
 }
