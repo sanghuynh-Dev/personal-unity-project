@@ -12,6 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ce828260919ecb141804ccef77b59e8f, type: 3}
   m_Name: Enemy_1
   m_EditorClassIdentifier: 
+  avatar: {fileID: 0}
   nameObj: ShootableObject
   typeCode: 1
   maxHp: 20
@@ -21,5 +22,9 @@ MonoBehaviour:
   dropList:
   - itemSo: {fileID: 11400000, guid: acc50e813c929a04d9d4de36ef03fe1d, type: 2}
     dropRate: 100000
+    minDrop: 0
+    maxDrop: 0
+  - itemSo: {fileID: 11400000, guid: d796a2075ba01604683e9216c39b2ded, type: 2}
+    dropRate: 30000
     minDrop: 0
     maxDrop: 0

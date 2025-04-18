@@ -21,9 +21,9 @@ public class Pickup : MonoBehaviourCtrl
     protected void OnTriggerEnter(Collider other)
     {
         Debug.Log("Touch");
-        ExperiencePoint EXPpoint = other.GetComponent<ExperiencePoint>();
-        if (EXPpoint == null) return;
-        EXPpoint.EXPAdd();
+        EventItemPickUp eventItem = other.GetComponent<EventItemPickUp>();
+        if (eventItem == null) return;
+        eventItem.EventPickUp();
     }
 
     public virtual void IncreasePickUpZone(float bonus)

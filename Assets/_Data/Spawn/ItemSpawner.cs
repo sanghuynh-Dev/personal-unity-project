@@ -1,4 +1,3 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -6,6 +5,9 @@ public class ItemSpawner : Spawner
 {
     protected static ItemSpawner instance;
     public static ItemSpawner Instance => instance;
+
+    [SerializeField] protected List<Transform> itemSoCtrl;
+    public List<Transform> ItemSoCtrl => itemSoCtrl;
 
     public int gameDropRate = 1;
     protected override void Awake()
@@ -19,7 +21,7 @@ public class ItemSpawner : Spawner
     {
         List<ItemDropRate> dropItems = new List<ItemDropRate>();
 
-        if (DropList.Count > 1) return dropItems;
+        if (DropList.Count < 1) return dropItems;
 
         dropItems = this.DropItems(DropList);
         foreach(ItemDropRate item in dropItems)
@@ -68,5 +70,10 @@ public class ItemSpawner : Spawner
             }
         }
         return droppedItems;
+    }
+
+    public virtual void GetItemSo(Transform item)
+    {
+        this.itemSoCtrl.Add(item);
     }
 }
