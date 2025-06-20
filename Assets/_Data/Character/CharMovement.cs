@@ -4,7 +4,7 @@ using UnityEngine;
 
 public class CharMovement : MonoBehaviourCtrl
 {
-
+    [SerializeField] protected Rigidbody2D rb;
     [SerializeField] protected float speed = 4f;
 
     protected virtual void FixedUpdate()
@@ -14,13 +14,13 @@ public class CharMovement : MonoBehaviourCtrl
 
     protected virtual void SetVector()
     {
-        Vector3 vector = InputManager.Instance.Vector;
-        if (vector.x != 0 || vector.y != 0) this.CharMove(vector);
+        Vector2 vector = InputManager.Instance.Vector;
+        if (vector != Vector2.zero) this.CharMove(vector);
+        else rb.velocity = Vector3.zero;
     }
-    protected virtual void CharMove(Vector3 vector)
+    protected virtual void CharMove(Vector2 vector)
     {
-        Vector3 currentPos = new Vector3(vector.x, vector.y,0).normalized * this.speed * Time.fixedDeltaTime;
-        transform.parent.position += currentPos;
+        rb.velocity = vector.normalized * speed;
     }
 
     public virtual void IncreaseSpeed(float bonusSpeed)

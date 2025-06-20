@@ -7,9 +7,9 @@ public class JadeSatffDamageSender : DamageSender
     [SerializeField] protected JadeStaffCtrl jadeStaffCtrl;
     public JadeStaffCtrl JadeStaffCtrl => jadeStaffCtrl;
     public float calculator;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadJadeStaffCtrl();
     }
     protected virtual void LoadJadeStaffCtrl()

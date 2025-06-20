@@ -7,9 +7,9 @@ public class EnemyAbstractCtrl : MonoBehaviourCtrl
     [SerializeField] protected EnemyCtrl enemyCtrl;
     public EnemyCtrl EnemyCtrl => enemyCtrl;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadEnemyCtrl();
     }
 

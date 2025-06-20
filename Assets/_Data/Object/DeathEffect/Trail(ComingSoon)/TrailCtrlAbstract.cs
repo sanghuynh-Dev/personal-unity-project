@@ -7,9 +7,9 @@ public class TrailCtrlAbstract : MonoBehaviourCtrl
     [SerializeField] protected TrailCtrl trailCtrl;
     public TrailCtrl TrailCtrl => trailCtrl;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadTrailCtrl();
     }
 

@@ -24,9 +24,9 @@ public class JadeStaff : Skill_IndexCtrl
         }
     }
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         //this.LoadEndPoint();
     }
     protected virtual void TimeDuration()

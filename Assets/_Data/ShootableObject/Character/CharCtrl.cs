@@ -1,12 +1,16 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
-public class CharCtrl : ShootableObjectCtrl
+public class CharCtrl : MonoBehaviourCtrl
 {
     protected static CharCtrl instance;
     public static CharCtrl Instance => instance;
-    [Header("CharCtrl")]
+    [SerializeField] protected CharacterDataSO characterDataSO;
+    public CharacterDataSO CharacterDataSO => characterDataSO;
+    [SerializeField] protected DamageReceiver damageReceiver;
+    public DamageReceiver DamageReceiver => damageReceiver;
     [SerializeField] protected CharMovement charMovement;
     public CharMovement CharMovement => charMovement;
     [SerializeField] protected Pickup pickup;
@@ -19,12 +23,28 @@ public class CharCtrl : ShootableObjectCtrl
         if (CharCtrl.instance != null) Debug.Log("only one singleton");
         CharCtrl.instance = this;
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCharMovement();
         this.LoadPickup();
+        this.LoadCharacterDataSO();
+        this.LoadDamageReceiver();
         this.LoadDamageCalculation();
+    }
+    protected virtual void LoadCharacterDataSO()
+    {
+        if (this.characterDataSO != null) return;
+        //var allCharacters = Resources.LoadAll<CharacterDataSO>("ShootableObject/Character").Where(c => c.TypeCode == "Character" && c.isUnlocked).ToList();
+        string resPath = "ShootableObject/CharacterData" + "/" + transform.name;
+        this.characterDataSO = Resources.Load<CharacterDataSO>(resPath);
+        Debug.Log(transform.name + ": LoadCharacterDataSO", gameObject);
+    }
+    protected virtual void LoadDamageReceiver()
+    {
+        if (this.damageReceiver != null) return;
+        this.damageReceiver = transform.GetComponentInChildren<DamageReceiver>();
+        Debug.Log(transform.name + ": LoadDamageReceiver", gameObject);
     }
     protected virtual void LoadDamageCalculation()
     {
@@ -45,10 +65,10 @@ public class CharCtrl : ShootableObjectCtrl
         Debug.Log(transform.name + "LoadCharMovement", gameObject);
     }
 
-    protected override string GetObjectByString()
-    {
-        return TypeCode.Character.ToString();
-    }
+    //protected override string GetObjectByString()
+    //{
+    //    return TypeCode.Character.ToString();
+    //}
 
     
 }

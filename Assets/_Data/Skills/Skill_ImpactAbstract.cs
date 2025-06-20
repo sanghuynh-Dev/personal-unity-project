@@ -5,9 +5,9 @@ public abstract class Skill_ImpactAbstract : MonoBehaviourCtrl
 {
     [SerializeField] protected MagicBookCtrl magicBookCtrl;
     public MagicBookCtrl MagicBookCtrl => magicBookCtrl;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadMagicBookCtrl();
     }
     protected virtual void LoadMagicBookCtrl()

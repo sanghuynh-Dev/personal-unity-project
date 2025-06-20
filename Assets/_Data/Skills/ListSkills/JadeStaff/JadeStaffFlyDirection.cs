@@ -34,9 +34,9 @@ public class JadeStaffFlyDirection : MonoBehaviourCtrl
         this.MovingPhase2();
     }
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadJadeStaffCtrl();
         this.LoadPlayer();
     }

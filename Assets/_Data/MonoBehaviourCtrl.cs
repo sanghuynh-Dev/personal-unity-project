@@ -6,22 +6,30 @@ public class MonoBehaviourCtrl : MonoBehaviour
 {
    protected virtual void Awake()
     {
-        this.LoadComponent();
+        //this.LoadComponents();
     }
    protected virtual void Reset()
     {
-        this.LoadComponent();
+        this.LoadComponents();
     }
-   protected virtual void LoadComponent()
+   protected virtual void LoadComponents()
+    {
+
+    }
+    protected virtual void AddOnClickEvent()
     {
 
     }
     protected virtual void Start()
     {
-
+        this.LoadComponents();
     }
     protected virtual void OnEnable()
     {
        
+    }
+    protected virtual void OnDisable()
+    {
+
     }
 }

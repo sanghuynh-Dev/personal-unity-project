@@ -15,9 +15,9 @@ public abstract class Skill_IndexCtrl : MonoBehaviourCtrl
     [SerializeField] protected float countDownSkill = 6f;
     [SerializeField] protected float timer = 0;
     [SerializeField] protected bool isReady;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSkillSo();
     }
     protected virtual void LoadSkillSo()
@@ -31,6 +31,11 @@ public abstract class Skill_IndexCtrl : MonoBehaviourCtrl
     public virtual bool IsMaxLevel()
     {
         return this.levelCurrent >= this.levelMax;
+    }
+
+    public virtual void SkillLevelUp()
+    {
+        this.levelCurrent++;
     }
     public virtual void SetLevel(int levelCurrent)
     {

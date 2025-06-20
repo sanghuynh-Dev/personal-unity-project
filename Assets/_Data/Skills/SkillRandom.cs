@@ -15,9 +15,9 @@ public class SkillRandom : MonoBehaviourCtrl
 
     [SerializeField] protected int limitSkill = 4;
     [SerializeField] protected int countSkill = 0;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadUIButtonSkillSpawner();
         this.LoadUIButtomKey();
 

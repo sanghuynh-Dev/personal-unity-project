@@ -7,9 +7,9 @@ public class BulletAbstractCtrl : MonoBehaviourCtrl
     [SerializeField] protected BulletCtrl bulletCtrl;
     public BulletCtrl BulletCtrl => bulletCtrl;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadBulletCtrl();
     }
 

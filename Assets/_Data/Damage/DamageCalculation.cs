@@ -8,9 +8,9 @@ public class DamageCalculation : MonoBehaviourCtrl
     [SerializeField] protected float damageFromChar;
     [SerializeField] protected CharCtrl charCtrl;
     public CharCtrl CharCtrl => charCtrl;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCharCtrl();
     }
     protected virtual void LoadCharCtrl()
@@ -27,7 +27,7 @@ public class DamageCalculation : MonoBehaviourCtrl
     }
     protected virtual float GetDamageFromChar()
     {
-        return this.charCtrl.ShootableObjectSO.damage;
+        return this.charCtrl.CharacterDataSO.damage;
     }
     public virtual void GetDamageFromUpGradeIndexBasic(float damageBonus)
     {

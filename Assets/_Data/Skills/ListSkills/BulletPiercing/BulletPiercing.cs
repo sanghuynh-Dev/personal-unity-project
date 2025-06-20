@@ -8,6 +8,11 @@ public class BulletPiercing : Skill_IndexCtrl
     [SerializeField] protected float radius = 1f;
     [SerializeField] protected float bullet;
 
+    protected override void Start()
+    {
+        base.Start();
+        gameObject.SetActive(false);
+    }
     protected virtual void Update()
     {
         this.TimeDuration();

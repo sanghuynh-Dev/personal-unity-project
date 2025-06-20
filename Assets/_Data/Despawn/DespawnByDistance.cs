@@ -9,9 +9,9 @@ public class DespawnByDistance : Despawn
     [SerializeField] protected float distance = 0f;
     [SerializeField] protected float disLimit = 70f;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCam();
     }
     protected virtual void LoadCam()

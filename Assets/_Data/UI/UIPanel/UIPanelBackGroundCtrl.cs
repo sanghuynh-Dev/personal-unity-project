@@ -5,9 +5,9 @@ using UnityEngine;
 public class UIPanelBackGroundCtrl : MonoBehaviourCtrl
 {
     [SerializeField] protected RectTransform objBackGround; 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadObjBackGround();
     }
     protected virtual void LoadObjBackGround()

@@ -7,9 +7,9 @@ public abstract class FlipObj : MonoBehaviourCtrl
     [SerializeField] protected SpriteRenderer spriteRenderer;
     public SpriteRenderer SpriteRenderer => spriteRenderer;
     
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSpriteRenderer();
     }
     protected virtual void FixedUpdate()

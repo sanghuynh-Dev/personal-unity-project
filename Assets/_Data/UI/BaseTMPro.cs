@@ -8,9 +8,9 @@ public class BaseTMPro : MonoBehaviourCtrl
     [SerializeField] protected TextMeshProUGUI textMeshProUGUI;
     public TextMeshProUGUI TextMeshProUGUI => textMeshProUGUI;
    
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadTextMeshProUGUI();
     }
     protected virtual void LoadTextMeshProUGUI()

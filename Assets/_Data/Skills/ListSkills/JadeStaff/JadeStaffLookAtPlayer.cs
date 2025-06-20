@@ -10,9 +10,9 @@ public class JadeStaffLookAtPlayer : ObjLookAtTarget
     {
         this.LoadTarget();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadPlayer();
     }
     protected virtual void LoadPlayer()

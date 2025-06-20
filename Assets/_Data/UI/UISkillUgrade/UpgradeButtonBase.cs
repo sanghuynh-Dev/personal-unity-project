@@ -18,9 +18,9 @@ public abstract class UpgradeButtonBase : MonoBehaviourCtrl
         base.OnEnable();
         this.AddOnClickEvent();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadUIButtomKey();
         this.LoadButton();
         this.LoadTextMeshProUGUI();
@@ -47,11 +47,11 @@ public abstract class UpgradeButtonBase : MonoBehaviourCtrl
 
     protected virtual void GetNameSkillForPanel()
     {
-        SkillAttackPanelCtrl.Instance.ChangeIndex(transform.name);
+        PushToPanelPermanent.Instance.ChangeIndex(transform.name);
         Debug.LogWarning(transform.name);
     }
   
-    protected virtual void AddOnClickEvent()
+    protected override void AddOnClickEvent()
     {
         this.button.onClick.RemoveAllListeners();
         this.button.onClick.AddListener(this.OnClick);

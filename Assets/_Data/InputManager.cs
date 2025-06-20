@@ -9,8 +9,8 @@ public class InputManager : MonoBehaviourCtrl
     [SerializeField] protected Vector3 mouseWorldPoint;
     public Vector3 MouseWorldPoint => mouseWorldPoint;
 
-    [SerializeField] protected Vector3 vector;
-    public Vector3 Vector => vector;
+    [SerializeField] protected Vector2 vector;
+    public Vector2 Vector => vector;
     [SerializeField] protected float firing;
     public float Firing => firing;
 

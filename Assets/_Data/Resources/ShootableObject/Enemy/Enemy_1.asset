@@ -25,6 +25,6 @@ MonoBehaviour:
     minDrop: 0
     maxDrop: 0
   - itemSo: {fileID: 11400000, guid: d796a2075ba01604683e9216c39b2ded, type: 2}
-    dropRate: 30000
+    dropRate: 0
     minDrop: 0
     maxDrop: 0

@@ -16,9 +16,9 @@ public class DamagePopupAppear : MonoBehaviourCtrl
         this.AnimDamagePopup();
     }
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadTextMeshPro();
     }
 

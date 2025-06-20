@@ -10,9 +10,9 @@ public class MonsterEyeCtrl : SkillCtrlAbstract
     public MonsterEyeDamageSender MonsterEyeDamageSender => monsterEyeDamageSender;
     [SerializeField] protected MonsterImpact monsterImpact;
     public MonsterImpact MonsterImpact => monsterImpact;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadMonsterEye();
         this.LoadMonsterEyeDamageSender();
         this.LoadMonsterImpact();

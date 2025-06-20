@@ -17,9 +17,9 @@ public class TextTimer : MonoBehaviourCtrl
         this.UpdateTime();
     }
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadTextMeshProUGUI();
     }
 

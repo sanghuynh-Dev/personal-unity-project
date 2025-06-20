@@ -6,9 +6,9 @@ public class UIButtonKey : MonoBehaviourCtrl
 {
     [SerializeField] protected CtrlHotKey ctrlHotKey;
     public CtrlHotKey CtrlHotKey => ctrlHotKey;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCtrlHotKey();
     }
     protected virtual void LoadCtrlHotKey()

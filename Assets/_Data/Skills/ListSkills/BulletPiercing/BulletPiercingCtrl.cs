@@ -16,9 +16,9 @@ public class BulletPiercingCtrl : MonoBehaviourCtrl
         base.OnEnable();
         this.LoadCharCtrl();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadDamageSender();
         this.LoadbulletPiercingDespawn();
         this.LoadCharCtrl();

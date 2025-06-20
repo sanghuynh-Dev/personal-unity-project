@@ -17,9 +17,9 @@ public class MonsterEye : Skill_IndexCtrl
     {
         this.TimeDuration();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadMonsterEyeCtrl();
     }
     protected virtual void LoadMonsterEyeCtrl()

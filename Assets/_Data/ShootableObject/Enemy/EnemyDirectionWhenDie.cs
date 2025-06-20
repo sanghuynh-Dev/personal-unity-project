@@ -13,9 +13,9 @@ public class EnemyDirectionWhenDie : EnemyAbstractCtrl
     
     [SerializeField] protected float timeSpeed = 1f;
     public float TimeSpeed => timeSpeed;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSpriteRenderer();
     }
 

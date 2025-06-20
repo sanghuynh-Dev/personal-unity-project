@@ -23,9 +23,9 @@ public class MeshTrailTut : MonoBehaviourCtrl
         }
     }
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadHolder();
     }
 

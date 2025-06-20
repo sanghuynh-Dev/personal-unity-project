@@ -7,13 +7,13 @@ public class EnemyDespawn : Despawn
     [SerializeField] protected EnemyCtrl enemyCtrl;
     public EnemyCtrl EnemyCtrl => enemyCtrl;
 
-    protected virtual void OnDisable()
+    protected override void OnDisable()
     {
         GameManager.Instance.ListTarget.ResetListTarget();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadEnemyCtrl();
     }
 

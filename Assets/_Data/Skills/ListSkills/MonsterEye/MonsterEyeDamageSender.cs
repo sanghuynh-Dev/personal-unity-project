@@ -7,9 +7,9 @@ public class MonsterEyeDamageSender : DamageSender
     [SerializeField] protected MonsterEyeCtrl monsterEyeCtrl;
     public MonsterEyeCtrl MonsterEyeCtrl => monsterEyeCtrl;
     public float calculator;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadMonsterEyeCtrl();
     }
     protected virtual void LoadMonsterEyeCtrl()

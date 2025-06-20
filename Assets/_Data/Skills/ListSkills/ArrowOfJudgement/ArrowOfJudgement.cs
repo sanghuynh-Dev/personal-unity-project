@@ -22,9 +22,9 @@ public class ArrowOfJudgement : Skill_IndexCtrl
         this.SpawnDelayBetweenEachArrow();
     }
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadEndPoint();
     }
     protected virtual void TimeDuration()

@@ -9,12 +9,13 @@ public abstract class Spawner : MonoBehaviourCtrl
 
     [SerializeField] protected List<Transform> poolObjs;
     [SerializeField] protected List<Transform> prefabs;
+    public List<Transform> Prefabs => prefabs;
     [SerializeField] protected Transform holder;
     public Transform  Holder =>holder;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadPrefabs();
         this.LoadHolder();
     }
@@ -23,7 +24,7 @@ public abstract class Spawner : MonoBehaviourCtrl
     {
         if (this.holder != null) return;
         this.holder = transform.Find("Holder");
-        Debug.Log(transform.name + ": LoadHolder", gameObject);
+        //Debug.Log(transform.name + ": LoadHolder", gameObject);
     }
     public virtual Transform Spawn(string namePrefab, Vector3 pos, Quaternion Rot)
     {

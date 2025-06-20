@@ -8,9 +8,9 @@ public class DamagePopupabstract : MonoBehaviourCtrl
     public DamagePopupCtrl DamagePopupCtrl => damagePopupCtrl;
 
    
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadDamagePopupCtrl();
     }
     public virtual void LoadDamagePopupCtrl()

@@ -9,13 +9,13 @@ public class GridCtrl : MonoBehaviourCtrl
     [SerializeField] protected List<Transform> slotButton;
     public List<Transform> SlotButton => slotButton;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCtrlHotKey();
         this.LoadSlotGroup();
     }
-    protected virtual void OnDisable()
+    protected override void OnDisable()
     {
         this.DespawnChild();
     }

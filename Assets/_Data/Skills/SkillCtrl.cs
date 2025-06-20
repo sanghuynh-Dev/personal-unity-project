@@ -25,9 +25,9 @@ public class SkillCtrl : MonoBehaviourCtrl
         this.LoadMonsterEye();
         this.LoadJadeStaff();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadMonsterEye();
         this.LoadBulletPiercing();
         this.LoadSkillManager();

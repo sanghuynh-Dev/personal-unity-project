@@ -7,9 +7,9 @@ public class MagicBookDamageSender : DamageSender
     [SerializeField] protected MagicBookCtrl magicBookCtrl;
     public MagicBookCtrl MagicBookCtrl => magicBookCtrl;
     public float calculator;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadMagicBookCtrl();
     }
     protected virtual void LoadMagicBookCtrl()

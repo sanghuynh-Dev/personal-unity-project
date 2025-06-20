@@ -13,9 +13,9 @@ public class JadeStaffCtrl : SkillCtrlAbstract
 
     [SerializeField] protected JadeStaffDamageReceiver jadeStaffDamageReceiver;
     public JadeStaffDamageReceiver JadeStaffDamageReceiver => jadeStaffDamageReceiver;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadControlLook();
         this.LoadJadeSatffDamageSender();
         this.LoadJadeStaffDamageReceiver();

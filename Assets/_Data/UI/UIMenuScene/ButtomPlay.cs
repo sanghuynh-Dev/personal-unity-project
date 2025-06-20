@@ -13,7 +13,7 @@ public class ButtomPlay : MonoBehaviourCtrl
         base.Awake();
         this.AddOnClickEvent();
     }
-    protected virtual void AddOnClickEvent()
+    protected override void AddOnClickEvent()
     {
         this.button.onClick.RemoveAllListeners();
         this.button.onClick.AddListener(this.OnClick);
@@ -21,6 +21,6 @@ public class ButtomPlay : MonoBehaviourCtrl
 
     protected virtual void OnClick()
     {
-        SceneManager.LoadScene("SampleScene");
+        SceneManager.LoadScene("CharacterSelectPanel");
     }
 }

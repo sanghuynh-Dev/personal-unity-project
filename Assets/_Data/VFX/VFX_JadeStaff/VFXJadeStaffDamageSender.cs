@@ -7,9 +7,9 @@ public class VFXJadeStaffDamageSender : DamageSender
     [SerializeField] protected VFXJadeStaffCtrl _VFXJadeStaffCtrl;
     public VFXJadeStaffCtrl VFXJadeStaffCtrl => _VFXJadeStaffCtrl;
     public float calculator;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadVFXJadeStaffCtrl();
     }
     protected virtual void LoadVFXJadeStaffCtrl()

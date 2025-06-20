@@ -23,9 +23,9 @@ public abstract class ShootableObjectCtrl : MonoBehaviourCtrl
     public ObjDeathEffectCtrl ObjDeathEffectCtrl => objDeathEffectCtrl;
     [SerializeField] protected SpriteRenderer spriteRenderer;
     public SpriteRenderer SpriteRenderer => spriteRenderer;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadFlipEnemy();
         this.LoadObjLookAtPLayer();
         this.LoadDamageReceiver();

@@ -11,9 +11,9 @@ public class ArrowOfJudgementManager : MonoBehaviourCtrl
         base.OnEnable();
         this.OnStart();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadAbibitiesSightAndMove();
         this.LoadAbibityFly();
     }

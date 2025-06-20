@@ -10,9 +10,9 @@ public class TrailCtrl : MonoBehaviourCtrl
     public ObjLookAtPLayer ObjLookAtPLayer => objLookAtPLayer;
 
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadModel();
         this.LoadObjLookAtPLayer();
     }

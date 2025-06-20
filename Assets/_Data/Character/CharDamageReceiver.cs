@@ -11,9 +11,9 @@ public class CharDamageReceiver : DamageReceiver
         base.Start();
         this.ReBorn();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCharCtrl();
     }
     protected virtual void LoadCharCtrl()
@@ -24,7 +24,7 @@ public class CharDamageReceiver : DamageReceiver
     }
     protected override void ReBorn()
     {
-        this.maxHp = this.charCtrl.ShootableObjectSO.maxHp;
+        this.maxHp = this.charCtrl.CharacterDataSO.maxHp;
         this.hp = this.maxHp;
     }
     protected override IEnumerator OnDeadStartCoroutine()

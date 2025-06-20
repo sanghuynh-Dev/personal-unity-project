@@ -9,9 +9,9 @@ public class EnemyDamageReceiver : DamageReceiver
 
     //[SerializeField] protected SphereCollider sphereCollider;
     //public SphereCollider SphereCollider => sphereCollider;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadEnemyCtrl();
         //this.LoadSphereCollider();
     }

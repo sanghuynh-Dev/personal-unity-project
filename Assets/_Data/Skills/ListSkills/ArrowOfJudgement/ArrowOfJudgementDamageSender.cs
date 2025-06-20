@@ -7,9 +7,9 @@ public class ArrowOfJudgementDamageSender : DamageSender
     [SerializeField] protected ArrowOfJudgementCtrl arrowOfJudgementCtrl;
     public ArrowOfJudgementCtrl ArrowOfJudgementCtrl => arrowOfJudgementCtrl;
     public float calculator;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadArrowOfJudgementCtrl();
     }
     protected virtual void LoadArrowOfJudgementCtrl()

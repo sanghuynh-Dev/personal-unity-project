@@ -23,9 +23,9 @@ public class TrailObj : TrailCtrlAbstract
         this.elapsedTime = 0f;
         this.isEnded = false;
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSpriteRenderer();
     }
 

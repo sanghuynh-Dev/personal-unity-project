@@ -6,6 +6,7 @@ public class MagicScrollSelectionUI : EventItemPickUp
 {
     public override void EventPickUp()
     {
-        return;
+        UIScrollMagicCtrl.Instance.EnableChild();
     }
+
 }

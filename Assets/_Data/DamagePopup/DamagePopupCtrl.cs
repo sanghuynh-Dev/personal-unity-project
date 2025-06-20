@@ -8,9 +8,9 @@ public class DamagePopupCtrl : MonoBehaviourCtrl
     public Transform PfDamagePopup => pfDamagePopup;
 
    
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadPfDamagePopup();
     }
     public virtual void LoadPfDamagePopup()

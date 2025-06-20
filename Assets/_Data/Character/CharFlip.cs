@@ -6,9 +6,9 @@ public class CharFlip : MonoBehaviourCtrl
 {
     [SerializeField] protected SpriteRenderer spriteRenderer;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSpriteRenderer();
     }
     protected virtual void LoadSpriteRenderer()

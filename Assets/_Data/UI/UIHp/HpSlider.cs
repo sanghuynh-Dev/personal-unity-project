@@ -11,9 +11,9 @@ public class HpSlider : BaseHp
     {
         this.UpdateSliderHp();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSlider();
     }
     protected virtual void LoadSlider()
@@ -24,8 +24,8 @@ public class HpSlider : BaseHp
     }
     protected virtual void UpdateSliderHp()
     {
-        float hpCurrent = shootableObjectCtrl.DamageReceiver.Hp;
-        float hpMax = shootableObjectCtrl.DamageReceiver.MaxHp;
+        float hpCurrent = charCtrl.DamageReceiver.Hp;
+        float hpMax = charCtrl.DamageReceiver.MaxHp;
 
         this.slider.value = Mathf.Lerp(0f, 1f, hpCurrent / hpMax);
     }

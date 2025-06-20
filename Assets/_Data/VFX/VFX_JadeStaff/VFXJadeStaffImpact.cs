@@ -12,9 +12,9 @@ public class VFXJadeStaffImpact : MonoBehaviourCtrl
     public Rigidbody Rb => rb;
 
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCapsuleCollider();
         this.LoadRigidbody();
         this.LoadVFXJadeStaffCtrl();

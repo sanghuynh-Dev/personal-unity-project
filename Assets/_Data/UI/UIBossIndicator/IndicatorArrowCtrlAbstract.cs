@@ -7,9 +7,9 @@ public class IndicatorArrowCtrlAbstract : MonoBehaviourCtrl
     [SerializeField] protected IndicatorArrowCtrl indicatorArrowCtrl;
     public IndicatorArrowCtrl IndicatorArrowCtrl => indicatorArrowCtrl;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadIndicatorArrowCtrl();
     }
     protected virtual void LoadIndicatorArrowCtrl()

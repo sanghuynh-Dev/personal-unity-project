@@ -13,8 +13,8 @@ public class HpText : BaseHp
    
     protected virtual void UpdateTextHp()
     {
-        float hpCurrent = shootableObjectCtrl.DamageReceiver.Hp;
-        float hpMax = shootableObjectCtrl.DamageReceiver.MaxHp;
+        float hpCurrent = charCtrl.DamageReceiver.Hp;
+        float hpMax = charCtrl.DamageReceiver.MaxHp;
 
         this.textMeshProUGUI.SetText(hpCurrent + "/" + hpMax);
     }

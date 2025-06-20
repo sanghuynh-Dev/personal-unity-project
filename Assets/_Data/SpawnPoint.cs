@@ -15,9 +15,9 @@ public class SpawnPoint : MonoBehaviourCtrl
         if (SpawnPoint.instance != null) Debug.Log("only one singleton");
         SpawnPoint.instance = this;
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSpawnPoint();
     }
     protected virtual void LoadSpawnPoint()

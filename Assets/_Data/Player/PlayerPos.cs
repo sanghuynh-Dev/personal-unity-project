@@ -16,15 +16,16 @@ public class PlayerPos : MonoBehaviourCtrl
         if (PlayerPos.instance != null) Debug.Log("only one singleton");
         PlayerPos.instance = this;
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadTarget();
     }
     protected virtual void LoadTarget()
     {
         if (this.target != null) return;
-        this.target = GameObject.Find("Character").transform;
+        Transform holder = GameObject.Find("PlayerHolder")?.transform;
+        this.target = holder?.Find("SwordsMan");
         Debug.Log(transform.name + ": LoadTarget", gameObject);
     }
 }

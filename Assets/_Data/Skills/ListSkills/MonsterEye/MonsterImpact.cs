@@ -8,9 +8,9 @@ public class MonsterImpact : MonoBehaviourCtrl
     public MonsterEyeCtrl MonsterEyeCtrl => monsterEyeCtrl;
     [SerializeField] protected SphereCollider sphereCollider;
     public SphereCollider SphereCollider => sphereCollider;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadMonsterEyeCtrl();
         this.LoadCapsuleCollider();
     }
@@ -34,6 +34,7 @@ public class MonsterImpact : MonoBehaviourCtrl
     }
     private void OnTriggerEnter(Collider other)
     {
+        Debug.LogWarning("Error");
         this.MonsterEyeCtrl.MonsterEyeDamageSender.Send(other.transform.parent);
     }
 }

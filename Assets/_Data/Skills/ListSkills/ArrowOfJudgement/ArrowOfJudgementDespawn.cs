@@ -6,9 +6,9 @@ public class ArrowOfJudgementDespawn : DespawnByDistance
 {
     [SerializeField] protected ArrowOfJudgementCtrl arrowOfJudgementCtrl;
     public ArrowOfJudgementCtrl ArrowOfJudgementCtrl => arrowOfJudgementCtrl;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadArrowOfJudgementCtrl();
     }
     protected virtual void LoadArrowOfJudgementCtrl()

@@ -7,9 +7,9 @@ public class VFXJadeStaffCtrl : SkillCtrlAbstract
     [SerializeField] protected JadeSatffDamageSender jadeSatffDamageSender;
     public JadeSatffDamageSender JadeSatffDamageSender => jadeSatffDamageSender;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadJadeSatffDamageSender();
     }
   

@@ -7,9 +7,9 @@ public class ItemSOCtrl : MonoBehaviourCtrl
     [SerializeField] protected ItemSo itemSo;
     public ItemSo ItemSo => itemSo;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadItemSo();
     }
 

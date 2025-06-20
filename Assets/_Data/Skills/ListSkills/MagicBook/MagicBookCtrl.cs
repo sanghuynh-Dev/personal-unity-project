@@ -7,9 +7,9 @@ public class MagicBookCtrl : SkillCtrlAbstract
     [SerializeField] protected DamageSender damageSender;
     public DamageSender DamageSender => damageSender;
    
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadDamageSender();
     }
     protected virtual void LoadDamageSender()

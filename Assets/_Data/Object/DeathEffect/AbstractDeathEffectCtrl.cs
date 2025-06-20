@@ -7,9 +7,9 @@ public class AbstractDeathEffectCtrl : MonoBehaviourCtrl
     [SerializeField] protected ObjDeathEffectCtrl objDeathEffectCtrl;
     public ObjDeathEffectCtrl ObjDeathEffectCtrl => objDeathEffectCtrl;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadObjDeathEffectCtrl();
     }
 

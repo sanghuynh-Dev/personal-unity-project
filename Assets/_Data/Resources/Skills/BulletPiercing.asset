@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e57efbb746478cb4a84e431021c46b6c, type: 3}
   m_Name: BulletPiercing
   m_EditorClassIdentifier: 
-  image: {fileID: 21300000, guid: 6ce7d758dac494cc393bd4437dfdb24e, type: 3}
+  image: {fileID: 21300000, guid: 25a955ea3615f114fb01e78c7576e801, type: 3}
   levelMax: 5
   listUpgrade:
   - objNumber: 15

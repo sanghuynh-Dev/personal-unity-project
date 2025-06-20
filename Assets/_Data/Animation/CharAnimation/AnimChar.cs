@@ -10,9 +10,9 @@ public class AnimChar : MonoBehaviourCtrl
     {
         this.SwapAnim();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadAnimator();
     }
     protected virtual void LoadAnimator()

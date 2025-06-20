@@ -7,9 +7,9 @@ public abstract class EventItemPickUp : MonoBehaviourCtrl
     [SerializeField] protected ItemSOCtrl itemSOCtrl;
     public ItemSOCtrl ItemSOCtrl => itemSOCtrl;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadItemSOCtrl();
     }
 

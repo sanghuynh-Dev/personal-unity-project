@@ -11,9 +11,9 @@ public class SkillArrowOfJudgementImpact : Skill_ImpactAbstract
     public Rigidbody Rb => rb;
 
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSphereCollider();
         this.LoadRigidbody();
     }

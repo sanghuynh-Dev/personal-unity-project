@@ -14,17 +14,17 @@ public class SpawnIndicator : IndicatorArrowCtrlAbstract
     protected virtual void SpawnIndicatorArrow()
     {
         List<Transform> _itemSoCtrl = ItemSpawner.Instance.ItemSoCtrl;
-        foreach (Transform child in _itemSoCtrl)
+        for (int i = _itemSoCtrl.Count - 1; i >= 0; i--)
         {
-            if (!this.IsOutsideCamera(child)) return;
-            if (this.IsCountEnough()) return;
+            Transform obj = _itemSoCtrl[i];
+            if (!this.IsOutsideCamera(obj)) continue;
             RectTransform prefab = (RectTransform)IndicatorArrowSpawner.Instance.Spawn("IndicatorArrow", Vector3.zero, Quaternion.identity);
             BossIndicator itemIndicator = prefab.GetComponent<BossIndicator>();
-            itemIndicator.GetItemPos(child);
-            this.arrowNumber++;
+            itemIndicator.GetItemPos(obj);
+            ItemSpawner.Instance.RemoveItemSo(obj);
             prefab.gameObject.SetActive(true);
         }
-        
+       
     }
     public virtual bool IsOutsideCamera(Transform obj)
     {
@@ -46,8 +46,5 @@ public class SpawnIndicator : IndicatorArrowCtrlAbstract
         string name = IndicatorArrowSpawner.Instance.name;
         return name;
     }
-    public virtual void DeductArrowNumber(int number)
-    {
-        this.arrowNumber -= number;
-    }
+   
 }

@@ -13,9 +13,9 @@ public class ListTarget : MonoBehaviourCtrl
         base.Start();
         InvokeRepeating(nameof(ResetListTarget), 0f, 2f);
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadBoxCollider();
     }
     protected virtual void LoadBoxCollider()

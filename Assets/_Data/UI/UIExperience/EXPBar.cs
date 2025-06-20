@@ -15,9 +15,9 @@ public class EXPBar : MonoBehaviourCtrl
         this.UpdateEXPBar();
         this.AnimBarEXP();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSlider();
         this.LoadEaseSlider();
     }

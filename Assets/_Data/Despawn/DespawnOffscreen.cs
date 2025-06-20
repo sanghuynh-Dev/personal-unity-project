@@ -7,9 +7,9 @@ public class DespawnOffscreen : Despawn
     [SerializeField] protected BossIndicator bossIndicator;
     public BossIndicator BossIndicator => bossIndicator;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadBossIndicator();
     }
     protected virtual void LoadBossIndicator()
@@ -26,7 +26,8 @@ public class DespawnOffscreen : Despawn
 
     public override void DespawnObj()
     {
-        this.bossIndicator.IndicatorArrowCtrl.SpawnIndicator.DeductArrowNumber(1);
+        Transform objPrefab = this.bossIndicator.itemPos;
+        ItemSpawner.Instance.AddItemSo(objPrefab);
         IndicatorArrowSpawner.Instance.Despawn(transform.parent);
     }
 }

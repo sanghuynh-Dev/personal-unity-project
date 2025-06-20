@@ -72,8 +72,12 @@ public class ItemSpawner : Spawner
         return droppedItems;
     }
 
-    public virtual void GetItemSo(Transform item)
+    public virtual void AddItemSo(Transform item)
     {
         this.itemSoCtrl.Add(item);
+    }
+    public virtual void RemoveItemSo(Transform item)
+    {
+        this.itemSoCtrl.Remove(item);
     }
 }

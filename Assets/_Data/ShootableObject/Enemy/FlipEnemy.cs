@@ -7,9 +7,9 @@ public class FlipEnemy : FlipObj
     [SerializeField] protected EnemyCtrl enemyCtrl;
     [SerializeField] protected Animator animator;
     public Animator Animator => animator;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadEnemyCtrl();
         this.LoadAnimator();
     }

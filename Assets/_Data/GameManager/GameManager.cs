@@ -26,9 +26,9 @@ public class GameManager : MonoBehaviourCtrl
         GameManager.instance = this;
     }
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadLevel();
         this.LoadSkillCtrl();
         this.LoadListTarget();

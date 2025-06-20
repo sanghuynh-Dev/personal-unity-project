@@ -6,9 +6,9 @@ public class SkillCtrlAbstract : MonoBehaviourCtrl
 {
     [SerializeField] protected CharCtrl charCtrl;
     public CharCtrl CharCtrl => charCtrl;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadCharCtrl();
     }
     protected virtual void LoadCharCtrl()

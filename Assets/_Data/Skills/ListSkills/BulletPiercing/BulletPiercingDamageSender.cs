@@ -6,9 +6,9 @@ public class BulletPiercingDamageSender : DamageSender
 {
     [SerializeField] protected BulletPiercingCtrl bulletPiercingCtrl;
     public BulletPiercingCtrl BulletPiercingCtrl => bulletPiercingCtrl;
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadBulletCtrl();
     }
 

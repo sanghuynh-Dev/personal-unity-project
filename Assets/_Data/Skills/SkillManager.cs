@@ -9,9 +9,9 @@ public class SkillManager : MonoBehaviourCtrl
     public List<Transform> ListSkills => listSkills;
 
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadSkillsList();
         SetActiveObj("MagicBook");
     }
@@ -32,29 +32,26 @@ public class SkillManager : MonoBehaviourCtrl
             if (child.name == name) child.gameObject.SetActive(true);
         }
     }
+    public virtual Transform GetSkillByString(string name)
+    {
 
-    //public virtual int GetSkill(string nameSkill)
-    //{
-    //    foreach(Transform child in transform)
-    //    {
-    //        if (child.name != nameSkill) continue;
-    //        Skill_IndexCtrl skill_IndexCtrl = child.GetComponent<Skill_IndexCtrl>();
-    //        return skill_IndexCtrl.LevelCurrent;
-    //    }
-    //    return 0;
-    //}
+        foreach (Transform child in this.listSkills)
+        {
+            if (child.name == name) return child;
+        }
+        return null;
+    }
 
-    //public virtual Sprite GetSkillSprite(string nameSkill)
-    //{
-    //    foreach (Transform child in transform)
-    //    {
-    //        if (child.name != nameSkill) continue;
-    //        Skill_IndexCtrl skill_IndexCtrl = child.GetComponent<Skill_IndexCtrl>();
-    //        Sprite skillImage = skill_IndexCtrl.SkillSo.image;
-    //        return skillImage;
-    //    }
-    //    return null;
-    //}
+    public virtual List<Transform> ListSkillActivateSkills()
+    {
+        List<Transform> listSkill = new();
+        foreach (Transform child in transform)
+        {
+            if (!child.gameObject.activeSelf) continue;
+            listSkill.Add(child);
+        }
+        return listSkill;
+    }
 
     public virtual (int level, Sprite sprite) GetSkillInfo(string nameSkill)
     {

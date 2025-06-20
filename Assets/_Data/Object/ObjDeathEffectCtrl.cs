@@ -8,9 +8,9 @@ public class ObjDeathEffectCtrl : EnemyAbstractCtrl, IObjEventObserver
     [SerializeField] protected List<Transform> listEffect;
     public List<Transform> ListEffect => listEffect;
    
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.enemyCtrl.LoadFadeAway();
         this.LoadListEffect();
     }

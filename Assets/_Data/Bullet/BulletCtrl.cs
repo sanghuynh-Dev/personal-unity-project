@@ -16,9 +16,9 @@ public class BulletCtrl : MonoBehaviourCtrl
         base.OnEnable();
         this.LoadCharCtrl();
     }
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadDamageSender();
         this.LoadBulletDespawn();
         this.LoadCharCtrl();

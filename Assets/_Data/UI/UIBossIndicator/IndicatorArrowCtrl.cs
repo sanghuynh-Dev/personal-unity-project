@@ -10,9 +10,9 @@ public class IndicatorArrowCtrl : MonoBehaviourCtrl
     public Transform playerTransform;
     public Camera mainCamera;
 
-    protected override void LoadComponent()
+    protected override void LoadComponents()
     {
-        base.LoadComponent();
+        base.LoadComponents();
         this.LoadPlayerTransform();
         this.LoadMainCamera();
         this.LoadSpawnIndicator();
@@ -26,7 +26,8 @@ public class IndicatorArrowCtrl : MonoBehaviourCtrl
     protected virtual void LoadPlayerTransform()
     {
         if (this.playerTransform != null) return;
-        this.playerTransform = GameObject.Find("Character").transform;
+        Transform holder = GameObject.Find("PlayerHolder")?.transform;
+        this.playerTransform = holder?.Find("SwordsMan");
         Debug.Log(transform.name + ": LoadPlayerTransform", gameObject);
     }
     protected virtual void LoadMainCamera()
