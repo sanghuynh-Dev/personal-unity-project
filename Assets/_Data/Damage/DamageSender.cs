@@ -10,8 +10,9 @@ public class DamageSender : MonoBehaviourCtrl
         DamageReceiver damageReceiver = obj.GetComponentInChildren<DamageReceiver>();
         DamageFlash damageFlash = obj.GetComponentInChildren<DamageFlash>();
         if (damageReceiver == null) return;
+        bool condition = damageReceiver.IsDead();
         if (damageFlash == null) return;
-       
+        if (condition) return;
         this.Send(damageReceiver);
         this.DamagePopupSpawn(obj);
         Debug.Log("Spawned object: " + obj.name + ", DamageFlash: " + damageFlash.gameObject.name);
@@ -27,6 +28,7 @@ public class DamageSender : MonoBehaviourCtrl
 
     protected virtual Transform DamagePopupSpawn(Transform obj)
     {
+        //Debug.LogWarning("name: " + obj.name);
         string objName = DamagePopupSpawner.Instance.objName;
         Vector3 pos = obj.position;
         pos.x += 1;

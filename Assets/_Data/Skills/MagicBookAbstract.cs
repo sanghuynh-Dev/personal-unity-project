@@ -1,7 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-public abstract class Skill_ImpactAbstract : MonoBehaviourCtrl
+public abstract class MagicBookAbstract : MonoBehaviourCtrl
 {
     [SerializeField] protected MagicBookCtrl magicBookCtrl;
     public MagicBookCtrl MagicBookCtrl => magicBookCtrl;

@@ -10,6 +10,8 @@ public class BulletCtrl : MonoBehaviourCtrl
     public BulletDespawn BulletDespawn => bulletDespawn;
     [SerializeField] protected CharCtrl charCtrl;
     public CharCtrl CharCtrl => charCtrl;
+    [SerializeField] protected Rigidbody2D rb2D;
+    public Rigidbody2D Rb2D => rb2D;
 
     protected override void OnEnable()
     {
@@ -22,11 +24,19 @@ public class BulletCtrl : MonoBehaviourCtrl
         this.LoadDamageSender();
         this.LoadBulletDespawn();
         this.LoadCharCtrl();
+        this.LoadRigidbody2D();
     }
+    protected virtual void LoadRigidbody2D()
+    {
+        if (this.rb2D != null) return;
+        this.rb2D = transform.GetComponent<Rigidbody2D>();
+        Debug.Log(transform.name + ": LoadRigidbody2D", gameObject);
+    }
+
     protected virtual void LoadCharCtrl()
     {
         if (this.charCtrl != null) return;
-        this.charCtrl = GameObject.FindGameObjectWithTag("Player").GetComponent<CharCtrl>();
+        this.charCtrl = GameObject.FindGameObjectWithTag("Player").GetComponentInChildren<CharCtrl>();
         Debug.Log(transform.name + ": LoadCharCtrl", gameObject);
     }
     protected virtual void LoadBulletDespawn()

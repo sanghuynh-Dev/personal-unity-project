@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e57efbb746478cb4a84e431021c46b6c, type: 3}
   m_Name: JadeStaff
   m_EditorClassIdentifier: 
-  image: {fileID: 21300000, guid: 21ed692efe3d95a40bcb58ec97b4d87a, type: 3}
-  levelMax: 5
+  image: {fileID: 21300000, guid: eee8f98194e013547bafffec0823b9ae, type: 3}
+  levelMax: 7
   listUpgrade:
   - objNumber: 2
-    speedlimit: 6
-    damage: 8
+    speedlimit: 5
+    damage: 7
     noteSkill: 
-    scaleSkills: {x: 0, y: 0, z: 0}
+    radius: 0
+  - objNumber: 2
+    speedlimit: 5
+    damage: 13
+    noteSkill: 
+    radius: 0
   - objNumber: 3
-    speedlimit: 6
-    damage: 8
-    noteSkill: 
-    scaleSkills: {x: 0, y: 0, z: 0}
-  - objNumber: 3
-    speedlimit: 5
-    damage: 10
-    noteSkill: 
-    scaleSkills: {x: 0, y: 0, z: 0}
-  - objNumber: 4
-    speedlimit: 5
-    damage: 10
-    noteSkill: 
-    scaleSkills: {x: 0, y: 0, z: 0}
-  - objNumber: 4
-    speedlimit: 5
-    damage: 12
-    noteSkill: 
-    scaleSkills: {x: 0, y: 0, z: 0}
-  - objNumber: 5
-    speedlimit: 5
-    damage: 12
-    noteSkill: 
-    scaleSkills: {x: 0, y: 0, z: 0}
-  - objNumber: 5
     speedlimit: 4
-    damage: 14
+    damage: 13
     noteSkill: 
-    scaleSkills: {x: 0, y: 0, z: 0}
+    radius: 0
+  - objNumber: 3
+    speedlimit: 4
+    damage: 15
+    noteSkill: 
+    radius: 0
+  - objNumber: 3
+    speedlimit: 3.5
+    damage: 17
+    noteSkill: 
+    radius: 0
+  - objNumber: 4
+    speedlimit: 3.5
+    damage: 17
+    noteSkill: 
+    radius: 0
+  - objNumber: 4
+    speedlimit: 3
+    damage: 20
+    noteSkill: 
+    radius: 0

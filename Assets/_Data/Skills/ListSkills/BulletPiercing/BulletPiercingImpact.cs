@@ -6,17 +6,17 @@ public class BulletPiercingImpact : MonoBehaviourCtrl
 {
     [SerializeField] protected BulletPiercingCtrl bulletPiercingCtrl;
     public BulletPiercingCtrl BulletPiercingCtrl => bulletPiercingCtrl;
-    [SerializeField] protected SphereCollider sphereCollider;
-    public SphereCollider SphereCollider => sphereCollider;
-    [SerializeField] protected Rigidbody rb;
-    public Rigidbody Rb => rb;
+    [SerializeField] protected CircleCollider2D circleCollider2D;
+    public CircleCollider2D CircleCollider2D => circleCollider2D;
+    [SerializeField] protected Rigidbody2D rb;
+    public Rigidbody2D Rb => rb;
 
 
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadSphereCollider();
-        this.LoadRigidbody();
+        this.LoadRigidbody2D();
         this.LoadBulletPiercingCtrl();
     }
     protected virtual void LoadBulletPiercingCtrl()
@@ -27,22 +27,21 @@ public class BulletPiercingImpact : MonoBehaviourCtrl
     }
     protected virtual void LoadSphereCollider()
     {
-        if (this.sphereCollider != null) return;
-        this.sphereCollider = transform.GetComponent<SphereCollider>();
-        this.sphereCollider.isTrigger = true;
+        if (this.circleCollider2D != null) return;
+        this.circleCollider2D = transform.GetComponent<CircleCollider2D>();
+        this.circleCollider2D.isTrigger = true;
         Debug.Log(transform.name + ": LoadSphereCollider", gameObject);
     }
-    protected virtual void LoadRigidbody()
+    protected virtual void LoadRigidbody2D()
     {
         if (this.rb != null) return;
-        this.rb = transform.GetComponent<Rigidbody>();
-        this.rb.isKinematic = true;
-        Debug.Log(transform.name + ": LoadRigidbody", gameObject);
+        this.rb = transform.parent.GetComponent<Rigidbody2D>();
+        Debug.Log(transform.name + ": LoadRigidbody2D", gameObject);
     }
 
 
-    private void OnTriggerEnter(Collider other)
+    protected void OnTriggerEnter2D(Collider2D collision)
     {
-        this.bulletPiercingCtrl.DamageSender.Send(other.transform.parent);
+        this.bulletPiercingCtrl.DamageSender.Send(collision.transform.parent);
     }
 }

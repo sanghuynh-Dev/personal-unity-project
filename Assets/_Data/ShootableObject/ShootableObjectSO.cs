@@ -12,7 +12,6 @@ public class ShootableObjectSO : ScriptableObject
     public float moveSpeed = 4f;
     public string id_Object;
     public List<ItemDropRate> dropList;
-
 }
 
 

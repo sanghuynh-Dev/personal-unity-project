@@ -1,41 +1,33 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-[RequireComponent(typeof(Rigidbody))]
-[RequireComponent(typeof(SphereCollider))]
 public class BulletImpact : BulletAbstractCtrl
 {
-    [SerializeField] protected SphereCollider sphereCollider;
-    public SphereCollider SphereCollider => sphereCollider;
-    [SerializeField] protected Rigidbody rb;
-    public Rigidbody Rb => rb;
-
+    [SerializeField] protected CircleCollider2D circleCollider2D;
+    public CircleCollider2D CircleCollider2D => circleCollider2D;
 
     protected override void LoadComponents()
     {
         base.LoadComponents();
-        this.LoadSphereCollider();
-        this.LoadRigidbody();
+        this.LoadCircleCollider2D();
     }
-    protected virtual void LoadSphereCollider()
-    {
-        if (this.sphereCollider != null) return;
-        this.sphereCollider = transform.GetComponent<SphereCollider>();
-        this.sphereCollider.radius = 0.17f;
-        this.sphereCollider.isTrigger = true;
-        Debug.Log(transform.name + ": LoadSphereCollider", gameObject);
-    }
-    protected virtual void LoadRigidbody()
-    {
-        if (this.rb != null) return;
-        this.rb = transform.GetComponent<Rigidbody>();
-        this.rb.isKinematic = true;
-        Debug.Log(transform.name + ": LoadRigidbody", gameObject);
-    }
-
    
-    private void OnTriggerEnter(Collider other)
+    protected virtual void LoadCircleCollider2D()
     {
-        this.bulletCtrl.DamageSender.Send(other.transform.parent);
+        if (this.circleCollider2D != null) return;
+        this.circleCollider2D = transform.GetComponent<CircleCollider2D>();
+        this.circleCollider2D.radius = 0.2079448f;
+        this.circleCollider2D.isTrigger = true;
+        Debug.Log(transform.name + ": LoadCircleCollider2D", gameObject);
+    }
+   
+    protected virtual void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.CompareTag("Enemy"))
+        {
+            Debug.LogWarning("name: " + collision.name);
+            this.bulletCtrl.DamageSender.Send(collision.transform.parent);
+        }
+      
     }
 }

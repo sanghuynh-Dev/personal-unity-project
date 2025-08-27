@@ -14,7 +14,7 @@ public class SkillCtrlAbstract : MonoBehaviourCtrl
     protected virtual void LoadCharCtrl()
     {
         if (this.charCtrl != null) return;
-        this.charCtrl = GameObject.FindGameObjectWithTag("Player").GetComponent<CharCtrl>();
+        this.charCtrl = GameObject.FindGameObjectWithTag("Player").GetComponentInChildren<CharCtrl>();
         Debug.Log(transform.name + ": LoadCharCtrl", gameObject);
     }
 }

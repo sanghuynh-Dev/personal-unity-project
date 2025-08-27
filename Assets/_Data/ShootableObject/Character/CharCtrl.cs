@@ -15,8 +15,8 @@ public class CharCtrl : MonoBehaviourCtrl
     public CharMovement CharMovement => charMovement;
     [SerializeField] protected Pickup pickup;
     public Pickup Pickup => pickup;
-    [SerializeField] protected DamageCalculation damageCalculation;
-    public DamageCalculation DamageCalculation => damageCalculation;
+    [SerializeField] protected CalculateDamage calculateDamage;
+    public CalculateDamage CalculateDamage => calculateDamage;
     protected override void Awake()
     {
         base.Awake();
@@ -48,8 +48,8 @@ public class CharCtrl : MonoBehaviourCtrl
     }
     protected virtual void LoadDamageCalculation()
     {
-        if (this.damageCalculation != null) return;
-        this.damageCalculation = transform.GetComponentInChildren<DamageCalculation>();
+        if (this.calculateDamage != null) return;
+        this.calculateDamage = transform.GetComponentInChildren<CalculateDamage>();
         Debug.Log(transform.name + "LoadDamageCalculation", gameObject);
     }
     protected virtual void LoadPickup()
@@ -65,6 +65,10 @@ public class CharCtrl : MonoBehaviourCtrl
         Debug.Log(transform.name + "LoadCharMovement", gameObject);
     }
 
+    public virtual Transform GetObj()
+    {
+        return this.transform;
+    }
     //protected override string GetObjectByString()
     //{
     //    return TypeCode.Character.ToString();

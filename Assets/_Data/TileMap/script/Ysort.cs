@@ -25,7 +25,7 @@ public class Ysort : MonoBehaviourCtrl
     {
         int baseOrder = Mathf.RoundToInt(-transform.position.y * 100);
         this.sprite.sortingOrder = baseOrder;
-        Debug.LogWarning(transform.parent.parent.name + ": " + $"Sorting Order: {this.sprite.sortingOrder}");
+        //Debug.LogWarning(transform.parent.parent.name + ": " + $"Sorting Order: {this.sprite.sortingOrder}");
     }
     
     public virtual void ResetSortingOrder()

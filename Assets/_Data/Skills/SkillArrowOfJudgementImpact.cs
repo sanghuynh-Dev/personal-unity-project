@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 [RequireComponent(typeof(Rigidbody))]
 [RequireComponent(typeof(SphereCollider))]
-public class SkillArrowOfJudgementImpact : Skill_ImpactAbstract
+public class SkillArrowOfJudgementImpact : MagicBookAbstract
 {
     [SerializeField] protected SphereCollider sphereCollider;
     public SphereCollider SphereCollider => sphereCollider;

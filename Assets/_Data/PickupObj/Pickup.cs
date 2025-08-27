@@ -3,8 +3,8 @@ using System.Collections.Generic;
 using UnityEngine;
 public class Pickup : MonoBehaviourCtrl
 {
-    [SerializeField] protected SphereCollider sphereCollider;
-    public SphereCollider SphereCollider => sphereCollider;
+    [SerializeField] protected CircleCollider2D circleCollider2D;
+    public CircleCollider2D CircleCollider2D => circleCollider2D;
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -12,8 +12,8 @@ public class Pickup : MonoBehaviourCtrl
     }
     protected virtual void LoadSphereCollider()
     {
-        if (this.sphereCollider != null) return;
-        this.sphereCollider = transform.GetComponent<SphereCollider>();
+        if (this.circleCollider2D != null) return;
+        this.circleCollider2D = transform.GetComponent<CircleCollider2D>();
         Debug.Log(transform.name + "LoadSphereCollider", gameObject);
     }
     protected virtual void OnTriggerEnter2D(Collider2D collision)
@@ -33,7 +33,7 @@ public class Pickup : MonoBehaviourCtrl
     }
     public virtual void IncreasePickUpZone(float bonus)
     {
-        this.sphereCollider.radius += bonus;
+        this.circleCollider2D.radius += bonus;
     }
 
 }

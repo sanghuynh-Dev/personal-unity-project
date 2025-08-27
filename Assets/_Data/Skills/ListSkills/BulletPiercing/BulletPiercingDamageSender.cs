@@ -6,6 +6,7 @@ public class BulletPiercingDamageSender : DamageSender
 {
     [SerializeField] protected BulletPiercingCtrl bulletPiercingCtrl;
     public BulletPiercingCtrl BulletPiercingCtrl => bulletPiercingCtrl;
+    public float calculator;
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -20,7 +21,10 @@ public class BulletPiercingDamageSender : DamageSender
     }
     protected override void Send(DamageReceiver damageReceiver)
     {
-        this.damage = this.bulletPiercingCtrl.CharCtrl.DamageCalculation.CalculateDamage();
+        float baseDamage = GameManager.Instance.SkillCtrl.BulletPiercing.Damage;
+        float damageFromChar = this.bulletPiercingCtrl.CharCtrl.CalculateDamage.GetDamage();
+        this.calculator = Mathf.FloorToInt(damageFromChar * 0.5f);
+        this.damage = baseDamage + calculator;
         damageReceiver.Deduct(this.damage);
         this.DespawnBullet();
     }

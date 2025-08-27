@@ -1,18 +1,26 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using System.Linq;
 
 public class MonsterImpact : MonoBehaviourCtrl
 {
     [SerializeField] protected MonsterEyeCtrl monsterEyeCtrl;
     public MonsterEyeCtrl MonsterEyeCtrl => monsterEyeCtrl;
-    [SerializeField] protected SphereCollider sphereCollider;
-    public SphereCollider SphereCollider => sphereCollider;
+    [SerializeField] private float radius;
+    [SerializeField] private float speedDealDamage;
+    [SerializeField] private LayerMask enemyLayer;
+    public bool isDamaging = false;
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadMonsterEyeCtrl();
-        this.LoadCapsuleCollider();
+    }
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        this.StartDamageZone();
+
     }
     protected virtual void LoadMonsterEyeCtrl()
     {
@@ -20,21 +28,34 @@ public class MonsterImpact : MonoBehaviourCtrl
         this.monsterEyeCtrl = transform.parent.GetComponent<MonsterEyeCtrl>();
         Debug.Log(transform.name + ": LoadMonsterEyeCtrl", gameObject);
     }
-    protected virtual void LoadCapsuleCollider()
+    protected virtual void StartDamageZone()
     {
-        if (this.sphereCollider != null) return;
-        this.sphereCollider = transform.GetComponent<SphereCollider>();
-        this.sphereCollider.isTrigger = true;
-        Debug.Log(transform.name + ": LoadCapsuleCollider", gameObject);
+        if (!isDamaging)
+            StartCoroutine(DealDamageInArea());
+        else
+        {
+            isDamaging = false;
+            StartCoroutine(DealDamageInArea());
+        }
     }
-    public virtual void SetActiveCollider()
+
+    protected virtual IEnumerator DealDamageInArea()
     {
-        this.sphereCollider.enabled = false;
-        this.sphereCollider.enabled = true;
+        isDamaging = true;
+        while (isDamaging)
+        {
+            Collider2D[] enemies = Physics2D.OverlapCircleAll(transform.position, this.radius, enemyLayer);
+            foreach (Collider2D enemy in enemies)
+            {
+                this.MonsterEyeCtrl.MonsterEyeDamageSender.Send(enemy.transform.parent); 
+            }
+            yield return new WaitForSeconds(this.speedDealDamage);
+        }
     }
-    private void OnTriggerEnter(Collider other)
+    public virtual void SetStats(float radius)
     {
-        Debug.LogWarning("Error");
-        this.MonsterEyeCtrl.MonsterEyeDamageSender.Send(other.transform.parent);
+        this.radius = radius;
+        this.speedDealDamage = monsterEyeCtrl.MonsterEye.countDownSkill;
+        transform.localScale = Vector3.one * radius * 2f;
     }
 }

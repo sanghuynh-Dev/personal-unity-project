@@ -23,7 +23,7 @@ public class JadeSatffDamageSender : DamageSender
         Debug.LogWarning(transform.name + " Impact: " + damageReceiver.name);
 
         float baseDamage = GameManager.Instance.SkillCtrl.JadeStaff.Damage;
-        float damageFromChar = this.jadeStaffCtrl.CharCtrl.DamageCalculation.GetDamage();
+        float damageFromChar = this.jadeStaffCtrl.CharCtrl.CalculateDamage.GetDamage();
         this.calculator = Mathf.FloorToInt(damageFromChar * 0.5f);
         this.damage = baseDamage + calculator;
         damageReceiver.Deduct(this.damage);

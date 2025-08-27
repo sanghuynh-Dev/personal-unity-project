@@ -10,5 +10,5 @@ public class SkillsIndex
     public float speedlimit;
     public float damage;
     public string noteSkill = "";
-    public Vector3 scaleSkills; 
+    public float radius; 
 }

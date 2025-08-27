@@ -50,7 +50,7 @@ public class UpgradeIndexBasic : UpgradeButtonBase
     }
     protected virtual void SetDamage()
     {
-        CharCtrl.Instance.DamageCalculation.GetDamageFromUpGradeIndexBasic(this.addDamage);
+        CharCtrl.Instance.CalculateDamage.GetDamageFromUpGradeIndexBasic(this.addDamage);
         this.uIButtonKey.CtrlHotKey.FinishEvent();
     }
 }

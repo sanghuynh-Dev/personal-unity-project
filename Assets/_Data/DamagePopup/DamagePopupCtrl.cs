@@ -4,19 +4,19 @@ using UnityEngine;
 
 public class DamagePopupCtrl : MonoBehaviourCtrl
 {
-    [SerializeField] protected Transform pfDamagePopup;
-    public Transform PfDamagePopup => pfDamagePopup;
+    [SerializeField] protected DamagePopupDespawn damagePopupDespawn;
+    public DamagePopupDespawn DamagePopupDespawn => damagePopupDespawn;
 
    
     protected override void LoadComponents()
     {
         base.LoadComponents();
-        this.LoadPfDamagePopup();
+        this.LoadDamagePopupDespawn();
     }
-    public virtual void LoadPfDamagePopup()
+    public virtual void LoadDamagePopupDespawn()
     {
-        if (this.pfDamagePopup != null) return;
-        this.pfDamagePopup = Resources.Load<Transform>("DamagePopup" + "/" + transform.name);
-        Debug.Log(transform.name + ": LoadPfDamagePopup", gameObject);
+        if (this.damagePopupDespawn != null) return;
+        this.damagePopupDespawn = transform.GetComponentInChildren<DamagePopupDespawn>();
+        Debug.Log(transform.name + ": LoadDamagePopupDespawn", gameObject);
     }
 }

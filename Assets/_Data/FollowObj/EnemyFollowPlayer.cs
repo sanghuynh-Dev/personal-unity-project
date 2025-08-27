@@ -57,7 +57,7 @@ public class EnemyFollowPlayer : FollowTarget
             Vector2 perpendicular = Vector2.Perpendicular(dir);
             Vector2 jitter = perpendicular * Random.Range(-2f,2f);
             move += jitter * Time.fixedDeltaTime;
-            Debug.Log("ismove");
+            //Debug.Log("ismove");
         }
 
         this.enemyCtrl.Rigidbody2D.MovePosition(this.enemyCtrl.Rigidbody2D.position + move);

@@ -14,6 +14,8 @@ public class SkillCtrl : MonoBehaviourCtrl
     public MonsterEye MonsterEye => monsterEye;
     [SerializeField] protected JadeStaff jadeStaff;
     public JadeStaff JadeStaff => jadeStaff;
+    [SerializeField] protected BasicAttack basicAttack;
+    public BasicAttack BasicAttack => basicAttack;
     [SerializeField] protected SkillManager skillManager;
     public SkillManager SkillManager => skillManager;
 
@@ -32,6 +34,13 @@ public class SkillCtrl : MonoBehaviourCtrl
         this.LoadBulletPiercing();
         this.LoadSkillManager();
         this.LoadJadeStaff();
+        this.LoadBasicAttack();
+    }
+    protected virtual void LoadBasicAttack()
+    {
+        if (this.basicAttack != null) return;
+        this.basicAttack = transform.GetComponentInChildren<BasicAttack>();
+        Debug.Log(transform.name + ": LoadBasicAttack", gameObject);
     }
     protected virtual void LoadSkillManager()
     {

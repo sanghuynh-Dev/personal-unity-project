@@ -13,10 +13,7 @@ public class MonsterEye : Skill_IndexCtrl
         gameObject.SetActive(false);
     }
 
-    protected virtual void Update()
-    {
-        this.TimeDuration();
-    }
+
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -28,13 +25,6 @@ public class MonsterEye : Skill_IndexCtrl
         this.monsterEyeCtrl = transform.GetComponent<MonsterEyeCtrl>();
         Debug.Log(transform.name + ": LoadMonsterEyeCtrl", gameObject);
     }
-    protected virtual void TimeDuration()
-    {
-        this.timer += Time.deltaTime;
-        if (this.timer < this.countDownSkill) return;
-        this.monsterEyeCtrl.MonsterImpact.SetActiveCollider();
-        this.timer = 0f;
-    }
    
     public override string GetNameRes()
     {
@@ -45,6 +35,6 @@ public class MonsterEye : Skill_IndexCtrl
     {
         this.damage = skillsIndex.damage;
         this.countDownSkill = skillsIndex.speedlimit;
-        this.transform.localScale = skillsIndex.scaleSkills;
+        MonsterEyeCtrl.MonsterImpact.SetStats(skillsIndex.radius);
     }
 }

@@ -1,24 +1,23 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
-[RequireComponent(typeof(Rigidbody))]
-[RequireComponent(typeof(CapsuleCollider))]
+[RequireComponent(typeof(CapsuleCollider2D))]
 
 public class ArrowOfJudgementImpact : MonoBehaviourCtrl
 {
     [SerializeField] protected ArrowOfJudgementCtrl arrowOfJudgementCtrl;
     public ArrowOfJudgementCtrl ArrowOfJudgementCtrl => arrowOfJudgementCtrl;
-    [SerializeField] protected CapsuleCollider capsuleCollider;
-    public CapsuleCollider CapsuleCollider => capsuleCollider;
-    [SerializeField] protected Rigidbody rb;
-    public Rigidbody Rb => rb;
+    [SerializeField] protected CapsuleCollider2D capsuleCollider2D;
+    public CapsuleCollider2D CapsuleCollider2D => capsuleCollider2D;
+    [SerializeField] protected Rigidbody2D rb;
+    public Rigidbody2D Rb => rb;
 
 
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadCapsuleCollider();
-        this.LoadRigidbody();
+        this.LoadRigidbody2D();
         this.LoadArrowOfJudgementCtrl();
     }
     protected virtual void LoadArrowOfJudgementCtrl()
@@ -29,22 +28,22 @@ public class ArrowOfJudgementImpact : MonoBehaviourCtrl
     }
     protected virtual void LoadCapsuleCollider()
     {
-        if (this.capsuleCollider != null) return;
-        this.capsuleCollider = transform.GetComponent<CapsuleCollider>();
-        this.capsuleCollider.isTrigger = true;
+        if (this.capsuleCollider2D != null) return;
+        this.capsuleCollider2D = transform.GetComponent<CapsuleCollider2D>();
+        this.capsuleCollider2D.isTrigger = true;
         Debug.Log(transform.name + ": LoadCapsuleCollider", gameObject);
     }
-    protected virtual void LoadRigidbody()
+    protected virtual void LoadRigidbody2D()
     {
         if (this.rb != null) return;
-        this.rb = transform.GetComponent<Rigidbody>();
+        this.rb = transform.parent.GetComponent<Rigidbody2D>();
         this.rb.isKinematic = true;
-        Debug.Log(transform.name + ": LoadRigidbody", gameObject);
+        Debug.Log(transform.name + ": LoadRigidbody2D", gameObject);
     }
 
 
-    private void OnTriggerEnter(Collider other)
+    protected void OnTriggerEnter2D(Collider2D collision)
     {
-        this.ArrowOfJudgementCtrl.ArrowOfJudgementDamageSender.Send(other.transform.parent);
+        this.ArrowOfJudgementCtrl.ArrowOfJudgementDamageSender.Send(collision.transform.parent);
     }
 }

@@ -20,7 +20,7 @@ public class BulletDamageSender : DamageSender
     }
     protected override void Send(DamageReceiver damageReceiver)
     {
-        this.damage = this.bulletCtrl.CharCtrl.DamageCalculation.CalculateDamage();
+        this.damage = this.bulletCtrl.CharCtrl.CalculateDamage._CalculateDamage();
         damageReceiver.Deduct(this.damage);
         this.DespawnBullet();
     }

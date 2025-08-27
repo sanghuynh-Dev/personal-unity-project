@@ -15,15 +15,16 @@ public class BulletPiercing : Skill_IndexCtrl
     }
     protected virtual void Update()
     {
-        this.TimeDuration();
+        this.TimeCountDown();
     }
 
     public override void SetIndex(SkillsIndex skillsIndex)
     {
         this.bullet = skillsIndex.objNumber;
+        this.damage = skillsIndex.damage;
         this.countDownSkill = skillsIndex.speedlimit;
     }
-    protected virtual void TimeDuration()
+    protected virtual void TimeCountDown()
     {
         this.timer += Time.deltaTime;
         if (this.timer < this.countDownSkill) return;

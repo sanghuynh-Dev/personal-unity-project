@@ -66,14 +66,14 @@ public class ObjDeathEffectCtrl : EnemyAbstractCtrl, IObjEventObserver
     public void StartEvent()
     {
         this.enemyCtrl.EnemyFollowPlayer.gameObject.SetActive(false);
-        this.enemyCtrl.EnemyImpact.SphereCollider.enabled = false;
+        this.enemyCtrl.EnemyImpact.BoxCollider2D.enabled = false;
         this.OnableEffect();
     }
 
     public void FinishEvent()
     {
         this.enemyCtrl.EnemyFollowPlayer.gameObject.SetActive(true);
-        this.enemyCtrl.EnemyImpact.SphereCollider.enabled = true;
+        this.enemyCtrl.EnemyImpact.BoxCollider2D.enabled = true;
         this.DisableEffect();
     }
 }

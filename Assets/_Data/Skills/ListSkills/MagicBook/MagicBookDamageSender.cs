@@ -21,7 +21,7 @@ public class MagicBookDamageSender : DamageSender
     protected override void Send(DamageReceiver damageReceiver)
     {
         float baseDamage = GameManager.Instance.SkillCtrl.MagicBook.Damage;
-        float damageFromChar = this.magicBookCtrl.CharCtrl.DamageCalculation.GetDamage();
+        float damageFromChar = this.magicBookCtrl.CharCtrl.CalculateDamage.GetDamage();
         this.calculator = Mathf.FloorToInt(damageFromChar * 0.5f);
         this.damage = baseDamage + calculator;
         damageReceiver.Deduct(this.damage);

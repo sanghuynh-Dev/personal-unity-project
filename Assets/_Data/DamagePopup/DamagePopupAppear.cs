@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class DamagePopupAppear : MonoBehaviourCtrl
+public class DamagePopupAppear : DamagePopupabstract
 {
     [SerializeField] protected TextMeshPro textMesh;
     [SerializeField] protected float moveYSpeed = 1f;
@@ -16,6 +16,14 @@ public class DamagePopupAppear : MonoBehaviourCtrl
         this.AnimDamagePopup();
     }
 
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        disAppearTimer = 1f;
+        disAppearSpeed = 3f;
+        textColor.a = 1f; 
+        textMesh.color = textColor;
+    }
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -48,6 +56,6 @@ public class DamagePopupAppear : MonoBehaviourCtrl
             this.textMesh.color = this.textColor;
         }
         if (this.textColor.a > 0) return;
-        Destroy(transform.parent.gameObject);
+        this.damagePopupCtrl.DamagePopupDespawn.DespawnObj();
     }
 }

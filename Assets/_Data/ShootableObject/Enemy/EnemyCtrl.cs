@@ -37,6 +37,7 @@ public class EnemyCtrl : ShootableObjectCtrl
     {
         if (this.enemyImpact != null) return;
         this.enemyImpact = transform.GetComponentInChildren<EnemyImpact>();
+        //this.enemyImpact.enabled = true;
         Debug.Log(transform.name + ": LoadEnemyImpact", gameObject);
     }
     protected virtual void LoadEnemyDamageReceiver()
@@ -68,6 +69,8 @@ public class EnemyCtrl : ShootableObjectCtrl
         }
         //Debug.Log(transform.name + ": LoadFadeAway", gameObject);
     }
+
+    
     protected override string GetObjectByString()
     {
         return TypeCode.Enemy.ToString();

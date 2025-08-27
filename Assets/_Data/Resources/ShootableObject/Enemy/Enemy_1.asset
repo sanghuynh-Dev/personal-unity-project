@@ -15,7 +15,7 @@ MonoBehaviour:
   avatar: {fileID: 0}
   nameObj: ShootableObject
   typeCode: 1
-  maxHp: 20
+  maxHp: 7
   damage: 4
   moveSpeed: 4
   id_Object: 

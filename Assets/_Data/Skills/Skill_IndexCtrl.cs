@@ -12,7 +12,7 @@ public abstract class Skill_IndexCtrl : MonoBehaviourCtrl
     public int LevelMax => levelMax;
     [SerializeField] protected float damage = 0;
     public float Damage => damage;
-    [SerializeField] protected float countDownSkill = 6f;
+    public float countDownSkill = 6f;
     [SerializeField] protected float timer = 0;
     [SerializeField] protected bool isReady;
     protected override void LoadComponents()

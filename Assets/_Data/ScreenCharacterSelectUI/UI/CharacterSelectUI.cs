@@ -11,14 +11,23 @@ public class CharacterSelectUI : MonoBehaviourCtrl
     public Transform characterGrid;
     public GameObject characterButtonPrefab;
 
-    private ShootableObjectSO selectedCharacter;
-
+    [SerializeField] protected CharInfoCtrl charInfoCtrl;
     protected override void Start()
     {
         base.Start();
         this.LoadCharacter();
     }
 
+    protected override void LoadComponents()
+    {
+        base.LoadComponents();
+        this.LoadCharInfoCtrl();
+    }
+    protected virtual void LoadCharInfoCtrl()
+    {
+        if (this.charInfoCtrl != null) return;
+        this.charInfoCtrl = GameObject.Find("CharacterInfoPanel").GetComponent<CharInfoCtrl>();
+    }
     protected virtual void LoadCharacter()
     {
         Debug.Log("SelectedCharacter = " + PlayerPrefs.GetString("SelectedCharacter"));
@@ -33,6 +42,7 @@ public class CharacterSelectUI : MonoBehaviourCtrl
             btn.GetComponent<Button>().onClick.AddListener(() =>
             {
                 characterDataSO = character;
+                this.charInfoCtrl.LoadStats(this.characterDataSO);
                 Debug.Log("Selected: " + character.name);
             });
         }

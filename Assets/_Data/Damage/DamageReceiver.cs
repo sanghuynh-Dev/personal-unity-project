@@ -40,7 +40,7 @@ public abstract class DamageReceiver : MonoBehaviourCtrl
         if (this.hp <= 0) this.hp = 0;
         this.CheckIsDead();
     }
-    protected virtual bool IsDead()
+    public virtual bool IsDead()
     {
         return this.hp <= 0;
     } 

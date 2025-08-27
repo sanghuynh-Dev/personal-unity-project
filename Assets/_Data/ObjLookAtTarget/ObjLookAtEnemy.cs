@@ -34,11 +34,11 @@ public class ObjLookAtEnemy : ObjLookAtTarget
     }
     protected virtual void FindNewTarget()
     {
-        Collider[] enemies = Physics.OverlapBox(transform.position, boxHalfExtents, Quaternion.identity, enemyLayerMask);
+        Collider2D[] enemies = Physics2D.OverlapBoxAll(transform.position, boxHalfExtents * 2f, 0f, enemyLayerMask);
         float shortestDistance = Mathf.Infinity;
         Transform nearestEnemy = null;
 
-        foreach(Collider enemy in enemies)
+        foreach(Collider2D enemy in enemies)
         {
             float distance = Vector3.Distance(transform.position, enemy.transform.position);
             if(distance < shortestDistance)

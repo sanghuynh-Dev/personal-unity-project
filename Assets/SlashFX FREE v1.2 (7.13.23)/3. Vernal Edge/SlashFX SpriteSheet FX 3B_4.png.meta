@@ -1,0 +1,1047 @@
+fileFormatVersion: 2
+guid: b66577d2e923b4940bb564ec0e1ec147
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMasterTextureLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_0
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 776be1a5b39710e43bd06a66a36fbb92
+      internalID: -811967523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_1
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b074ab83fceabb4aa689e6f9e3f032d
+      internalID: -688196647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_2
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3dc99448f6f0a624ca7360f02d1000f4
+      internalID: -881127914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_3
+      rect:
+        serializedVersion: 2
+        x: 749
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d815548226fa83347833fffc95526e7a
+      internalID: 308533745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_4
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6372d1b5b9ec964aa98beafca7f881f
+      internalID: 1252589634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_5
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24cc58c6a2b1ddb43a3ea4b303ff8091
+      internalID: 801883463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_6
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 21435921dd8234b44a402ffbc6149d51
+      internalID: -873109553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_7
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 389eade73e8f6e64ea1e9926454e9221
+      internalID: -1575256634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_8
+      rect:
+        serializedVersion: 2
+        x: 1754
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b73ae2d5227cf4b47a246401dc42617a
+      internalID: 1732231051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_9
+      rect:
+        serializedVersion: 2
+        x: 1955
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace77a58ee807b6468c55c5a1f5dd2d3
+      internalID: -1100154109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_10
+      rect:
+        serializedVersion: 2
+        x: 2357
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ace13cbb12fdebe41aedd016b9fb73de
+      internalID: -647722379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_11
+      rect:
+        serializedVersion: 2
+        x: 2558
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47bb7fd546ba281449c2fe00e0385aa9
+      internalID: 33659146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_12
+      rect:
+        serializedVersion: 2
+        x: 2759
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4562aea45b9fc874bb129a15d58f5d7d
+      internalID: -1026809837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_13
+      rect:
+        serializedVersion: 2
+        x: 2960
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a881a2045ab4c0439ebe8402918a77d
+      internalID: 528732321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_14
+      rect:
+        serializedVersion: 2
+        x: 3161
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad427d1d0cd19c04b940612de85cf91f
+      internalID: -1994469773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_15
+      rect:
+        serializedVersion: 2
+        x: 3362
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ed09b735ce06a44aaf6e146079b063
+      internalID: 424838391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_16
+      rect:
+        serializedVersion: 2
+        x: 3563
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc6437325b269e449b45aabb3cb5826b
+      internalID: -453460660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_17
+      rect:
+        serializedVersion: 2
+        x: 3764
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ee55362faa00e554291adc2594c7b622
+      internalID: -731240753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_18
+      rect:
+        serializedVersion: 2
+        x: 3965
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5b14d48b0a7067d4aa60a16ddab8031b
+      internalID: 279929510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_19
+      rect:
+        serializedVersion: 2
+        x: 4166
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 02efacc6e99576f43bbfaf3eea64e3a4
+      internalID: 587822783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_20
+      rect:
+        serializedVersion: 2
+        x: 4568
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a17d8a80b79ca6f4f9cfafe0c72118d4
+      internalID: 674810622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_21
+      rect:
+        serializedVersion: 2
+        x: 4769
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4554f0c1aed5b6b4cbf82296f07f6ccc
+      internalID: 1412114285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_22
+      rect:
+        serializedVersion: 2
+        x: 4970
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce8917433d7b8448994c8d054f00985
+      internalID: -292131813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_23
+      rect:
+        serializedVersion: 2
+        x: 5171
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46bff7ff4b9db774a8c37802360d045b
+      internalID: -1326702911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_24
+      rect:
+        serializedVersion: 2
+        x: 5372
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a69e2110bf037249b51e744d17b05e4
+      internalID: -1809567888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_25
+      rect:
+        serializedVersion: 2
+        x: 5573
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f2c78c3fa03366a478522eaad95a77fb
+      internalID: -970344649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_26
+      rect:
+        serializedVersion: 2
+        x: 5774
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3c44b17c9f32b584aab8acc7a34c64e0
+      internalID: -1354974330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_27
+      rect:
+        serializedVersion: 2
+        x: 5975
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8a286a458c8778c4ab89a818c8cf0e0f
+      internalID: -832633794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_28
+      rect:
+        serializedVersion: 2
+        x: 6176
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f856ee31dca9a2c49914849a0990a071
+      internalID: -160163469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_29
+      rect:
+        serializedVersion: 2
+        x: 6377
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f93242c9878f9dc4ca0062840feaae3f
+      internalID: 1623726487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_30
+      rect:
+        serializedVersion: 2
+        x: 6578
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ef9559456c16704a8687db96fba3ebb
+      internalID: -1849682876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_31
+      rect:
+        serializedVersion: 2
+        x: 6779
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d87ceeefda8f9694a93a44c11d046f2c
+      internalID: -1168774905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_32
+      rect:
+        serializedVersion: 2
+        x: 6980
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: df786098110cae24fb63bc2887cd8606
+      internalID: 1177911251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_33
+      rect:
+        serializedVersion: 2
+        x: 7181
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f481c703e8f08ce4aac06f3e345cabd8
+      internalID: -1438302876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_34
+      rect:
+        serializedVersion: 2
+        x: 7382
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64de14b31ad96bd49b8b9c6659e8acc1
+      internalID: 1617566983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_35
+      rect:
+        serializedVersion: 2
+        x: 7583
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: efbc5575ece46e14289277eb48dd5fdf
+      internalID: 764516998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_36
+      rect:
+        serializedVersion: 2
+        x: 7784
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1721ad59e43bce345b7e235b60cef141
+      internalID: 1140496764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_37
+      rect:
+        serializedVersion: 2
+        x: 7985
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62e4f4ef251db3c4893728c57d251d15
+      internalID: -645270317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_38
+      rect:
+        serializedVersion: 2
+        x: 8186
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: eb746813e7530c741ad603ab19d96442
+      internalID: 2046771348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_39
+      rect:
+        serializedVersion: 2
+        x: 8387
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd505b0f5dbff514181d0d99876c512d
+      internalID: -172435924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_40
+      rect:
+        serializedVersion: 2
+        x: 8588
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: abc41d52fe6fb46478218093f6d64844
+      internalID: 1730488713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SlashFX SpriteSheet FX 3B_4_41
+      rect:
+        serializedVersion: 2
+        x: 8789
+        y: 0
+        width: 201.55556
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 62856318ba255a8429a698f5fa5d6f91
+      internalID: -1684060840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      SlashFX SpriteSheet FX 3B_4_0: -811967523
+      SlashFX SpriteSheet FX 3B_4_1: -688196647
+      SlashFX SpriteSheet FX 3B_4_10: -647722379
+      SlashFX SpriteSheet FX 3B_4_11: 33659146
+      SlashFX SpriteSheet FX 3B_4_12: -1026809837
+      SlashFX SpriteSheet FX 3B_4_13: 528732321
+      SlashFX SpriteSheet FX 3B_4_14: -1994469773
+      SlashFX SpriteSheet FX 3B_4_15: 424838391
+      SlashFX SpriteSheet FX 3B_4_16: -453460660
+      SlashFX SpriteSheet FX 3B_4_17: -731240753
+      SlashFX SpriteSheet FX 3B_4_18: 279929510
+      SlashFX SpriteSheet FX 3B_4_19: 587822783
+      SlashFX SpriteSheet FX 3B_4_2: -881127914
+      SlashFX SpriteSheet FX 3B_4_20: 674810622
+      SlashFX SpriteSheet FX 3B_4_21: 1412114285
+      SlashFX SpriteSheet FX 3B_4_22: -292131813
+      SlashFX SpriteSheet FX 3B_4_23: -1326702911
+      SlashFX SpriteSheet FX 3B_4_24: -1809567888
+      SlashFX SpriteSheet FX 3B_4_25: -970344649
+      SlashFX SpriteSheet FX 3B_4_26: -1354974330
+      SlashFX SpriteSheet FX 3B_4_27: -832633794
+      SlashFX SpriteSheet FX 3B_4_28: -160163469
+      SlashFX SpriteSheet FX 3B_4_29: 1623726487
+      SlashFX SpriteSheet FX 3B_4_3: 308533745
+      SlashFX SpriteSheet FX 3B_4_30: -1849682876
+      SlashFX SpriteSheet FX 3B_4_31: -1168774905
+      SlashFX SpriteSheet FX 3B_4_32: 1177911251
+      SlashFX SpriteSheet FX 3B_4_33: -1438302876
+      SlashFX SpriteSheet FX 3B_4_34: 1617566983
+      SlashFX SpriteSheet FX 3B_4_35: 764516998
+      SlashFX SpriteSheet FX 3B_4_36: 1140496764
+      SlashFX SpriteSheet FX 3B_4_37: -645270317
+      SlashFX SpriteSheet FX 3B_4_38: 2046771348
+      SlashFX SpriteSheet FX 3B_4_39: -172435924
+      SlashFX SpriteSheet FX 3B_4_4: 1252589634
+      SlashFX SpriteSheet FX 3B_4_40: 1730488713
+      SlashFX SpriteSheet FX 3B_4_41: -1684060840
+      SlashFX SpriteSheet FX 3B_4_5: 801883463
+      SlashFX SpriteSheet FX 3B_4_6: -873109553
+      SlashFX SpriteSheet FX 3B_4_7: -1575256634
+      SlashFX SpriteSheet FX 3B_4_8: 1732231051
+      SlashFX SpriteSheet FX 3B_4_9: -1100154109
+  spritePackingTag: 
+  pSDRemoveMatte: 0
+  pSDShowRemoveMatteOption: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

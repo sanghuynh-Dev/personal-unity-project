@@ -6,6 +6,6 @@ using UnityEngine;
 public class SkillSo : ScriptableObject
 {
     public Sprite image;
-    public int levelMax = 5;
+    public int levelMax = 7;
     public List<SkillsIndex> listUpgrade;
 }

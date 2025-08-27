@@ -20,8 +20,10 @@ public class MonsterEyeDamageSender : DamageSender
     }
     protected override void Send(DamageReceiver damageReceiver)
     {
+        Debug.LogWarning("RUNNNNNNNNNNNNNNNN");
+
         float baseDamage = this.monsterEyeCtrl.MonsterEye.Damage;
-        float damageFromChar = this.monsterEyeCtrl.CharCtrl.DamageCalculation.GetDamage();
+        float damageFromChar = this.monsterEyeCtrl.CharCtrl.CalculateDamage.GetDamage();
         this.calculator = Mathf.FloorToInt(damageFromChar * 0.5f);
         this.damage = baseDamage + calculator;
         damageReceiver.Deduct(this.damage);

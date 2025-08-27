@@ -12,41 +12,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e57efbb746478cb4a84e431021c46b6c, type: 3}
   m_Name: MonsterEye
   m_EditorClassIdentifier: 
-  image: {fileID: 21300000, guid: 4461c87bad5222349b14c22b26d43b95, type: 3}
+  image: {fileID: 21300000, guid: e15fd30b27b3aaf4aa7b40e9d65e05a1, type: 3}
   levelMax: 7
   listUpgrade:
   - objNumber: 0
-    speedlimit: 1
-    damage: 8
+    speedlimit: 0.75
+    damage: 7
     noteSkill: 
-    scaleSkills: {x: 4, y: 4, z: 0}
+    radius: 3
   - objNumber: 0
-    speedlimit: 1
-    damage: 10
+    speedlimit: 0.75
+    damage: 11
     noteSkill: 
-    scaleSkills: {x: 4, y: 4, z: 0}
+    radius: 4
   - objNumber: 0
-    speedlimit: 1
-    damage: 10
+    speedlimit: 0.75
+    damage: 13
     noteSkill: 
-    scaleSkills: {x: 4.5, y: 4.5, z: 0}
+    radius: 4
   - objNumber: 0
-    speedlimit: 1
-    damage: 12
+    speedlimit: 0.75
+    damage: 13
     noteSkill: 
-    scaleSkills: {x: 4.5, y: 4.5, z: 0}
+    radius: 5
   - objNumber: 0
-    speedlimit: 1
-    damage: 12
-    noteSkill: 
-    scaleSkills: {x: 5, y: 5, z: 0}
-  - objNumber: 0
-    speedlimit: 1
+    speedlimit: 0.75
     damage: 16
     noteSkill: 
-    scaleSkills: {x: 5, y: 5, z: 0}
+    radius: 5
   - objNumber: 0
-    speedlimit: 1
+    speedlimit: 0.75
+    damage: 17
+    noteSkill: 
+    radius: 6
+  - objNumber: 0
+    speedlimit: 0.75
     damage: 20
     noteSkill: 
-    scaleSkills: {x: 6, y: 6, z: 0}
+    radius: 7

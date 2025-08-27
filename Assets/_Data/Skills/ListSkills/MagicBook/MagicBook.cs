@@ -5,7 +5,7 @@ using UnityEngine;
 public class MagicBook : Skill_IndexCtrl
 {
     [Header("Magic Book")]
-    [SerializeField] protected float radius = 3f;
+    [SerializeField] protected float radius = 5f;
     [SerializeField] protected float bookNumber;
 
     protected override void Start()
@@ -36,7 +36,10 @@ public class MagicBook : Skill_IndexCtrl
 
         for (int i = 0; i < this.bookNumber; i++)
         {
-            Transform prefab = skillSpawner.Spawn(namePrefab, transform.position, Quaternion.identity);
+            float radian = angle * Mathf.Deg2Rad;
+            Vector3 spawnPos = transform.position + new Vector3(Mathf.Cos(radian), Mathf.Sin(radian), 0) * radius;
+
+            Transform prefab = skillSpawner.Spawn(namePrefab, spawnPos, Quaternion.identity);
             RotateAround rotateAround = prefab.GetComponentInChildren<RotateAround>();
             rotateAround.SetAngle(angle);
 

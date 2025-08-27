@@ -35,11 +35,17 @@ public class EnemyDamageReceiver : DamageReceiver
     }
     protected override IEnumerator OnDeadStartCoroutine()
     {
+        this.ImpactEnable();
         this.OnDeadDrop();
         yield return StartCoroutine(this.Fading());
         this.Despawn();
     }
-
+    protected virtual void ImpactEnable()
+    {
+        bool condition = this.IsDead();
+        if (!condition) return;
+        this.enemyCtrl.EnemyImpact.enabled = false;
+    }
     public virtual void OnDeadDrop()
     {
         Vector3 pos = transform.position;
@@ -49,7 +55,7 @@ public class EnemyDamageReceiver : DamageReceiver
     protected virtual IEnumerator Fading()
     {
         this.enemyCtrl.ObjDeathEffectCtrl.IsDead();
-        float time = this.enemyCtrl.FadeAway.Duration;
+        float time = 0.6f  /*this.enemyCtrl.FadeAway.Duration*/;
         yield return new WaitForSeconds(time);
     }
 

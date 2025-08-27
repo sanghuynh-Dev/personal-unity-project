@@ -9,6 +9,6 @@ public class CharacterDataSO : ScriptableObject
     public GameObject prefab;
     public bool isUnlocked;
     public int maxHp;
-    public float moveSpeed;
     public int damage;
+    public float moveSpeed;
 }
