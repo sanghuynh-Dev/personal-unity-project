@@ -4,25 +4,28 @@ using UnityEngine;
 
 public class GameManager : MonoBehaviourCtrl
 {
-    protected static GameManager instance; 
+    protected static GameManager instance;
     public static GameManager Instance => instance;
 
     [SerializeField] protected Level level;
     public Level Level => level;
     [SerializeField] protected SkillCtrl skillCtrl;
     public SkillCtrl SkillCtrl => skillCtrl;
-    [SerializeField] protected ListTarget listTarget;
-    public ListTarget ListTarget => listTarget;
 
     [SerializeField] protected TimerCtrl timerCtrl;
     public TimerCtrl TimerCtrl => timerCtrl;
+    [SerializeField] protected CoinManager coinManager;
+    public CoinManager CoinManager => coinManager;
+    [SerializeField] protected GearCtrl gearCtrl;
+    public GearCtrl GearCtrl => gearCtrl;
+
 
     [SerializeField] protected bool isShow;
     public bool IsShow => isShow;
     protected override void Awake()
     {
         base.Awake();
-        if(GameManager.instance != null) Debug.Log("only one singleton");
+        if (GameManager.instance != null) Debug.Log("only one singleton");
         GameManager.instance = this;
     }
 
@@ -31,8 +34,21 @@ public class GameManager : MonoBehaviourCtrl
         base.LoadComponents();
         this.LoadLevel();
         this.LoadSkillCtrl();
-        this.LoadListTarget();
         this.LoadTimerCtrl();
+        this.LoadGearCtrl();
+        this.Loadcoin();
+    }
+    protected virtual void LoadGearCtrl()
+    {
+        if (this.gearCtrl != null) return;
+        this.gearCtrl = transform.GetComponentInChildren<GearCtrl>();
+        Debug.Log(transform.name + ": LoadGearCtrl", gameObject);
+    }
+    protected virtual void Loadcoin()
+    {
+        if (this.coinManager != null) return;
+        this.coinManager = transform.GetComponentInChildren<CoinManager>();
+        Debug.Log(transform.name + ": Loadcoin", gameObject);
     }
     protected virtual void LoadTimerCtrl()
     {
@@ -52,16 +68,10 @@ public class GameManager : MonoBehaviourCtrl
         this.level = transform.GetComponentInChildren<Level>();
         Debug.Log(transform.name + ": LoadLevel", gameObject);
     }
-    protected virtual void LoadListTarget()
-    {
-        if (this.listTarget != null) return;
-        this.listTarget = transform.GetComponentInChildren<ListTarget>();
-        Debug.Log(transform.name + ": LoadListTarget", gameObject);
-    }
-
     public virtual bool CheckIsShowDetailedInfo()
     {
         if (this.isShow == true) return true;
         return false;
     }
+
 }

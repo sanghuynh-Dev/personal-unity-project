@@ -24,14 +24,6 @@ public class AvatarShaking : MonoBehaviourCtrl
         base.Start();
         originalPosition = transform.localPosition;
     }
-
-    protected virtual void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            TriggerShake();
-        }
-    }
     public void TriggerShake()
     {
         if (!isShaking)

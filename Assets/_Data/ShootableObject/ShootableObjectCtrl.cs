@@ -6,10 +6,12 @@ public abstract class ShootableObjectCtrl : MonoBehaviourCtrl
 {
     [SerializeField] protected FlipEnemy flipEnemy;
     public FlipEnemy FlipEnemy => flipEnemy;
+    [SerializeField] protected EnemyDespawn enemyDespawn;
+    public EnemyDespawn EnemyDespawn => enemyDespawn;
     [SerializeField] protected EnemyFollowPlayer enemyFollowPlayer;
     public EnemyFollowPlayer EnemyFollowPlayer => enemyFollowPlayer;
-    [SerializeField] protected ObjLookAtPLayer objLookAtPLayer;
-    public ObjLookAtPLayer ObjLookAtPLayer => objLookAtPLayer;
+    [SerializeField] protected AnglePlayer anglePlayer;
+    public AnglePlayer AnglePlayer => anglePlayer;
 
     [SerializeField] protected DamageReceiver damageReceiver;
     public DamageReceiver DamageReceiver => damageReceiver;
@@ -33,8 +35,15 @@ public abstract class ShootableObjectCtrl : MonoBehaviourCtrl
         this.LoadDamageFlash();
         this.LoadObjDeathEffectCtrl();
         this.LoadEnemyFollowPlayer();
+        this.LoadEnemyDespawn();
         this.LoadSpriteRenderer();
 
+    }
+    protected virtual void LoadEnemyDespawn()
+    {
+        if (this.enemyDespawn != null) return;
+        this.enemyDespawn = transform.GetComponentInChildren<EnemyDespawn>();
+        Debug.Log(transform.name + ": LoadEnemyDespawn", gameObject);
     }
     protected virtual void LoadEnemyFollowPlayer()
     {
@@ -76,8 +85,8 @@ public abstract class ShootableObjectCtrl : MonoBehaviourCtrl
     }
     protected virtual void LoadObjLookAtPLayer()
     {
-        if (this.objLookAtPLayer != null) return;
-        this.objLookAtPLayer = transform.GetComponentInChildren<ObjLookAtPLayer>();
+        if (this.anglePlayer != null) return;
+        this.anglePlayer = transform.GetComponentInChildren<AnglePlayer>();
         Debug.Log(transform.name + ": LoadObjLookAtPLayer", gameObject);
     }
     protected virtual void LoadFlipEnemy()

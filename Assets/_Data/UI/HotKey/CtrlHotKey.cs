@@ -57,13 +57,14 @@ public class CtrlHotKey : MonoBehaviourCtrl, IObjEventObserver
     {
         this.uIPanelBackGroundCtrl.SetActiveBackGround(false);
         this.DisableChild();
-        Time.timeScale = 1;
+        PauseManager.Instance.UnPauseGame();
     }
 
     public void StartEvent()
     {
         this.uIPanelBackGroundCtrl.SetActiveBackGround(true);
         this.OnableChild();
-        Time.timeScale = 0;
+        PauseManager.Instance.PauseGame();
+        Debug.LogWarning("unActive");
     }
 }

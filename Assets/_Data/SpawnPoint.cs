@@ -22,6 +22,7 @@ public class SpawnPoint : MonoBehaviourCtrl
     }
     protected virtual void LoadSpawnPoint()
     {
+        if (this.listSpawnPoint.Count > 0) return;
         foreach(Transform child in transform)
         {
             this.listSpawnPoint.Add(child);
@@ -56,4 +57,5 @@ public class SpawnPoint : MonoBehaviourCtrl
         Vector3 pos = new Vector3(spawnPoint.position.x, randomY, spawnPoint.position.z);
         return pos;
     }
+
 }

@@ -9,10 +9,6 @@ public class UpgradeIndexBasic : UpgradeButtonBase
     [SerializeField] protected float addPickUpZone = 0.05f;
     [SerializeField] protected float addDamage = 3f;
 
-    protected override void OnClick()
-    {
-        this.SelectionIndex();
-    }
     protected virtual void SelectionIndex()
     {
         string nameIndex = transform.name;
@@ -52,5 +48,10 @@ public class UpgradeIndexBasic : UpgradeButtonBase
     {
         CharCtrl.Instance.CalculateDamage.GetDamageFromUpGradeIndexBasic(this.addDamage);
         this.uIButtonKey.CtrlHotKey.FinishEvent();
+    }
+
+    protected override void Onclick()
+    {
+        this.SelectionIndex();
     }
 }

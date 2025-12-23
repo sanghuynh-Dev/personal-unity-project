@@ -5,9 +5,15 @@ using UnityEngine;
 public class CalculateDamage : MonoBehaviourCtrl
 {
     [SerializeField] protected float damageFromUpGradeIndexBasic = 0f;
+    [SerializeField] protected float damageBonusFromShopUpGrade = 0f;
     [SerializeField] protected float damageFromChar;
     [SerializeField] protected CharCtrl charCtrl;
     public CharCtrl CharCtrl => charCtrl;
+    protected override void Start()
+    {
+        base.Start();
+        this.SetDamageWhenStart();
+    }
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -19,16 +25,20 @@ public class CalculateDamage : MonoBehaviourCtrl
         this.charCtrl = transform.parent.GetComponent<CharCtrl>();
         Debug.Log(transform.name + ": LoadCharCtrl", gameObject);
     }
+
+    protected virtual void SetDamageWhenStart()
+    {
+        int level = ShopUpgradeManagerInRun.Instance.GetLevel("ATK");
+
+        this.damageFromChar = this.charCtrl.CharacterDataSO.damage;
+        float bonus = Mathf.Round((this.damageFromChar * (level * 0.1f)) * 10f) / 10f;
+        this.damageBonusFromShopUpGrade = Mathf.Round(bonus);
+    }
     public virtual float _CalculateDamage()
     {
-        //this.damageFromChar = this.GetDamageFromChar();
-        //float damageCurrent = this.damageFromChar + this.damageFromUpGradeIndexBasic;
-        return this.damageFromUpGradeIndexBasic;
+        float totalDamage = this.damageFromChar + this.damageBonusFromShopUpGrade + this.damageFromUpGradeIndexBasic;
+        return totalDamage;
     }
-    //protected virtual float GetDamageFromChar()
-    //{
-    //    return this.charCtrl.CharacterDataSO.damage;
-    //}
     public virtual void GetDamageFromUpGradeIndexBasic(float damageBonus)
     {
         this.damageFromUpGradeIndexBasic += damageBonus;

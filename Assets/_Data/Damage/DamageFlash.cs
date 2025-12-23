@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class DamageFlash : EnemyAbstractCtrl
+public class DamageFlash : MonoBehaviourCtrl
 {
     [SerializeField] protected Color _colorFlash = Color.white;
     [SerializeField] protected float flashTimer = 0.25f;
@@ -10,20 +10,11 @@ public class DamageFlash : EnemyAbstractCtrl
     [SerializeField] protected Material material;
 
     private Coroutine DamageFlashCoroutine;
-
-
-    protected override  void OnEnable()
+    protected override void OnEnable()
     {
         this.LoadMaterial();
         this.SetFlashAmount(0);
     }
-    public virtual void LoadMaterial()
-    {
-        if (this.material != null) return;
-        this.material = this.enemyCtrl.FlipEnemy.SpriteRenderer.material;
-        //Debug.Log(transform.name + ": LoadMaterial", gameObject);
-    }
-
     public virtual void CallDamageFlash()
     {
         if (transform.parent.gameObject.activeInHierarchy == false) return;
@@ -46,6 +37,7 @@ public class DamageFlash : EnemyAbstractCtrl
             yield return null;
         }
     }
+    public virtual void LoadMaterial() { }
 
     protected virtual void SetFlashAmount(float amount)
     {

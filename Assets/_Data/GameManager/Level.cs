@@ -23,24 +23,25 @@ public class Level : MonoBehaviourCtrl , IObjEventObserver
     protected virtual void Levelup()
     {
         this.levelCurrent++;
-        this.experienceCurrent -= this.ExperienceToLevelup;
+        this.experienceCurrent -= this.experienceToLevelup;
         this.experienceToLevelup *= 1.23f;
         Debug.Log("Levelup!");
     }
     public virtual void GainExperience(float EXP)
     {
-        this.experienceCurrent += EXP;
+        float result = Mathf.Floor(EXP * 10f) / 10f;
+        this.experienceCurrent += result;
         this.CheckLevelUp();
     }
 
-   
+
     public virtual void ObserverAdd(IObjEventObserver observer)
     {
         this.observers.Add(observer);
     }
     public void StartEvent()
     {
-        foreach(IObjEventObserver child in this.observers)
+        foreach (IObjEventObserver child in this.observers)
         {
             child.StartEvent();
         }

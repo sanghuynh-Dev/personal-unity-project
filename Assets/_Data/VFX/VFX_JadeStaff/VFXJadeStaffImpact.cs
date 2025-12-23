@@ -43,7 +43,7 @@ public class VFXJadeStaffImpact : MonoBehaviourCtrl
 
     private void OnTriggerEnter(Collider other)
     {
-        this._VFXJadeStaffCtrl.JadeSatffDamageSender.Send(other.transform.parent);
+        //this._VFXJadeStaffCtrl.JadeSatffDamageSender.Send(other.transform.parent);
     }
   
 }

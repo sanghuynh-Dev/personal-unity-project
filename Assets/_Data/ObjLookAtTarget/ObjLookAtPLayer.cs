@@ -2,19 +2,20 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class ObjLookAtPLayer : MonoBehaviourCtrl
+public class ObjLookAtPlayer : ObjLookAtTarget
 {
-    [SerializeField] protected float angleNumber;
-    public float AngleNumber => angleNumber;
-
-    protected virtual void FixedUpdate()
+    protected override void FixedUpdate()
     {
-        this.LookAtTarget();
+        this.LoadTarget();
+        base.FixedUpdate();
     }
-    protected virtual void LookAtTarget()
+    protected virtual void LoadTarget()
     {
-        Transform target = PlayerPos.Instance.Target;
-        Vector3 diff = target.position - transform.position;
-        this.angleNumber = Mathf.Atan2(diff.y, diff.x) * Mathf.Rad2Deg;
+        Transform prefab = PlayerHolder.Instance.GetObj();
+        this.targetPosition = prefab.position;
+    }
+    protected override void SetRotation(Quaternion rot)
+    {
+        transform.parent.rotation = rot;
     }
 }

@@ -5,12 +5,11 @@ using UnityEngine;
 
 public class HpText : BaseHp
 {
-   
-    protected virtual void Update()
+    public override void OnUpdate()
     {
+        base.OnUpdate();
         this.UpdateTextHp();
     }
-   
     protected virtual void UpdateTextHp()
     {
         float hpCurrent = charCtrl.DamageReceiver.Hp;

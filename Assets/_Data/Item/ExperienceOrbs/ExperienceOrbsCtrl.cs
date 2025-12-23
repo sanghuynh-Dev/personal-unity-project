@@ -4,27 +4,27 @@ using UnityEngine;
 
 public class ExperienceOrbsCtrl : ItemSOCtrl
 {
-    [SerializeField] protected ExperienceDespawn experienceDespawn;
-    public ExperienceDespawn ExperienceDespawn => experienceDespawn;
-    [SerializeField] protected ExperienceSpawnPos experienceSpawnPos;
-    public ExperienceSpawnPos ExperienceSpawnPos => experienceSpawnPos;
+    [SerializeField] protected ExperiencePoint experiencePoint;
+    public ExperiencePoint ExperiencePoint => experiencePoint;
+    [SerializeField] protected ExperienceModel experienceModel;
+    public ExperienceModel ExperienceModel => experienceModel;
+   
     protected override void LoadComponents()
     {
         base.LoadComponents();
-        this.LoadExperienceDespawn();
-        this.LoadExperienceSpawnPos();
+        this.LoadExperiencePoint();
+        this.LoadExperienceModel();
     }
-
-    protected virtual void LoadExperienceSpawnPos()
+    protected virtual void LoadExperienceModel()
     {
-        if (this.experienceSpawnPos != null) return;
-        this.experienceSpawnPos = transform.GetComponentInChildren<ExperienceSpawnPos>();
-        Debug.Log(transform.name + ": LoadExperienceSpawnPos", gameObject);
+        if (this.experienceModel != null) return;
+        this.experienceModel = transform.GetComponentInChildren<ExperienceModel>();
+        Debug.Log(transform.name + ": LoadExperienceModel", gameObject);
     }
-    protected virtual void LoadExperienceDespawn()
+    protected virtual void LoadExperiencePoint()
     {
-        if (this.experienceDespawn != null) return;
-        this.experienceDespawn = transform.GetComponentInChildren<ExperienceDespawn>();
-        Debug.Log(transform.name + ": LoadExperienceDespawn", gameObject);
+        if (this.experiencePoint != null) return;
+        this.experiencePoint = transform.GetComponentInChildren<ExperiencePoint>();
+        Debug.Log(transform.name + ": LoadExperiencePoint", gameObject);
     }
 }

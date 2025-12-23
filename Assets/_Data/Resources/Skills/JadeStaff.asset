@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: JadeStaff
   m_EditorClassIdentifier: 
   image: {fileID: 21300000, guid: eee8f98194e013547bafffec0823b9ae, type: 3}
+  skillCode: 1
   levelMax: 7
   listUpgrade:
   - objNumber: 2
@@ -20,33 +21,47 @@ MonoBehaviour:
     damage: 7
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 2
     speedlimit: 5
     damage: 13
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 3
     speedlimit: 4
     damage: 13
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 3
     speedlimit: 4
     damage: 15
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 3
     speedlimit: 3.5
     damage: 17
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 4
     speedlimit: 3.5
     damage: 17
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 4
     speedlimit: 3
     damage: 20
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0

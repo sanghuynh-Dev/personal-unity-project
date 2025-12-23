@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ce828260919ecb141804ccef77b59e8f, type: 3}
+  m_Name: Crab
+  m_EditorClassIdentifier: 
+  avatar: {fileID: 0}
+  nameObj: ShootableObject
+  typeCode: 1
+  maxHp: 50
+  damage: 6
+  moveSpeed: 4
+  typeOfEXP: 1
+  dropList:
+  - itemSo: {fileID: 11400000, guid: f036f9f72ee0af64f8cae8a15a59d13a, type: 2}
+    dropRate: 5000
+    minDrop: 0
+    maxDrop: 0
+  - itemSo: {fileID: 11400000, guid: acc50e813c929a04d9d4de36ef03fe1d, type: 2}
+    dropRate: 100000
+    minDrop: 0
+    maxDrop: 0
+  - itemSo: {fileID: 11400000, guid: d796a2075ba01604683e9216c39b2ded, type: 2}
+    dropRate: 10
+    minDrop: 0
+    maxDrop: 0
+  - itemSo: {fileID: 11400000, guid: 6cde7d2ce41d83d41bebec1486d2c8f0, type: 2}
+    dropRate: 10
+    minDrop: 0
+    maxDrop: 0

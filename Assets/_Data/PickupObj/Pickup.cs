@@ -5,6 +5,12 @@ public class Pickup : MonoBehaviourCtrl
 {
     [SerializeField] protected CircleCollider2D circleCollider2D;
     public CircleCollider2D CircleCollider2D => circleCollider2D;
+    [SerializeField] private float radius;
+    protected override void Awake()
+    {
+        base.Awake();
+        this.PlusRadiusWithLevelShop();
+    }
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -19,17 +25,12 @@ public class Pickup : MonoBehaviourCtrl
     protected virtual void OnTriggerEnter2D(Collider2D collision)
     {
         Debug.Log("Touch");
-        EventItemPickUp eventItem = collision.GetComponent<EventItemPickUp>();
-        if (eventItem == null) return;
-        this.FilterObj(collision.transform);
-        eventItem.EventPickUp();
     }
-
-    protected virtual void FilterObj(Transform obj)
+    protected virtual void PlusRadiusWithLevelShop()
     {
-        MagicScrollCtrl magicScrollCtrl = obj.parent.GetComponent<MagicScrollCtrl>();
-        if (magicScrollCtrl == null) return;
-        UIScrollMagicCtrl.Instance.MagicSkillScrollPanel.PushToPanelScrollMagic.GetItemToDespawn(obj.parent);
+        int level = ShopUpgradeManagerInRun.Instance.GetLevel("PickupRange");
+        float defaultRadius = this.circleCollider2D.radius;
+        this.circleCollider2D.radius = Mathf.Round((defaultRadius + (level * 0.2f)) * 10f) / 10f;
     }
     public virtual void IncreasePickUpZone(float bonus)
     {

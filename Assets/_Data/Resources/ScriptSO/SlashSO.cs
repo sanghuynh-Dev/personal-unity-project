@@ -5,5 +5,5 @@ using UnityEngine;
 public class SlashSO : ScriptableObject
 {
     public int damage = 10;
-    public List<SkillsIndex> listUpgrades;
+    public List<SkillsStat> listUpgrades;
 }

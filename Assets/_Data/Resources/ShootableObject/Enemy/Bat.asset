@@ -15,16 +15,28 @@ MonoBehaviour:
   avatar: {fileID: 0}
   nameObj: ShootableObject
   typeCode: 1
-  maxHp: 10
+  maxHp: 30
   damage: 4
   moveSpeed: 4
-  id_Object: 
+  typeOfEXP: 0
   dropList:
   - itemSo: {fileID: 11400000, guid: acc50e813c929a04d9d4de36ef03fe1d, type: 2}
     dropRate: 100000
     minDrop: 0
     maxDrop: 0
   - itemSo: {fileID: 11400000, guid: d796a2075ba01604683e9216c39b2ded, type: 2}
-    dropRate: 0
+    dropRate: 10
+    minDrop: 0
+    maxDrop: 0
+  - itemSo: {fileID: 11400000, guid: f036f9f72ee0af64f8cae8a15a59d13a, type: 2}
+    dropRate: 5000
+    minDrop: 0
+    maxDrop: 0
+  - itemSo: {fileID: 11400000, guid: 6cde7d2ce41d83d41bebec1486d2c8f0, type: 2}
+    dropRate: 10
+    minDrop: 0
+    maxDrop: 0
+  - itemSo: {fileID: 11400000, guid: 9a11120a80db0454290fdd8283533a19, type: 2}
+    dropRate: 50
     minDrop: 0
     maxDrop: 0

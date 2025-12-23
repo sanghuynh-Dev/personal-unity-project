@@ -10,11 +10,6 @@ public class UpgradeMagicBook : UpgradeButtonBase
         //this.LoadNoteSkill();
     }
 
-    protected override void OnClick()
-    {
-        this.Upgrade();
-        Debug.Log("Upgraded");
-    }
     protected virtual void Upgrade()
     {
         SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
@@ -32,7 +27,7 @@ public class UpgradeMagicBook : UpgradeButtonBase
     {
         //SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
         //int levelCurrent = skillCtrl.MagicBook.LevelCurrent;
-        SkillsIndex skillsIndex = skillCtrl.MagicBook.SkillSo.listUpgrade[levelCurrent - 1];
+        SkillsStat skillsIndex = skillCtrl.MagicBook.SkillSo.listUpgrade[levelCurrent - 1];
 
         skillCtrl.MagicBook.SetIndex(skillsIndex);
         this.LoadNoteSkill();
@@ -46,12 +41,18 @@ public class UpgradeMagicBook : UpgradeButtonBase
 
         if (nextLevelIndex < magicBook.SkillSo.listUpgrade.Count)
         {
-            SkillsIndex skillsIndex = magicBook.SkillSo.listUpgrade[nextLevelIndex];
+            SkillsStat skillsIndex = magicBook.SkillSo.listUpgrade[nextLevelIndex];
             this.tMPro.SetText(skillsIndex.noteSkill);
         }
         else
         {
             this.tMPro.SetText("Max level reached");
         }
+    }
+
+    protected override void Onclick()
+    {
+        this.Upgrade();
+        Debug.Log("Upgraded");
     }
 }

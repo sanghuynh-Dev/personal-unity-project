@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7358f1ab9c759cb44957c8c05f64bdc8, type: 3}
+  m_Name: HP
+  m_EditorClassIdentifier: 
+  statLevelUp: 0.2
+  upgradeName: HP
+  icon: {fileID: 21300000, guid: bf6bddf7445167c4a93da51f77e98f3a, type: 3}
+  prices:
+  - 2000
+  - 5000
+  - 7000
+  - 13000
+  - 25000
+  - Max

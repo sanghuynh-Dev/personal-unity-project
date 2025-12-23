@@ -5,7 +5,7 @@ using UnityEngine;
 public abstract class Despawn : MonoBehaviourCtrl
 {
 
-    protected virtual void FixedUpdate()
+    protected virtual void Update()
     {
         this.Despawning();
     }
@@ -15,10 +15,8 @@ public abstract class Despawn : MonoBehaviourCtrl
         this.DespawnObj();
     }
    
-    public virtual void DespawnObj()
-    {
-        Destroy(transform.gameObject);
-    }
+    public virtual void DespawnObj() { }
+   
 
     protected abstract bool CanDespawnObj();
 }

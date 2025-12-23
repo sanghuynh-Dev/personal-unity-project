@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e57efbb746478cb4a84e431021c46b6c, type: 3}
+  m_Name: Sarty_BasicAttack
+  m_EditorClassIdentifier: 
+  image: {fileID: 1290600962, guid: 0de6c4242d4834b46920a23ac757b95d, type: 3}
+  levelMax: 7
+  listUpgrade:
+  - objNumber: 0
+    speedlimit: 3
+    damage: 0
+    noteSkill: 
+    radius: 0
+  - objNumber: 0
+    speedlimit: 3
+    damage: 2
+    noteSkill: 
+    radius: 0
+  - objNumber: 0
+    speedlimit: 2
+    damage: 2
+    noteSkill: 
+    radius: 0
+  - objNumber: 0
+    speedlimit: 2
+    damage: 4
+    noteSkill: 
+    radius: 0
+  - objNumber: 0
+    speedlimit: 2
+    damage: 6
+    noteSkill: 
+    radius: 0
+  - objNumber: 0
+    speedlimit: 1.5
+    damage: 5
+    noteSkill: 
+    radius: 0
+  - objNumber: 0
+    speedlimit: 1
+    damage: 7
+    noteSkill: 
+    radius: 0

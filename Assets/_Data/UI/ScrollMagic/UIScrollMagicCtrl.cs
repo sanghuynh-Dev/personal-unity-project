@@ -2,10 +2,8 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class UIScrollMagicCtrl : MonoBehaviourCtrl
+public class UIScrollMagicCtrl : SingletonCtrl<UIScrollMagicCtrl>
 {
-    protected static UIScrollMagicCtrl instance;
-    public static UIScrollMagicCtrl Instance => instance;
     [SerializeField] protected UIPanelBackGroundCtrl uIPanelBackGroundCtrl;
     public UIPanelBackGroundCtrl UIPanelBackGroundCtrl => uIPanelBackGroundCtrl;
     [SerializeField] protected MagicSkillScrollPanel magicSkillScrollPanel;
@@ -14,14 +12,6 @@ public class UIScrollMagicCtrl : MonoBehaviourCtrl
     public CanvasGroup CanvasGroup => canvasGroup;
     [SerializeField] protected ScrollAnimation scrollAnimation;
     public ScrollAnimation ScrollAnimation => scrollAnimation;
-
-    protected override void Awake()
-    {
-        base.Awake();
-        if (UIScrollMagicCtrl.instance != null) Debug.Log("only one singleton");
-        UIScrollMagicCtrl.instance = this;
-    }
-
     protected override void Start()
     {
         base.Start();
@@ -62,7 +52,7 @@ public class UIScrollMagicCtrl : MonoBehaviourCtrl
 
     public virtual void DisableChild()
     {
-        Time.timeScale = 1;
+        PauseManager.Instance.UnPauseGame();
         this.uIPanelBackGroundCtrl.SetActiveBackGround(false);
         this.ScrollAnimation.ResetPosition();
         this.magicSkillScrollPanel.OpenAndClosePanel(false);
@@ -71,13 +61,13 @@ public class UIScrollMagicCtrl : MonoBehaviourCtrl
     public virtual void EnableChild()
     {
         Debug.LogWarning(transform.name);
-        Time.timeScale = 0;
+        PauseManager.Instance.PauseGame();
         this.uIPanelBackGroundCtrl.SetActiveBackGround(true);
         this.ScrollAnimation.CallCoroutine();
 
         this.CustomGroupCanvas(1, true);
     }
-
+  
     protected virtual void CustomGroupCanvas(int index , bool condition)
     {
         this.canvasGroup.alpha = index;

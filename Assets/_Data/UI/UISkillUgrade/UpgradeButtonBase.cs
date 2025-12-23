@@ -5,14 +5,14 @@ using UnityEngine;
 using UnityEngine.Events;
 using UnityEngine.UI;
 
-public abstract class UpgradeButtonBase : MonoBehaviourCtrl
+public abstract class UpgradeButtonBase : OnClickButtons
 {
-    [SerializeField] protected Button button;
+   
     [SerializeField] protected UIButtonKey uIButtonKey;
     public UIButtonKey UIButtonKey => uIButtonKey;
     [SerializeField] protected TextMeshProUGUI tMPro;
     public TextMeshProUGUI TMPro => tMPro;
-    public UnityEvent onClickEvents;
+    public SkillCode skillCode;
     protected override void OnEnable()
     {
         base.OnEnable();
@@ -22,22 +22,16 @@ public abstract class UpgradeButtonBase : MonoBehaviourCtrl
     {
         base.LoadComponents();
         this.LoadUIButtomKey();
-        this.LoadButton();
         this.LoadTextMeshProUGUI();
     }
+    
     protected virtual void LoadUIButtomKey()
     {
         if (this.uIButtonKey != null) return;
         this.uIButtonKey = transform.parent.parent.GetComponent<UIButtonKey>();
         Debug.Log(transform.name + "LoadUIButtomKey", gameObject);
     }
-    protected virtual void LoadButton()
-    {
-        if (this.button != null) return;
-        this.button = transform.GetComponent<Button>();
-        Debug.Log(transform.name + "LoadButton", gameObject);
-    }
-
+   
     protected virtual void LoadTextMeshProUGUI()
     {
         if (this.tMPro != null) return;
@@ -47,15 +41,10 @@ public abstract class UpgradeButtonBase : MonoBehaviourCtrl
 
     protected virtual void GetNameSkillForPanel()
     {
-        PushToPanelPermanent.Instance.ChangeIndex(transform.name);
+        PermanentSkillPanelCtrl.Instance.CheckSkillAndChangeStat(transform, skillCode);
         Debug.LogWarning(transform.name);
     }
-  
-    protected override void AddOnClickEvent()
-    {
-        this.button.onClick.RemoveAllListeners();
-        this.button.onClick.AddListener(this.OnClick);
-    }
-    protected abstract void OnClick();
 
+
+   
 }

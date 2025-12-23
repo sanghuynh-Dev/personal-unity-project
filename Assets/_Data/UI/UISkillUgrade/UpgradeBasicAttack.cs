@@ -4,12 +4,6 @@ using UnityEngine;
 
 public class UpgradeBasicAttack : UpgradeButtonBase
 {
-    protected override void OnClick()
-    {
-        this.Upgrade();
-        Debug.Log("Upgraded");
-    }
-
     protected virtual void Upgrade()
     {
         SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
@@ -25,7 +19,7 @@ public class UpgradeBasicAttack : UpgradeButtonBase
     }
     protected virtual void UpgradeIndex(SkillCtrl skillCtrl, int levelCurrent)
     {
-        SkillsIndex skillsIndex = skillCtrl.BasicAttack.SkillSo.listUpgrade[levelCurrent - 1];
+        SkillsStat skillsIndex = skillCtrl.BasicAttack.SkillSo.listUpgrade[levelCurrent - 1];
 
         skillCtrl.BasicAttack.SetIndex(skillsIndex);
         this.LoadNoteSkill();
@@ -39,12 +33,17 @@ public class UpgradeBasicAttack : UpgradeButtonBase
 
         if (nextLevelIndex < basicAttack.SkillSo.listUpgrade.Count)
         {
-            SkillsIndex skillsIndex = basicAttack.SkillSo.listUpgrade[nextLevelIndex];
+            SkillsStat skillsIndex = basicAttack.SkillSo.listUpgrade[nextLevelIndex];
             this.tMPro.SetText(skillsIndex.noteSkill);
         }
         else
         {
             this.tMPro.SetText("Max level reached");
         }
+    }
+    protected override void Onclick()
+    {
+        this.Upgrade();
+        Debug.Log("Upgraded");
     }
 }

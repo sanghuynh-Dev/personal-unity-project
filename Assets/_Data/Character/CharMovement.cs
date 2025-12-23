@@ -7,6 +7,11 @@ public class CharMovement : MonoBehaviourCtrl
     [SerializeField] protected Rigidbody2D rb;
     [SerializeField] protected float speed = 4f;
 
+    protected override void Start()
+    {
+        base.Start();
+        this.SetSpeedWhenStart();
+    }
     protected virtual void FixedUpdate()
     {
         this.SetVector();
@@ -17,6 +22,12 @@ public class CharMovement : MonoBehaviourCtrl
         Vector2 vector = InputManager.Instance.Vector;
         if (vector != Vector2.zero) this.CharMove(vector);
         else rb.velocity = Vector3.zero;
+    }
+    protected virtual void SetSpeedWhenStart()
+    {
+        int level = ShopUpgradeManagerInRun.Instance.GetLevel("Speed");
+        float bonus = Mathf.Round((this.speed + (level * 0.1f)) * 10f) / 10f;
+        this.speed = bonus;
     }
     protected virtual void CharMove(Vector2 vector)
     {

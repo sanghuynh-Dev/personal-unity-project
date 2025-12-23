@@ -20,7 +20,9 @@ public class BulletDamageSender : DamageSender
     }
     protected override void Send(DamageReceiver damageReceiver)
     {
-        this.damage = this.bulletCtrl.CharCtrl.CalculateDamage._CalculateDamage();
+        float damageBonus = this.bulletCtrl.CharCtrl.CalculateDamage._CalculateDamage();
+        float BaseDamage = GameManager.Instance.SkillCtrl.BasicAttack.Damage;
+        this.damage = damageBonus + BaseDamage;
         damageReceiver.Deduct(this.damage);
         this.DespawnBullet();
     }

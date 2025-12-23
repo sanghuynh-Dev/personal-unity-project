@@ -6,8 +6,8 @@ public class TrailCtrl : MonoBehaviourCtrl
 {
     [SerializeField] protected SpriteRenderer sprite;
     public SpriteRenderer Sprite => sprite;
-    [SerializeField] protected ObjLookAtPLayer objLookAtPLayer;
-    public ObjLookAtPLayer ObjLookAtPLayer => objLookAtPLayer;
+    [SerializeField] protected AnglePlayer objLookAtPLayer;
+    public AnglePlayer ObjLookAtPLayer => objLookAtPLayer;
 
 
     protected override void LoadComponents()
@@ -19,7 +19,7 @@ public class TrailCtrl : MonoBehaviourCtrl
     protected virtual void LoadObjLookAtPLayer()
     {
         if (this.objLookAtPLayer != null) return;
-        this.objLookAtPLayer = transform.GetComponentInChildren<ObjLookAtPLayer>();
+        this.objLookAtPLayer = transform.GetComponentInChildren<AnglePlayer>();
         Debug.Log(transform.name + ": LoadObjLookAtPLayer", gameObject);
     }
     protected virtual void LoadModel()

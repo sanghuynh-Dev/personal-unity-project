@@ -7,13 +7,7 @@ public class UpgradeArrowOfJudgement : UpgradeButtonBase
     protected override void OnEnable()
     {
         base.OnEnable();
-        //this.LoadNoteSkill();
-    }
-
-    protected override void OnClick()
-    {
-        this.Upgrade();
-        Debug.Log("Upgraded");
+        this.LoadNoteSkill();
     }
     protected virtual void Upgrade()
     {
@@ -32,7 +26,7 @@ public class UpgradeArrowOfJudgement : UpgradeButtonBase
     {
         //SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
         //int levelCurrent = skillCtrl.ArrowOfJudgement.LevelCurrent;
-        SkillsIndex skillsIndex = skillCtrl.ArrowOfJudgement.SkillSo.listUpgrade[levelCurrent - 1];
+        SkillsStat skillsIndex = skillCtrl.ArrowOfJudgement.SkillSo.listUpgrade[levelCurrent - 1];
 
         skillCtrl.ArrowOfJudgement.SetIndex(skillsIndex);
         this.LoadNoteSkill();
@@ -46,12 +40,18 @@ public class UpgradeArrowOfJudgement : UpgradeButtonBase
 
         if (nextLevelIndex < arrowOfJudgement.SkillSo.listUpgrade.Count)
         {
-            SkillsIndex skillsIndex = arrowOfJudgement.SkillSo.listUpgrade[nextLevelIndex];
+            SkillsStat skillsIndex = arrowOfJudgement.SkillSo.listUpgrade[nextLevelIndex];
             this.tMPro.SetText(skillsIndex.noteSkill);
         }
         else
         {
             this.tMPro.SetText("Max level reached");
         }
+    }
+
+    protected override void Onclick()
+    {
+        this.Upgrade();
+        Debug.Log("Upgraded");
     }
 }

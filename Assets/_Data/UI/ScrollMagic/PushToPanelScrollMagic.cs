@@ -8,7 +8,7 @@ public class PushToPanelScrollMagic : PushToPanel
     public MagicSkillScrollModel MagicSkillScrollModel => magicSkillScrollModel;
     [SerializeField] protected MagicSkillScrollPanel magicSkillScrollPanel;
     public MagicSkillScrollPanel MagicSkillScrollPanel => magicSkillScrollPanel;
-    public Transform magicScroll;
+    //public Transform magicScroll;
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -28,15 +28,15 @@ public class PushToPanelScrollMagic : PushToPanel
         Debug.Log(transform.name + ": LoadMagicSkillScrollPanel", gameObject);
     }
 
-    public virtual void GetItemToDespawn(Transform obj)
-    {
-        this.magicScroll = obj;
-    }
-     public virtual void DespawnObj()
-    {
-        MagicScrollCtrl magicScrollCtrl = this.magicScroll.GetComponent<MagicScrollCtrl>();
-        if (magicScroll == null) return;
-        magicScrollCtrl.MagicScrollDespawn.Despawn();
-        this.magicScroll = null;
-    }
+    //public virtual void GetItemToDespawn(Transform obj)
+    //{
+    //    this.magicScroll = obj;
+    //}
+    // public virtual void DespawnObj()
+    //{
+    //    MagicScrollCtrl magicScrollCtrl = this.magicScroll.GetComponent<MagicScrollCtrl>();
+    //    if (magicScroll == null) return;
+    //    magicScrollCtrl.ItemDespawn.Despawn();
+    //    this.magicScroll = null;
+    //}
 }

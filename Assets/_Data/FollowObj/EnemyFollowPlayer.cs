@@ -28,7 +28,7 @@ public class EnemyFollowPlayer : FollowTarget
         Rigidbody2D rb = this.enemyCtrl.Rigidbody2D;
         if (rb == null) return;
 
-        Transform target = PlayerPos.Instance.Target;
+        Transform target = PlayerHolder.Instance.GetObj();
         Vector2 direction = ((Vector2)target.position - rb.position).normalized;
         this.MoveWhenStuck(direction);
 

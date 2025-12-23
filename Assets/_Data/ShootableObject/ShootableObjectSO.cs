@@ -10,7 +10,7 @@ public class ShootableObjectSO : ScriptableObject
     public float maxHp = 4f;
     public float damage = 4f;
     public float moveSpeed = 4f;
-    public string id_Object;
+    public int typeOfEXP;
     public List<ItemDropRate> dropList;
 }
 

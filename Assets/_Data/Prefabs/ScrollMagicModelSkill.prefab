@@ -141,7 +141,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   textMeshProUGUI: {fileID: 3298707512443684638}
   image: {fileID: 3298707512466494166}
-  button: {fileID: 0}
+  button: {fileID: 4069032784122503228}
+  scrollMagicSlotItem: {fileID: 0}
 --- !u!114 &4069032784122503228
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -402,7 +403,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: e15fd30b27b3aaf4aa7b40e9d65e05a1, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 02021e0ed062d6a4a9a4b72f21c5ef76, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1

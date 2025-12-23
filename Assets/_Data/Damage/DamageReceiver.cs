@@ -20,7 +20,7 @@ public abstract class DamageReceiver : MonoBehaviourCtrl
     {
         this.ReBorn();
     }
-    protected virtual void ReBorn()
+    public virtual void ReBorn()
     {
         this.hp = this.maxHp;
     }
@@ -39,6 +39,11 @@ public abstract class DamageReceiver : MonoBehaviourCtrl
         this.hp -= deduct;
         if (this.hp <= 0) this.hp = 0;
         this.CheckIsDead();
+    }
+    public virtual void Heal(float add)
+    {
+        if (this.hp >= this.maxHp) this.hp = this.maxHp;
+        this.hp += add;
     }
     public virtual bool IsDead()
     {

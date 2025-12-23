@@ -10,7 +10,7 @@ public class MagicSkillScrollPanel : SkillPanelCtrl
     public UIScrollMagicCtrl UIScrollMagicCtrl => _UIScrollMagicCtrl;
     [SerializeField] protected CanvasGroup canvasGroup;
     public CanvasGroup CanvasGroup => canvasGroup;
-
+    public Transform magicScroll;
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -41,11 +41,40 @@ public class MagicSkillScrollPanel : SkillPanelCtrl
     {
         if (condition) 
         {
-            this.pushToPanelScrollMagic.GetListSkills();
+            this.SelectPanelToPush();
             this.canvasGroup.enabled = !condition;
         }
         else this.canvasGroup.enabled = !condition;
 
     }
-   
+    protected virtual void SelectPanelToPush()
+    {
+        List<Transform> currentSkillsList = PushToPanel.currentSkillsList;
+        foreach (Transform child in currentSkillsList)
+        {
+            UpgradeButtonBase upgradeButtonBase = child.GetComponent<UpgradeButtonBase>();
+            this.CheckSkillAndChangeStat(child, upgradeButtonBase.skillCode);
+        }
+    }
+
+    public override void CheckSkillAndChangeStat(Transform nameSkill, SkillCode type)
+    {
+        foreach(Transform child in transform)
+        {
+            PushToPanel pushToPanel = child.GetComponent<PushToPanel>();
+            if (pushToPanel.skillCode != type) continue;
+            pushToPanel.GetListSkills(nameSkill, type);
+        }
+    }
+    public virtual void GetItemToDespawn(Transform obj)
+    {
+        this.magicScroll = obj;
+    }
+    public virtual void DespawnObj()
+    {
+        MagicScrollCtrl magicScrollCtrl = this.magicScroll.GetComponent<MagicScrollCtrl>();
+        if (magicScroll == null) return;
+        magicScrollCtrl.ItemDespawn.Despawn();
+        this.magicScroll = null;
+    }
 }

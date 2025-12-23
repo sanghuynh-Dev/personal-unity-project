@@ -3,14 +3,13 @@ using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 
-public class LevelText : BaseTMPro
+public class LevelText : BaseTMProAndUpdate
 {
-   
-    protected virtual void Update()
+    public override void OnUpdate()
     {
+        base.OnUpdate();
         this.UpdateTextLevel();
     }
-    
     protected virtual void UpdateTextLevel()
     {
         int levelCurrent = GameManager.Instance.Level.LevelCurrent;

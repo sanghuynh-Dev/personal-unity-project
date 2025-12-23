@@ -7,10 +7,6 @@ public class EnemyDespawn : Despawn
     [SerializeField] protected EnemyCtrl enemyCtrl;
     public EnemyCtrl EnemyCtrl => enemyCtrl;
 
-    protected override void OnDisable()
-    {
-        GameManager.Instance.ListTarget.ResetListTarget();
-    }
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -31,6 +27,11 @@ public class EnemyDespawn : Despawn
     }
     public override void DespawnObj()
     { 
+        EnemySpawner.Instance.Despawn(transform.parent);
+    }
+    
+    public virtual void DespawnerWhenDisable()
+    {
         EnemySpawner.Instance.Despawn(transform.parent);
     }
 }

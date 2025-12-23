@@ -27,10 +27,10 @@ public class SlashImpact : MonoBehaviourCtrl
 
     protected void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.CompareTag("Enemy")) return;
-        Debug.LogWarning("name: " + collision.name);
+        if (!collision.CompareTag("Enemy")) return;
+        //Debug.LogWarning("name: " + collision.name);
         var enemy = collision.transform.parent;
-        if (this.damagedEnemis.Contains(enemy)) return;
+        //if (this.damagedEnemis.Contains(enemy)) return;
         this.damagedEnemis.Add(enemy);
         this.slashCtrl.SlashDamageSender.Send(enemy);
     }

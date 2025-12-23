@@ -13,40 +13,56 @@ MonoBehaviour:
   m_Name: ArrowOfJudgement
   m_EditorClassIdentifier: 
   image: {fileID: 21300000, guid: 22d7f21493e1b004684594eae2c40e01, type: 3}
+  skillCode: 1
   levelMax: 7
   listUpgrade:
   - objNumber: 1
     speedlimit: 5
-    damage: 7
-    noteSkill: 
+    damage: 12
+    noteSkill: Fires 1 arrow at the enemy, and the arrow can pass through multiple
+      targets
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 2
     speedlimit: 5
-    damage: 13
-    noteSkill: 
+    damage: 12
+    noteSkill: Increases arrow count by 2
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 2
     speedlimit: 4
-    damage: 13
-    noteSkill: 
+    damage: 12
+    noteSkill: Reduce cooldown by 20%
     radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 2
+    speedlimit: 4
+    damage: 15
+    noteSkill: Increase damage by 20%
+    radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 3
     speedlimit: 4
-    damage: 17
-    noteSkill: 
+    damage: 15
+    noteSkill: Increases arrow count by 3
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 3
     speedlimit: 3
-    damage: 17
-    noteSkill: 
+    damage: 18
+    noteSkill: Reduces cooldown and increases damage by 20%
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 4
     speedlimit: 3
-    damage: 22
-    noteSkill: 
+    damage: 18
+    noteSkill: Increases arrow count by 4
     radius: 0
-  - objNumber: 5
-    speedlimit: 3
-    damage: 25
-    noteSkill: 
-    radius: 0
+    distance: 0
+    percentExp: 0

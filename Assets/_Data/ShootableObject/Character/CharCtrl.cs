@@ -3,33 +3,31 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-public class CharCtrl : MonoBehaviourCtrl
+public class CharCtrl : SingletonCtrl<CharCtrl>
 {
-    protected static CharCtrl instance;
-    public static CharCtrl Instance => instance;
     [SerializeField] protected CharacterDataSO characterDataSO;
     public CharacterDataSO CharacterDataSO => characterDataSO;
     [SerializeField] protected DamageReceiver damageReceiver;
     public DamageReceiver DamageReceiver => damageReceiver;
     [SerializeField] protected CharMovement charMovement;
     public CharMovement CharMovement => charMovement;
+    [SerializeField] protected CharFlip charFlip;
+    public CharFlip CharFlip => charFlip;
     [SerializeField] protected Pickup pickup;
     public Pickup Pickup => pickup;
     [SerializeField] protected CalculateDamage calculateDamage;
     public CalculateDamage CalculateDamage => calculateDamage;
-    protected override void Awake()
-    {
-        base.Awake();
-        if (CharCtrl.instance != null) Debug.Log("only one singleton");
-        CharCtrl.instance = this;
-    }
+    [SerializeField] protected PlayerHurtSound playerHurtSound;
+    public PlayerHurtSound PlayerHurtSound => playerHurtSound;
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadCharMovement();
         this.LoadPickup();
         this.LoadCharacterDataSO();
+        this.LoadCharFlip();
         this.LoadDamageReceiver();
+        this.LoadPlayerHurtSound();
         this.LoadDamageCalculation();
     }
     protected virtual void LoadCharacterDataSO()
@@ -39,6 +37,18 @@ public class CharCtrl : MonoBehaviourCtrl
         string resPath = "ShootableObject/CharacterData" + "/" + transform.name;
         this.characterDataSO = Resources.Load<CharacterDataSO>(resPath);
         Debug.Log(transform.name + ": LoadCharacterDataSO", gameObject);
+    }
+    protected virtual void LoadPlayerHurtSound()
+    {
+        if (this.playerHurtSound != null) return;
+        this.playerHurtSound = transform.GetComponentInChildren<PlayerHurtSound>();
+        Debug.Log(transform.name + ": LoadPlayerHurtSound", gameObject);
+    }
+    protected virtual void LoadCharFlip()
+    {
+        if (this.charFlip != null) return;
+        this.charFlip = transform.GetComponentInChildren<CharFlip>();
+        Debug.Log(transform.name + ": LoadCharFlip", gameObject);
     }
     protected virtual void LoadDamageReceiver()
     {

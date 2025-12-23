@@ -26,14 +26,26 @@ public class EnemyImpact : EnemyAbstractCtrl
     protected virtual void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Enemy")) return;
-        if (!this.CheckNameCollider(collision.transform)) return;
+
+        if (collision.name != "CharImpact") return;
+
+        //if (!this.CheckNameCollider(collision.transform)) return;
+        Debug.LogWarning("Impact obj:::::");
+        this.PlayHurtSound(collision.transform.parent);
         this.enemyCtrl.EnemyDamageSender.Send(collision.transform.parent);
     }
 
+    protected virtual void PlayHurtSound(Transform obj)
+    {
+        CharCtrl charCtrl = obj.GetComponent<CharCtrl>();
+        charCtrl.PlayerHurtSound.PlaySound();
+    }
     
     protected virtual bool CheckNameCollider(Transform obj)
     {
-        if (obj.name == "Pickup" ) return true;
-        return false;
+        CharImpact charImpact = obj.GetComponentInChildren<CharImpact>();
+        if (charImpact == null) return false;
+        
+        return true;
     }
 }

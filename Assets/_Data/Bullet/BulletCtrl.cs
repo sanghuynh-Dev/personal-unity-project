@@ -12,7 +12,8 @@ public class BulletCtrl : MonoBehaviourCtrl
     public CharCtrl CharCtrl => charCtrl;
     [SerializeField] protected Rigidbody2D rb2D;
     public Rigidbody2D Rb2D => rb2D;
-
+    [SerializeField] protected SkillSo skillSO;
+    public SkillSo SkillSo => skillSO;
     protected override void OnEnable()
     {
         base.OnEnable();
@@ -25,6 +26,14 @@ public class BulletCtrl : MonoBehaviourCtrl
         this.LoadBulletDespawn();
         this.LoadCharCtrl();
         this.LoadRigidbody2D();
+        this.LoadSkillSo();
+    }
+    protected virtual void LoadSkillSo()
+    {
+        if (this.skillSO != null) return;
+        string resPath = "BasicAttack/" + transform.name + "_BasicAttack";
+        this.skillSO = Resources.Load<SkillSo>(resPath);
+        Debug.Log(transform.name + ": LoadSkillSo", gameObject);
     }
     protected virtual void LoadRigidbody2D()
     {

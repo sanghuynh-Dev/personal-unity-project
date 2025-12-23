@@ -11,6 +11,7 @@ public class CharDamageReceiver : DamageReceiver
         base.Start();
         this.ReBorn();
     }
+
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -22,14 +23,19 @@ public class CharDamageReceiver : DamageReceiver
         this.charCtrl = transform.parent.GetComponent<CharCtrl>();
         Debug.Log(transform.name + ": LoadCharCtrl", gameObject);
     }
-    protected override void ReBorn()
+    public override void ReBorn()
     {
+        int level = ShopUpgradeManagerInRun.Instance.GetLevel("HP");
         this.maxHp = this.charCtrl.CharacterDataSO.maxHp;
+        float hpBonusFromShop = Mathf.Round((level * 0.05f) * 10f) / 10f;
+        float hpTotal = (this.maxHp * hpBonusFromShop) + this.maxHp;
+        this.maxHp = hpTotal;
         this.hp = this.maxHp;
     }
     protected override IEnumerator OnDeadStartCoroutine()
     {
-        yield return 0;
+        PanelRunCompleteCtrl.Instance.OnOffPanel(true);
+        yield break;
     }
 
 }

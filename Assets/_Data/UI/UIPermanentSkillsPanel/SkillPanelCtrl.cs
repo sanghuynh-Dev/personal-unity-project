@@ -2,22 +2,30 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class SkillPanelCtrl : MonoBehaviourCtrl
+public class SkillPanelCtrl : SingletonCtrl<SkillPanelCtrl>
 {
-    [SerializeField] protected PushToPanel skillAttackPanelCtrl;
-    public PushToPanel SkillAttackPanelCtrl => skillAttackPanelCtrl;
+    [SerializeField] protected PushSkillPermanent pushSkillPermanent;
+    public PushSkillPermanent PushSkillPermanent => pushSkillPermanent;
 
     protected override void LoadComponents()
     {
         base.LoadComponents();
-        this.LoadSkillAttackPanelCtrl();
+        this.LoadPushSkillPermanent();
     }
-    protected virtual void LoadSkillAttackPanelCtrl()
+    protected virtual void LoadPushSkillPermanent()
     {
-        if (this.skillAttackPanelCtrl != null) return;
-        this.skillAttackPanelCtrl = transform.GetComponentInChildren<PushToPanel>();
-        Debug.Log(transform.name + ": LoadSkillAttackPanelCtrl", gameObject);
+        if (this.pushSkillPermanent != null) return;
+        this.pushSkillPermanent = transform.GetComponentInChildren<PushSkillPermanent>();
+        Debug.Log(transform.name + ": LoadPushSkillPermanent", gameObject);
     }
 
-  
+    public virtual void CheckSkillAndChangeStat(Transform nameSkill, SkillCode type)
+    {
+        foreach (Transform child in transform)
+        {
+            PushToPanel pushToPanel = child.GetComponent<PushToPanel>();
+            if (pushToPanel.skillCode != type) continue;
+            pushToPanel.ChangeIndex(nameSkill, type);
+        }
+    }
 }

@@ -30,8 +30,8 @@ public class FadeWhenBehind : MonoBehaviourCtrl
     }
     protected void OnTriggerEnter2D(Collider2D collision)
     {
-        CharFadeSersor charFadeSersor = collision.GetComponent<CharFadeSersor>();
-        if (charFadeSersor == null) return;
+        CharImpact charImpact = collision.GetComponent<CharImpact>();
+        if (charImpact == null) return;
 
         if (this.anim != null) StopCoroutine(this.FadeToAlpha(fadeAlpha));
 
@@ -40,8 +40,8 @@ public class FadeWhenBehind : MonoBehaviourCtrl
 
     protected void OnTriggerExit2D(Collider2D collision)
     {
-        CharFadeSersor charFadeSersor = collision.GetComponent<CharFadeSersor>();
-        if (charFadeSersor == null) return;
+        CharImpact charImpact = collision.GetComponent<CharImpact>();
+        if (charImpact == null) return;
 
         if (this.anim != null) StopCoroutine(this.FadeToAlpha(originalAlpha));
         this.anim = StartCoroutine(this.FadeToAlpha(originalAlpha));

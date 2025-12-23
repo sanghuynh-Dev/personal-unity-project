@@ -42,18 +42,40 @@ public class MagicSkillScrollModel : ModelSkillCtrl
 
     protected virtual void OnClick()
     {
+        if (this.scrollMagicSlotItem.skillNameInSlot == null) return;
         this.SkillLevelUp();
-        PushToPanelPermanent.Instance.GetListSkills();
-        this.scrollMagicSlotItem.PushToPanelScrollMagic.DespawnObj();
+        //this.scrollMagicSlotItem.PushToPanelScrollMagic.GetListSkills(this.scrollMagicSlotItem.skillNameInSlot);
+        this.scrollMagicSlotItem.PushToPanelScrollMagic.MagicSkillScrollPanel.DespawnObj();
         this.scrollMagicSlotItem.PushToPanelScrollMagic.MagicSkillScrollPanel.UIScrollMagicCtrl.DisableChild();
     }
 
     protected virtual void SkillLevelUp()
     {
-        string skillNameInSlot = this.scrollMagicSlotItem.skillNameInSlot;
-        Transform skillFromGameManager = GameManager.Instance.SkillCtrl.SkillManager.GetSkillByString(skillNameInSlot);
+        Transform skillInSlot = this.scrollMagicSlotItem.skillNameInSlot;
+        UpgradeButtonBase upgradeButtonBase = skillInSlot.GetComponent<UpgradeButtonBase>();
+        Transform skillFromGameManager = this.GearOrSkill(skillInSlot.name,upgradeButtonBase.skillCode);
         if (skillFromGameManager == null) return;
-        Skill_IndexCtrl skill_IndexCtrl = skillFromGameManager.GetComponent<Skill_IndexCtrl>();
-        skill_IndexCtrl.SkillLevelUp();
+        StatsAbstractCtrl statsAbstractCtrl = skillFromGameManager.GetComponent<StatsAbstractCtrl>();
+        statsAbstractCtrl.SkillLevelUp();
+    }
+
+    public virtual Transform GearOrSkill(string name, SkillCode skillCode)
+    {
+        Transform gameManager = GameManager.Instance.transform;
+        foreach (Transform child in gameManager)
+        {
+            if (child.name != skillCode.ToString()) continue;
+            return this.GetPrefab(child,name);
+        }
+        return null;
+    }
+    protected virtual Transform GetPrefab(Transform obj,string name)
+    {
+        foreach (Transform child in obj)
+        {
+            if (child.name != name) continue;
+            return child;
+        }
+        return null;
     }
 }

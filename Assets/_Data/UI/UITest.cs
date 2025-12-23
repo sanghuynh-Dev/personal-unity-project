@@ -14,6 +14,6 @@ public class UITest : MonoBehaviourCtrl
    
     protected virtual void AddSkill()
     {
-        this.skills = UIButtonSkillSpawner.Instance.GetObj();
+        this.skills = UIButtonSkillSpawner.Instance.GetListObj();
     }
 }

@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 995ac9742c47b5e48a77c33f0c2ad699, type: 3}
+  m_Name: Luneblade
+  m_EditorClassIdentifier: 
+  characterName: Luneblade
+  icon: {fileID: -135880048, guid: 45959a25851e5a94f9f2d2c421be3341, type: 3}
+  prefab: {fileID: 3646499177087342809, guid: d060033ebb54d8d42b605898d9ed7c4c, type: 3}
+  isUnlocked: 0
+  maxHp: 100
+  damage: 6
+  moveSpeed: 3

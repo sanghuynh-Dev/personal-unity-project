@@ -38,15 +38,12 @@ public class MapGenarator : MonoBehaviourCtrl
    
     protected virtual void LoadPlayer()
     {
-        if (this.player != null) return;
-        Transform holder = GameObject.Find("PlayerHolder")?.transform;
-        
-        this.player = holder?.Find("SwordsMan");
-        if (this.player == null)
+        Transform holder = GameObject.Find("PlayerHolder").transform;
+        foreach(Transform child in holder)
         {
-            Debug.LogError(" ! SwordsMan not found");
-            return;
+            this.player = child.transform;
         }
+     
     }
     protected virtual void LoadMapSpawner()
     {

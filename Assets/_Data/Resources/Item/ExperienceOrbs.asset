@@ -12,6 +12,18 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 3b618b83474df13458b0758bf7c512ca, type: 3}
   m_Name: ExperienceOrbs
   m_EditorClassIdentifier: 
+  itemName: Experience
   itemCode: 1
-  itemName: ExperienxceOrbs
-  ExperienceNumber: 50
+  listTypes:
+  - type: 0
+    experienceNumber: 70
+    sprite: {fileID: 21300000, guid: 96a501695c3631546aad1de1a92c24c4, type: 3}
+  - type: 1
+    experienceNumber: 30
+    sprite: {fileID: 21300000, guid: 52cde38a1dcbda248a333ae75b2805d8, type: 3}
+  - type: 2
+    experienceNumber: 60
+    sprite: {fileID: 21300000, guid: 9f7514eb2663bdc43a479b8fa7a0ef30, type: 3}
+  - type: 3
+    experienceNumber: 120
+    sprite: {fileID: 21300000, guid: 0c1d821c96f40f94bab0d391c40148f6, type: 3}

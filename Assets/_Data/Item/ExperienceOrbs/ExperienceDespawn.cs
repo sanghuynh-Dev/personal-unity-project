@@ -23,6 +23,6 @@ public class ExperienceDespawn : MonoBehaviourCtrl
     public virtual void Despawn()
     {
         ItemSpawner.Instance.Despawn(transform.parent);
-        this.experienceOrbsCtrl.ExperienceSpawnPos.canMove();
+        this.experienceOrbsCtrl.ItemSpawnPos.canMove();
     }
 }

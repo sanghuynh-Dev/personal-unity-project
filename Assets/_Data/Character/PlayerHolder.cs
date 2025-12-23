@@ -14,12 +14,6 @@ public class PlayerHolder : MonoBehaviourCtrl
         if (PlayerHolder.instance != null) Debug.Log("only one singleton");
         PlayerHolder.instance = this;
     }
-
-    protected override void Start()
-    {
-        base.Start();
-        this.GetNameChar();
-    }
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -31,5 +25,22 @@ public class PlayerHolder : MonoBehaviourCtrl
         {
             this.nameChar = child.name;
         }
+    }
+    public virtual Transform GetObj()
+    {
+        foreach (Transform child in transform)
+        {
+            return child;
+        }
+        return null;
+    }
+    public virtual Vector3 GetRandomPointAroundPlayer(int rangeSpawnX, int rangeSpawnY)
+    {
+        Transform player = this.GetObj();
+        float randX = Random.Range(-rangeSpawnX, rangeSpawnX);
+        float randY = Random.Range(-rangeSpawnY, rangeSpawnY);
+
+        Vector3 spawnPos = player.position + new Vector3(randX, randY, 0f);
+        return spawnPos;
     }
 }

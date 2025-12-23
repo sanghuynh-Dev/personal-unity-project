@@ -4,15 +4,15 @@ using UnityEngine;
 
 public class MonoBehaviourCtrl : MonoBehaviour
 {
-   protected virtual void Awake()
-    {
-        //this.LoadComponents();
-    }
-   protected virtual void Reset()
+    protected virtual void Awake()
     {
         this.LoadComponents();
     }
-   protected virtual void LoadComponents()
+    protected virtual void Reset()
+    {
+        this.LoadComponents();
+    }
+    protected virtual void LoadComponents()
     {
 
     }

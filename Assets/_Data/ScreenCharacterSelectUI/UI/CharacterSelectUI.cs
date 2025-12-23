@@ -36,14 +36,15 @@ public class CharacterSelectUI : MonoBehaviourCtrl
         foreach (var character in characters)
         {
             var btn = Instantiate(characterButtonPrefab, characterGrid);
-            btn.name = this.characterButtonPrefab.name;
+            btn.name = character.characterName;
             btn.transform.Find("Model").GetComponent<Image>().sprite = character.icon;
 
             btn.GetComponent<Button>().onClick.AddListener(() =>
             {
                 characterDataSO = character;
                 this.charInfoCtrl.LoadStats(this.characterDataSO);
-                Debug.Log("Selected: " + character.name);
+                Debug.Log("Selected: " + character.characterName);
+
             });
         }
     }

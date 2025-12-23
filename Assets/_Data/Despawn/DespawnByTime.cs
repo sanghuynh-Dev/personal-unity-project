@@ -12,8 +12,9 @@ public class DespawnByTime : Despawn
         base.OnEnable();
         this.time = 0f;
     }
-    protected virtual void Update()
+    protected override void Update()
     {
+        base.Update();
         this.TimeLife();
     }
     protected override bool CanDespawnObj()

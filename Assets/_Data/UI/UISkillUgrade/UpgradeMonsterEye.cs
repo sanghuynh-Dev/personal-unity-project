@@ -10,11 +10,6 @@ public class UpgradeMonsterEye : UpgradeButtonBase
         //this.LoadNoteSkill();
     }
 
-    protected override void OnClick()
-    {
-        this.Upgrade();
-        Debug.Log("Upgraded");
-    }
     protected virtual void Upgrade()
     {
         SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
@@ -32,7 +27,7 @@ public class UpgradeMonsterEye : UpgradeButtonBase
     {
         //SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
         //int levelCurrent = skillCtrl.MonsterEye.LevelCurrent;
-        SkillsIndex skillsIndex = skillCtrl.MonsterEye.SkillSo.listUpgrade[levelCurrent - 1];
+        SkillsStat skillsIndex = skillCtrl.MonsterEye.SkillSo.listUpgrade[levelCurrent - 1];
 
         skillCtrl.MonsterEye.SetIndex(skillsIndex);
         this.LoadNoteSkill();
@@ -46,12 +41,18 @@ public class UpgradeMonsterEye : UpgradeButtonBase
 
         if (nextLevelIndex < monsterEye.SkillSo.listUpgrade.Count)
         {
-            SkillsIndex skillsIndex = monsterEye.SkillSo.listUpgrade[nextLevelIndex];
+            SkillsStat skillsIndex = monsterEye.SkillSo.listUpgrade[nextLevelIndex];
             this.tMPro.SetText(skillsIndex.noteSkill);
         }
         else
         {
             this.tMPro.SetText("Max level reached");
         }
+    }
+
+    protected override void Onclick()
+    {
+        this.Upgrade();
+        Debug.Log("Upgraded");
     }
 }

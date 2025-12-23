@@ -20,11 +20,11 @@ public class VFXJadeStaffDamageSender : DamageSender
     }
     protected override void Send(DamageReceiver damageReceiver)
     {
-        float baseDamage = GameManager.Instance.SkillCtrl.JadeStaff.Damage;
-        float damageFromChar = this._VFXJadeStaffCtrl.CharCtrl.CalculateDamage.GetDamage();
-        this.calculator = Mathf.FloorToInt(damageFromChar * 0.5f);
-        this.damage = baseDamage + calculator;
-        damageReceiver.Deduct(this.damage);
+        //float baseDamage = GameManager.Instance.SkillCtrl.JadeStaff.Damage;
+        //float damageFromChar = this._VFXJadeStaffCtrl.CharCtrl.CalculateDamage.GetDamage();
+        //this.calculator = Mathf.FloorToInt(damageFromChar * 0.5f);
+        //this.damage = baseDamage + calculator;
+        //damageReceiver.Deduct(this.damage);
     }
 
    

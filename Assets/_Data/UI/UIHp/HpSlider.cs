@@ -7,8 +7,9 @@ public class HpSlider : BaseHp
 {
     [SerializeField] protected Slider slider;
     public Slider Slider => slider;
-    protected virtual void Update()
+    public override void OnUpdate()
     {
+        base.OnUpdate();
         this.UpdateSliderHp();
     }
     protected override void LoadComponents()

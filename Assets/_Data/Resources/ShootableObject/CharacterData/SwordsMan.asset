@@ -14,8 +14,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   characterName: SwordsMan
   icon: {fileID: 21300000, guid: 317b8365a4649ab459f6cb58ec8f9f18, type: 3}
-  prefab: {fileID: 5207723103264851243, guid: 7759070d3301bd3429906813c325b462, type: 3}
+  prefab: {fileID: 1553522418801589015, guid: 7759070d3301bd3429906813c325b462, type: 3}
   isUnlocked: 0
   maxHp: 100
-  damage: 9
+  damage: 6
   moveSpeed: 4

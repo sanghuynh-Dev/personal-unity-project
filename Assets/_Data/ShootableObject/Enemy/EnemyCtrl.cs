@@ -7,6 +7,8 @@ public class EnemyCtrl : ShootableObjectCtrl
     [Header("EnemyCtrl")]
     [SerializeField] protected ControlDeathEffect controlDeathEffect;
     public ControlDeathEffect ControlDeathEffect => controlDeathEffect;
+    [SerializeField] protected EnemyPhysicCollider enemyPhysicCollider;
+    public EnemyPhysicCollider EnemyPhysicCollider => enemyPhysicCollider;
     [SerializeField] protected EnemyDamageReceiver enemyDamageReceiver;
     public EnemyDamageReceiver EnemyDamageReceiver => enemyDamageReceiver;
     [SerializeField] protected EnemyDamageSender enemyDamageSender;
@@ -25,7 +27,14 @@ public class EnemyCtrl : ShootableObjectCtrl
         this.LoadEnemyDamageReceiver();
         this.LoadEnemyDamageSender();
         this.LoadControlDeathEffect();
+        this.LoadEnemyPhysicCollider();
         this.LoadRigibody2D();
+    }
+    protected virtual void LoadEnemyPhysicCollider()
+    {
+        if (this.enemyPhysicCollider != null) return;
+        this.enemyPhysicCollider = transform.GetComponentInChildren<EnemyPhysicCollider>();
+        Debug.Log(transform.name + ": LoadEnemyPhysicCollider", gameObject);
     }
     protected virtual void LoadRigibody2D()
     {
@@ -70,7 +79,6 @@ public class EnemyCtrl : ShootableObjectCtrl
         //Debug.Log(transform.name + ": LoadFadeAway", gameObject);
     }
 
-    
     protected override string GetObjectByString()
     {
         return TypeCode.Enemy.ToString();

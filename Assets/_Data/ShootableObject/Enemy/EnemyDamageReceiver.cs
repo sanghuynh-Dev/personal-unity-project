@@ -6,14 +6,11 @@ public class EnemyDamageReceiver : DamageReceiver
 {
     [SerializeField] protected EnemyCtrl enemyCtrl;
     public EnemyCtrl EnemyCtrl => enemyCtrl;
-
-    //[SerializeField] protected SphereCollider sphereCollider;
-    //public SphereCollider SphereCollider => sphereCollider;
+    [SerializeField] protected float baseTimerPerLevel;
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadEnemyCtrl();
-        //this.LoadSphereCollider();
     }
 
     protected virtual void LoadEnemyCtrl()
@@ -22,16 +19,20 @@ public class EnemyDamageReceiver : DamageReceiver
         this.enemyCtrl = transform.parent.GetComponent<EnemyCtrl>();
         Debug.Log(transform.name + ": LoadEnemyCtrl", gameObject);
     }
-    //protected virtual void LoadSphereCollider()
-    //{
-    //    if (this.sphereCollider != null) return;
-    //    this.sphereCollider = transform.GetComponent<SphereCollider>();
-    //    Debug.Log(transform.name + ": LoadSphereCollider", gameObject);
-    //}
-    protected override void ReBorn()
+   
+    // --> blood increases over time
+    public override void ReBorn()
     {
-        this.hp = this.enemyCtrl.ShootableObjectSO.maxHp;
-        this.maxHp = this.enemyCtrl.ShootableObjectSO.maxHp;
+        float levelUp = 0f;
+        float baseHp = this.enemyCtrl.ShootableObjectSO.maxHp;
+        float timer = GameManager.Instance.TimerCtrl.GetTime();
+        if(this.baseTimerPerLevel > 0)
+        {
+             levelUp = Mathf.FloorToInt(timer / this.baseTimerPerLevel);
+        }
+        float totalHp = Mathf.FloorToInt(baseHp * (1f + 0.2f * levelUp));
+        this.hp = totalHp;
+        //this.maxHp = this.enemyCtrl.ShootableObjectSO.maxHp;
     }
     protected override IEnumerator OnDeadStartCoroutine()
     {
@@ -48,9 +49,28 @@ public class EnemyDamageReceiver : DamageReceiver
     }
     public virtual void OnDeadDrop()
     {
+        int typeExp = this.enemyCtrl.ShootableObjectSO.typeOfEXP;
         Vector3 pos = transform.position;
         Quaternion rot = transform.rotation;
-        ItemSpawner.Instance.Drop(enemyCtrl.ShootableObjectSO.dropList, pos, rot);
+        ItemSpawner.Instance.Drop(enemyCtrl.ShootableObjectSO.dropList, pos, rot, typeExp);
+    }
+
+    protected virtual void CheckWhichTypeExp(List<ItemDropRate> dropItems)
+    {
+        foreach (ItemDropRate item in dropItems)
+        {
+            ItemCode itemCode = item.itemSo.itemCode;
+            ItemSo itemSo = item.itemSo as ItemSo;
+            if (itemSo == null) continue;
+            if (itemCode.ToString() != "ExperienceOrbs") continue;
+            List<ExperienceSo> listType = itemSo.listTypes;
+
+        }
+    }
+
+    protected virtual void CheckType()
+    {
+
     }
     protected virtual IEnumerator Fading()
     {
@@ -66,9 +86,9 @@ public class EnemyDamageReceiver : DamageReceiver
         this.enemyCtrl.ObjDeathEffectCtrl.FinishEvent();
     }
 
-    public override void Deduct(float deduct)
-    {
-        base.Deduct(deduct);
-        //Debug.LogWarning(transform.name);
-    }
+    //public override void Deduct(float deduct)
+    //{
+    //    base.Deduct(deduct);
+    //    //Debug.LogWarning(transform.name);
+    //}
 }

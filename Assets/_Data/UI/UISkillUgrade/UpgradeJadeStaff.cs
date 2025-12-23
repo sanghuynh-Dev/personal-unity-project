@@ -10,11 +10,6 @@ public class UpgradeJadeStaff : UpgradeButtonBase
         //this.LoadNoteSkill();
     }
 
-    protected override void OnClick()
-    {
-        this.Upgrade();
-        Debug.Log("Upgraded");
-    }
     protected virtual void Upgrade()
     {
         SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
@@ -32,7 +27,7 @@ public class UpgradeJadeStaff : UpgradeButtonBase
     {
         //SkillCtrl skillCtrl = GameManager.Instance.SkillCtrl;
         //int levelCurrent = skillCtrl.JadeStaff.LevelCurrent;
-        SkillsIndex skillsIndex = skillCtrl.JadeStaff.SkillSo.listUpgrade[levelCurrent - 1];
+        SkillsStat skillsIndex = skillCtrl.JadeStaff.SkillSo.listUpgrade[levelCurrent - 1];
 
         skillCtrl.JadeStaff.SetIndex(skillsIndex);
         this.LoadNoteSkill();
@@ -46,12 +41,18 @@ public class UpgradeJadeStaff : UpgradeButtonBase
 
         if (nextLevelIndex < jadeStaff.SkillSo.listUpgrade.Count)
         {
-            SkillsIndex skillsIndex = jadeStaff.SkillSo.listUpgrade[nextLevelIndex];
+            SkillsStat skillsIndex = jadeStaff.SkillSo.listUpgrade[nextLevelIndex];
             this.tMPro.SetText(skillsIndex.noteSkill);
         }
         else
         {
             this.tMPro.SetText("Max level reached");
         }
+    }
+
+    protected override void Onclick()
+    {
+        this.Upgrade();
+        Debug.Log("Upgraded");
     }
 }

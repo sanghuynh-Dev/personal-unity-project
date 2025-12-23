@@ -13,40 +13,55 @@ MonoBehaviour:
   m_Name: BulletPiercing
   m_EditorClassIdentifier: 
   image: {fileID: 21300000, guid: 25a955ea3615f114fb01e78c7576e801, type: 3}
+  skillCode: 1
   levelMax: 7
   listUpgrade:
-  - objNumber: 20
+  - objNumber: 21
     speedlimit: 5
     damage: 7
     noteSkill: 
     radius: 0
-  - objNumber: 20
+    distance: 0
+    percentExp: 0
+  - objNumber: 21
     speedlimit: 5
     damage: 15
     noteSkill: 
     radius: 0
-  - objNumber: 22
+    distance: 0
+    percentExp: 0
+  - objNumber: 25
     speedlimit: 4
     damage: 15
     noteSkill: 
     radius: 0
-  - objNumber: 22
+    distance: 0
+    percentExp: 0
+  - objNumber: 25
     speedlimit: 4
     damage: 20
     noteSkill: 
     radius: 0
-  - objNumber: 26
+    distance: 0
+    percentExp: 0
+  - objNumber: 29
     speedlimit: 4
     damage: 20
     noteSkill: 
     radius: 0
-  - objNumber: 26
+    distance: 0
+    percentExp: 0
+  - objNumber: 29
     speedlimit: 3
     damage: 20
     noteSkill: 
     radius: 0
-  - objNumber: 26
+    distance: 0
+    percentExp: 0
+  - objNumber: 35
     speedlimit: 3
     damage: 25
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0

@@ -5,8 +5,8 @@ using UnityEngine;
 
 public class MagicScrollCtrl : ItemSOCtrl
 {
-    [SerializeField] protected MagicScrollDespawn magicScrollDespawn;
-    public MagicScrollDespawn MagicScrollDespawn => magicScrollDespawn;
+    [SerializeField] protected MagicScrollSelectionUI magicScrollSelectionUI;
+    public MagicScrollSelectionUI MagicScrollSelectionUI => magicScrollSelectionUI;
     protected override void OnEnable()
     {
         base.OnEnable();
@@ -20,13 +20,13 @@ public class MagicScrollCtrl : ItemSOCtrl
     protected override void LoadComponents()
     {
         base.LoadComponents();
-        this.LoadMagicScrollDespawn();
+        this.LoadMagicScrollSelectionUI();
     }
-    protected virtual void LoadMagicScrollDespawn()
+    protected virtual void LoadMagicScrollSelectionUI()
     {
-        if (this.magicScrollDespawn != null) return;
-        this.magicScrollDespawn = transform.GetComponentInChildren<MagicScrollDespawn>();
-        Debug.Log(transform.name + "LoadMagicScrollDespawn", gameObject);
+        if (this.magicScrollSelectionUI != null) return;
+        this.magicScrollSelectionUI = transform.GetComponentInChildren<MagicScrollSelectionUI>();
+        Debug.Log(transform.name + "LoadMagicScrollSelectionUI", gameObject);
     }
     protected virtual void RemoveAndAddItem(bool condition)
     {

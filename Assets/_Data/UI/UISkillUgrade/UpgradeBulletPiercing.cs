@@ -8,11 +8,6 @@ public class UpgradeBulletPiercing : UpgradeButtonBase
     {
         base.OnEnable();
     }
-    protected override void OnClick()
-    {
-        this.Upgrade();
-        Debug.Log("Upgraded");
-    }
 
     protected virtual void Upgrade()
     {
@@ -30,7 +25,7 @@ public class UpgradeBulletPiercing : UpgradeButtonBase
 
     protected virtual void UpgradeIndex(SkillCtrl skillCtrl, int levelCurrent)
     {
-        SkillsIndex skillsIndex = skillCtrl.BulletPiercing.SkillSo.listUpgrade[levelCurrent - 1];
+        SkillsStat skillsIndex = skillCtrl.BulletPiercing.SkillSo.listUpgrade[levelCurrent - 1];
 
         skillCtrl.BulletPiercing.SetIndex(skillsIndex);
         this.LoadNoteSkill(skillCtrl, levelCurrent);
@@ -42,12 +37,18 @@ public class UpgradeBulletPiercing : UpgradeButtonBase
 
         if (nextLevelIndex < skillCtrl.BulletPiercing.SkillSo.listUpgrade.Count)
         {
-            SkillsIndex skillsIndex = skillCtrl.BulletPiercing.SkillSo.listUpgrade[nextLevelIndex];
+            SkillsStat skillsIndex = skillCtrl.BulletPiercing.SkillSo.listUpgrade[nextLevelIndex];
             this.tMPro.SetText(skillsIndex.noteSkill); 
         }
         else
         {
             this.tMPro.SetText("Max level reached");
         }
+    }
+
+    protected override void Onclick()
+    {
+        this.Upgrade();
+        Debug.Log("Upgraded");
     }
 }

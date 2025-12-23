@@ -1,11 +1,10 @@
+using System;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class InputManager : MonoBehaviourCtrl
+public class InputManager : SingletonAndUpdate<InputManager>
 {
-    protected static InputManager instance;
-    public static InputManager Instance => instance;
     [SerializeField] protected Vector3 mouseWorldPoint;
     public Vector3 MouseWorldPoint => mouseWorldPoint;
 
@@ -13,18 +12,15 @@ public class InputManager : MonoBehaviourCtrl
     public Vector2 Vector => vector;
     [SerializeField] protected float firing;
     public float Firing => firing;
-
-    protected override void Awake()
-    {
-        base.Awake();
-        if (InputManager.instance != null) Debug.Log("only one singleton");
-        InputManager.instance = this;
-    }
-    protected virtual void Update()
+    public event Action EscapeEvent;
+    public event Action OnAttack;
+    public override void OnUpdate()
     {
         this.GetHotKey();
-        this.GetFiring();
+        //this.GetFiring();
         this.GetMouse();
+        this.GetButton();
+        this.GetAttacking();
     }
     protected virtual void GetHotKey()
     {
@@ -32,6 +28,16 @@ public class InputManager : MonoBehaviourCtrl
         this.vector.y = Input.GetAxisRaw("Vertical");
     }
 
+    protected virtual void GetButton()
+    {
+        if (Input.GetKeyDown(KeyCode.Escape))
+            EscapeEvent?.Invoke();
+    }
+    protected virtual void GetAttacking()
+    {
+        if (Input.GetMouseButtonDown(0))
+            OnAttack?.Invoke();
+    }
     protected virtual void GetFiring()
     {
         this.firing = Input.GetAxis("Fire1");
@@ -40,4 +46,6 @@ public class InputManager : MonoBehaviourCtrl
     {
         this.mouseWorldPoint = Camera.main.ScreenToWorldPoint(Input.mousePosition);
     }
+
+   
 }

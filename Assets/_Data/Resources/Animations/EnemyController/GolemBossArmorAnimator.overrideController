@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!221 &22100000
+AnimatorOverrideController:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GolemBossArmorAnimator
+  m_Controller: {fileID: 9100000, guid: cdc7ec566732df943ae31038552bc7b8, type: 2}
+  m_Clips:
+  - m_OriginalClip: {fileID: 7400000, guid: 6baa99355c6ab614aa90ff117a8471ca, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 6baa99355c6ab614aa90ff117a8471ca, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: c16ccc3360f5056458bee62d28aa0c41, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: af077b205fa55124f87b43370b5aad7e, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 370c0aa24c507da43b4169830e3af212, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 370c0aa24c507da43b4169830e3af212, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 3126500a3f4288f46aa0cd477ca68f0c, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: c8617cece4bd56c41aff47ae058331cb, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 645260d44b2bb8148b7ae28650eada92, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: e92ebde75ff4d124f8c10acfa25f7e04, type: 2}

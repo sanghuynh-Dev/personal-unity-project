@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e57efbb746478cb4a84e431021c46b6c, type: 3}
+  m_Name: TreasureMap
+  m_EditorClassIdentifier: 
+  image: {fileID: 21300000, guid: cd398f53cbefcc44e9d3adfc3beeb1cf, type: 3}
+  skillCode: 2
+  levelMax: 3
+  listUpgrade:
+  - objNumber: 0
+    speedlimit: 0
+    damage: 0
+    noteSkill: 'Is there really a treasure?
+
+      You receive 1 coin for every 30
+      meters.'
+    radius: 0
+    distance: 30
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 0
+    damage: 0
+    noteSkill: You receive (increase from 1 to 2) coin for each (reduction from 30
+      to 20) meters.
+    radius: 0
+    distance: 20
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 0
+    damage: 0
+    noteSkill: You receive (increase from 2 to 3) coin for each (reduction from 20
+      to 15) meters.
+    radius: 0
+    distance: 15
+    percentExp: 0
