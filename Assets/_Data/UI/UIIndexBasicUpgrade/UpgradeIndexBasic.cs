@@ -8,6 +8,8 @@ public class UpgradeIndexBasic : UpgradeButtonBase
     [SerializeField] protected float addSpeedMove = 0.2f;
     [SerializeField] protected float addPickUpZone = 0.05f;
     [SerializeField] protected float addDamage = 3f;
+    [SerializeField] protected int addCoin = 300;
+    [SerializeField] protected float heal = 20f;
 
     protected virtual void SelectionIndex()
     {
@@ -25,6 +27,12 @@ public class UpgradeIndexBasic : UpgradeButtonBase
                 this.SetPickUpZone();
                 break;
             case "IncreaseDamage":
+                this.SetDamage();
+                break;
+            case "AddCoin":
+                this.SetDamage();
+                break;
+            case "RecoverHP":
                 this.SetDamage();
                 break;
         }
@@ -47,6 +55,17 @@ public class UpgradeIndexBasic : UpgradeButtonBase
     protected virtual void SetDamage()
     {
         CharCtrl.Instance.CalculateDamage.GetDamageFromUpGradeIndexBasic(this.addDamage);
+        this.uIButtonKey.CtrlHotKey.FinishEvent();
+    }
+    protected virtual void AddCoin()
+    {
+        GameManager.Instance.CoinManager.AddCoins(this.addCoin);
+        this.uIButtonKey.CtrlHotKey.FinishEvent();
+    }
+    protected virtual void RecoverHP()
+    {
+        CharCtrl charCtrl = PlayerHolder.Instance.GetObj().GetComponent<CharCtrl>();
+        charCtrl.DamageReceiver.Heal(this.heal);
         this.uIButtonKey.CtrlHotKey.FinishEvent();
     }
 

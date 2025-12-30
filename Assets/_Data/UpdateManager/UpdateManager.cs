@@ -8,9 +8,9 @@ public class UpdateManager : SingletonAndUpdate<UpdateManager>
 
     protected virtual void Update()
     {
-        foreach (BaseBehaviour obj in this.updatable)
+        for(int i = updatable.Count - 1; i >= 0; i--)
         {
-            obj.OnUpdate();
+            updatable[i].OnUpdate();
         }
     }
 

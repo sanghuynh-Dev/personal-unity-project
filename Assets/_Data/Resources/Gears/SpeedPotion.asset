@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e57efbb746478cb4a84e431021c46b6c, type: 3}
+  m_Name: SpeedPotion
+  m_EditorClassIdentifier: 
+  image: {fileID: 21300000, guid: 4b5d444be8dd9fd4fac64658fd19eb83, type: 3}
+  skillCode: 2
+  levelMax: 5
+  listUpgrade:
+  - objNumber: 0
+    speedlimit: 6
+    damage: 0
+    noteSkill: 'Gain 0.1% bonus movement speed for 4 seconds. Cooldown: 6 seconds.'
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 6
+    damage: 0
+    noteSkill: 'Gain 0.2% bonus movement speed for 4 seconds. Cooldown: 6 seconds.'
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 6
+    damage: 0
+    noteSkill: 'Gain 0.3% bonus movement speed for 4 seconds. Cooldown: 6 seconds.'
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 6
+    damage: 0
+    noteSkill: 'Gain 0.4% bonus movement speed for 4 seconds. Cooldown: 6 seconds.'
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 6
+    damage: 0
+    noteSkill: 'Gain 0.5% bonus movement speed for 4 seconds. Cooldown: 6 seconds.'
+    radius: 0
+    distance: 0
+    percentExp: 0

@@ -4,6 +4,7 @@ using UnityEngine;
 
 public class CharMovement : MonoBehaviourCtrl
 {
+    [SerializeField] protected CharCtrl charCtrl;
     [SerializeField] protected Rigidbody2D rb;
     [SerializeField] protected float speed = 4f;
 
@@ -16,6 +17,17 @@ public class CharMovement : MonoBehaviourCtrl
     {
         this.SetVector();
     }
+    protected override void LoadComponents()
+    {
+        base.LoadComponents();
+        this.LoadCharCtrl();
+    }
+    protected virtual void LoadCharCtrl()
+    {
+        if (this.charCtrl != null) return;
+        this.charCtrl = transform.parent.GetComponent<CharCtrl>();
+        Debug.Log(transform.name + ": LoadCharCtrl", gameObject);
+    }
 
     protected virtual void SetVector()
     {
@@ -25,6 +37,7 @@ public class CharMovement : MonoBehaviourCtrl
     }
     protected virtual void SetSpeedWhenStart()
     {
+        this.speed = charCtrl.CharacterDataSO.moveSpeed;
         int level = ShopUpgradeManagerInRun.Instance.GetLevel("Speed");
         float bonus = Mathf.Round((this.speed + (level * 0.1f)) * 10f) / 10f;
         this.speed = bonus;
@@ -37,5 +50,9 @@ public class CharMovement : MonoBehaviourCtrl
     public virtual void IncreaseSpeed(float bonusSpeed)
     {
         this.speed += bonusSpeed;
+    }
+    public virtual void ReduceSpeed(float bonusSpeed)
+    {
+        this.speed -= bonusSpeed;
     }
 }

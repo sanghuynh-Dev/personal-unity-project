@@ -42,8 +42,8 @@ public abstract class DamageReceiver : MonoBehaviourCtrl
     }
     public virtual void Heal(float add)
     {
-        if (this.hp >= this.maxHp) this.hp = this.maxHp;
         this.hp += add;
+        if (this.hp >= this.maxHp) this.hp = this.maxHp;
     }
     public virtual bool IsDead()
     {
