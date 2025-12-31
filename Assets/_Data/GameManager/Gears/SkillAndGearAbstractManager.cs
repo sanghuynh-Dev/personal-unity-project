@@ -30,4 +30,45 @@ public class SkillAndGearAbstractManager : MonoBehaviourCtrl
         }
         return (0, null);
     }
+    protected virtual StatsAbstractCtrl GetStatsAbstractCtrl(string nameObj)
+    {
+        foreach (Transform child in this.listSkills)
+        {
+            if (child.name != nameObj) continue;
+            StatsAbstractCtrl statsAbstractCtrl = child.GetComponent<StatsAbstractCtrl>();
+            return statsAbstractCtrl;
+        }
+        return null;
+    }
+    public virtual int GetLevel(string type, string nameObj)
+    {
+        StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
+        if (type == "LevelCurrent") return statsAbstractCtrl.LevelCurrent;
+        else return statsAbstractCtrl.LevelMax;
+    }
+    public virtual void SetLevels(int level, string nameObj)
+    {
+        StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
+        statsAbstractCtrl.SetLevel(level);
+    }
+    public virtual SkillsStat GetSkillsStat(int level, string nameObj)
+    {
+        StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
+        return statsAbstractCtrl.SkillSo.listUpgrade[level - 1];
+    }
+    public virtual void SetIndex(SkillsStat skillsStat, string nameObj)
+    {
+        StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
+        statsAbstractCtrl.SetIndex(skillsStat);
+    }
+    public virtual int GetListUpgradeCount(string nameObj)
+    {
+        StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
+        return statsAbstractCtrl.SkillSo.listUpgrade.Count;
+    }
+    public virtual SkillsStat GetNextStat(int level, string nameObj)
+    {
+        StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
+        return statsAbstractCtrl.SkillSo.listUpgrade[level];
+    }
 }

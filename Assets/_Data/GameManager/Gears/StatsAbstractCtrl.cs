@@ -34,7 +34,7 @@ public abstract class StatsAbstractCtrl : MonoBehaviourCtrl
     }
     public virtual void SkillLevelUp()
     {
-        this.levelCurrent++;
+        this.levelCurrent += 1;
     }
     public virtual void SetLevel(int levelCurrent)
     {

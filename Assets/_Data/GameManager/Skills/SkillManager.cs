@@ -25,5 +25,4 @@ public class SkillManager : SkillAndGearAbstractManager
             if (child.name == name) child.gameObject.SetActive(true);
         }
     }
-    
 }

@@ -59,12 +59,14 @@ public class ModelSkillCtrl : MonoBehaviourCtrl
     }
     public virtual void ChangeModelSkill(Transform nameSkill)
     {
+        if (nameSkill == null) Debug.LogWarning("not name");
         var skillInfo = GameManager.Instance.SkillCtrl.SkillManager.GetSkillInfo(nameSkill.name);
         this.ChangeInfo(skillInfo.level, skillInfo.sprite);
     }
 
     public virtual void ChangeModelGear(Transform nameSkill)
     {
+        if (nameSkill == null) Debug.LogWarning("not name");
         var skillInfo = GameManager.Instance.GearCtrl.GearManager.GetSkillInfo(nameSkill.name);
         this.ChangeInfo(skillInfo.level, skillInfo.sprite);
     }

@@ -44,11 +44,16 @@ public class MagicSkillScrollModel : ModelSkillCtrl
     {
         if (this.scrollMagicSlotItem.skillNameInSlot == null) return;
         this.SkillLevelUp();
-        //this.scrollMagicSlotItem.PushToPanelScrollMagic.GetListSkills(this.scrollMagicSlotItem.skillNameInSlot);
+        this.LoadPanel();
         this.scrollMagicSlotItem.PushToPanelScrollMagic.MagicSkillScrollPanel.DespawnObj();
         this.scrollMagicSlotItem.PushToPanelScrollMagic.MagicSkillScrollPanel.UIScrollMagicCtrl.DisableChild();
     }
-
+    
+    protected virtual void LoadPanel()
+    {
+        SkillCode skillCode = this.scrollMagicSlotItem.PushToPanelScrollMagic.skillCode;
+        this.scrollMagicSlotItem.PushToPanelScrollMagic.GetListSkills(this.scrollMagicSlotItem.skillNameInSlot,skillCode);
+    }
     protected virtual void SkillLevelUp()
     {
         Transform skillInSlot = this.scrollMagicSlotItem.skillNameInSlot;
