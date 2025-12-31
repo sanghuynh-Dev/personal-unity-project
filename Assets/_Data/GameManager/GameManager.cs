@@ -18,6 +18,8 @@ public class GameManager : MonoBehaviourCtrl
     public CoinManager CoinManager => coinManager;
     [SerializeField] protected GearCtrl gearCtrl;
     public GearCtrl GearCtrl => gearCtrl;
+    [SerializeField] protected PointKillEnemy pointKillEnemy;
+    public PointKillEnemy PointKillEnemy => pointKillEnemy;
 
 
     [SerializeField] protected bool isShow;
@@ -36,7 +38,14 @@ public class GameManager : MonoBehaviourCtrl
         this.LoadSkillCtrl();
         this.LoadTimerCtrl();
         this.LoadGearCtrl();
+        this.LoadPointKillEnemy();
         this.Loadcoin();
+    }
+    protected virtual void LoadPointKillEnemy()
+    {
+        if (this.pointKillEnemy != null) return;
+        this.pointKillEnemy = transform.GetComponentInChildren<PointKillEnemy>();
+        Debug.Log(transform.name + ": LoadPointKillEnemy", gameObject);
     }
     protected virtual void LoadGearCtrl()
     {

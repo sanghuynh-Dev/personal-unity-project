@@ -67,11 +67,6 @@ public class EnemyDamageReceiver : DamageReceiver
 
         }
     }
-
-    protected virtual void CheckType()
-    {
-
-    }
     protected virtual IEnumerator Fading()
     {
         this.enemyCtrl.ObjDeathEffectCtrl.IsDead();
@@ -81,7 +76,7 @@ public class EnemyDamageReceiver : DamageReceiver
 
     protected virtual void Despawn()
     {
-        EnemySpawner.Instance.Despawn(transform.parent);
+        this.enemyCtrl.EnemyDespawn.DespawnObj();
         this.isDead = false;
         this.enemyCtrl.ObjDeathEffectCtrl.FinishEvent();
     }

@@ -26,7 +26,8 @@ public class EnemyDespawn : Despawn
         return false;
     }
     public override void DespawnObj()
-    { 
+    {
+        GameManager.Instance.PointKillEnemy.AddKills(1);
         EnemySpawner.Instance.Despawn(transform.parent);
     }
     

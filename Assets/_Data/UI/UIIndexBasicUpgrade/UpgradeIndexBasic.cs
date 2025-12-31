@@ -30,10 +30,10 @@ public class UpgradeIndexBasic : UpgradeButtonBase
                 this.SetDamage();
                 break;
             case "AddCoin":
-                this.SetDamage();
+                this.AddCoin();
                 break;
             case "RecoverHP":
-                this.SetDamage();
+                this.RecoverHP();
                 break;
         }
     }
