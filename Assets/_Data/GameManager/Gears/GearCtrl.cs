@@ -12,14 +12,23 @@ public class GearCtrl : MonoBehaviourCtrl
     public GearManager GearManager => gearManager;
     [SerializeField] protected TreasureMap treasureMap;
     public TreasureMap TreasureMap => treasureMap;
+    [SerializeField] protected LootBelt lootBelt;
+    public LootBelt LootBelt => lootBelt;
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadLuckyBread();
         this.LoadGearManager();
         this.LoadGameManager();
+        this.LoadLootBelt();
         this.LoadTreasureMap();
 
+    }
+    public virtual void LoadLootBelt()
+    {
+        if (this.lootBelt != null) return;
+        this.lootBelt = transform.GetComponentInChildren<LootBelt>();
+        Debug.Log(transform.name + ": LoadLootBelt", gameObject);
     }
     public virtual void LoadTreasureMap()
     {

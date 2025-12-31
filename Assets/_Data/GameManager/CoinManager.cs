@@ -6,9 +6,14 @@ public class CoinManager : MonoBehaviour
 {
     [SerializeField] protected int coin = 0;
     public int Coin => coin;
+    public int coinLootBetl;
 
     public virtual void AddCoins(int add)
     {
         this.coin += add;
+    }
+    public virtual void AddCoinsLootBetl(int add)
+    {
+        this.coinLootBetl += add;
     }
 }
