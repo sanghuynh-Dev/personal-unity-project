@@ -86,9 +86,9 @@ GameObject:
   m_Component:
   - component: {fileID: 3298707511426430515}
   - component: {fileID: 3298707511426430517}
-  - component: {fileID: 4137220212300843637}
   - component: {fileID: 4069032784122503228}
   - component: {fileID: 20710657704887112}
+  - component: {fileID: 683312148}
   m_Layer: 5
   m_Name: ScrollMagicModelSkill
   m_TagString: Untagged
@@ -127,22 +127,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3298707511426430512}
   m_CullTransparentMesh: 1
---- !u!114 &4137220212300843637
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3298707511426430512}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  textMeshProUGUI: {fileID: 3298707512443684638}
-  image: {fileID: 3298707512466494166}
-  button: {fileID: 4069032784122503228}
-  scrollMagicSlotItem: {fileID: 0}
 --- !u!114 &4069032784122503228
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -202,6 +186,23 @@ MonoBehaviour:
   fadeDuration: 0.2
   hoverScale: {x: 1.2, y: 1.2, z: 1}
   clickScale: {x: 0.9, y: 0.9, z: 1}
+--- !u!114 &683312148
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3298707511426430512}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19c8ac59fff041a4499ce580bb22de27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  textMeshProUGUI: {fileID: 3298707512443684638}
+  image: {fileID: 3298707512466494166}
+  sprite: {fileID: 0}
+  button: {fileID: 4069032784122503228}
+  scrollMagicSlotItem: {fileID: 0}
 --- !u!1 &3298707512443684636
 GameObject:
   m_ObjectHideFlags: 0

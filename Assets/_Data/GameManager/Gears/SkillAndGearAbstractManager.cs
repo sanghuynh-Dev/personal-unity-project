@@ -40,6 +40,13 @@ public class SkillAndGearAbstractManager : MonoBehaviourCtrl
         }
         return null;
     }
+    public virtual void SetActiveObj(string name)
+    {
+        foreach (Transform child in this.listSkills)
+        {
+            if (child.name == name) child.gameObject.SetActive(true);
+        }
+    }
     public virtual int GetLevel(string type, string nameObj)
     {
         StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
@@ -70,5 +77,10 @@ public class SkillAndGearAbstractManager : MonoBehaviourCtrl
     {
         StatsAbstractCtrl statsAbstractCtrl = this.GetStatsAbstractCtrl(nameObj);
         return statsAbstractCtrl.SkillSo.listUpgrade[level];
+    }
+
+    public virtual SkillAndGearAbstractManager GetSkillAndGearAbstractManager()
+    {
+        return this;
     }
 }

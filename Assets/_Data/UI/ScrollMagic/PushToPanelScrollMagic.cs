@@ -4,8 +4,8 @@ using UnityEngine;
 
 public class PushToPanelScrollMagic : PushToPanel
 {
-    [SerializeField] protected MagicSkillScrollModel magicSkillScrollModel;
-    public MagicSkillScrollModel MagicSkillScrollModel => magicSkillScrollModel;
+    [SerializeField] protected UpgradeMagicScroll upgradeMagicScroll;
+    public UpgradeMagicScroll UpgradeMagicScroll => upgradeMagicScroll;
     [SerializeField] protected MagicSkillScrollPanel magicSkillScrollPanel;
     public MagicSkillScrollPanel MagicSkillScrollPanel => magicSkillScrollPanel;
     //public Transform magicScroll;
@@ -17,8 +17,8 @@ public class PushToPanelScrollMagic : PushToPanel
     }
     protected virtual void LoadMagicSkillScrollModel()
     {
-        if (this.magicSkillScrollModel != null) return;
-        this.magicSkillScrollModel = transform.GetComponentInChildren<MagicSkillScrollModel>();
+        if (this.upgradeMagicScroll != null) return;
+        this.upgradeMagicScroll = transform.GetComponentInChildren<UpgradeMagicScroll>();
         Debug.Log(transform.name + ": LoadMagicSkillScrollModel", gameObject);
     }
     protected virtual void LoadMagicSkillScrollPanel()

@@ -6,7 +6,7 @@ public class GolemSkillManager : BossGolemSkillCtrl
 {
     [SerializeField] protected List<Transform> skills;
     [SerializeField] protected List<Transform> skillsUsed;
-    [SerializeField] private float duration = 30f;
+    //[SerializeField] private float duration = 30f;
     [SerializeField] private float cooldown = 15f;
     [SerializeField] private bool isCooldown = false;
     [SerializeField] protected float timer;

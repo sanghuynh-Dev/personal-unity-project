@@ -26,6 +26,7 @@ public class CtrlHotKey : MonoBehaviourCtrl, IObjEventObserver
         base.LoadComponents();
         this.DisableChild();
         this.LoadUIPanelBackGroundCtrl();
+        this.LoadSkillRandom();
     }
     protected virtual void LoadUIPanelBackGroundCtrl()
     {
@@ -33,7 +34,12 @@ public class CtrlHotKey : MonoBehaviourCtrl, IObjEventObserver
         this.uIPanelBackGroundCtrl = transform.parent.GetComponent<UIPanelBackGroundCtrl>();
         Debug.Log(transform.name + "LoadUIPanelBackGroundCtrl", gameObject);
     }
-   
+    protected virtual void LoadSkillRandom()
+    {
+        if (this.skillRandom != null) return;
+        this.skillRandom = transform.GetComponentInChildren<SkillRandom>();
+        Debug.Log(transform.name + "LoadSkillRandom", gameObject);
+    }
     protected virtual void OnableChild()
     {
         foreach (Transform child in transform)
@@ -46,6 +52,7 @@ public class CtrlHotKey : MonoBehaviourCtrl, IObjEventObserver
     {
         foreach (Transform child in transform)
         {
+            if ("ButtonSkillSpawner" == child.name) continue;
             child.gameObject.SetActive(false);
         }
     }

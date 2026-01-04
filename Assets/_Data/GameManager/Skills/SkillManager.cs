@@ -17,12 +17,5 @@ public class SkillManager : SkillAndGearAbstractManager
             this.listSkills.Add(child);
         }
     }
-    public virtual void SetActiveObj(string name)
-    {
-        
-        foreach (Transform child in this.listSkills)
-        {
-            if (child.name == name) child.gameObject.SetActive(true);
-        }
-    }
+   
 }
