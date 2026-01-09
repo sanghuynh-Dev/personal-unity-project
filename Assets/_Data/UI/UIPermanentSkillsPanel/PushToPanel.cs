@@ -27,7 +27,8 @@ public abstract class PushToPanel : MonoBehaviourCtrl
             scrollMagicSlotItem.SetNameSkill(skill);
             if (scrollMagicSlotItem.CheckIsSkillOverlap(skill))
             {
-                scrollMagicSlotItem.ModelSkillCtrl.SkillFilter(skill, skillCode);
+                scrollMagicSlotItem.UpgradeMagicScroll.SkillFilter(skill, skillCode);
+                scrollMagicSlotItem.UpgradeMagicScroll.ChangeTextWhenMaxLevel();
                 return;
             }
         }

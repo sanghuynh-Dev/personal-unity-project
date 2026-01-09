@@ -15,7 +15,11 @@ public class UpgradeMagicScroll : ModelSkillCtrl
         base.Awake();
         this.AddOnClickEvent();
     }
-   
+    protected override void OnEnable()
+    {
+        base.OnEnable();
+        //this.ChangeTextWhenMaxLevel();
+    }
     protected override void LoadComponents()
     {
         base.LoadComponents();
@@ -64,6 +68,11 @@ public class UpgradeMagicScroll : ModelSkillCtrl
         this.GetNameSkillForPanel(prefab);
     }
 
+    public virtual void ChangeTextWhenMaxLevel()
+    {
+        if (!this.CheckMaxLevel()) return;
+        this.textMeshProUGUI.SetText("Max");
+    }
     protected virtual SkillAndGearAbstractManager GetSkillOrGear(Transform nameSkillOrGear)
     {
         SkillCode skillCode = this.scrollMagicSlotItem.PushToPanelScrollMagic.skillCode;

@@ -755,7 +755,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 661981550}
+  modelSkillCtrl: {fileID: 2027713922}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 1525263995}
 --- !u!1 &60206989
@@ -841,17 +841,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 837419900}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &65616567 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 837419900}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &65809064
 GameObject:
   m_ObjectHideFlags: 0
@@ -1269,7 +1258,8 @@ PrefabInstance:
       propertyPath: scrollMagicSlotItem
       value: 
       objectReference: {fileID: 1987471912}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
 --- !u!1 &74371396
 GameObject:
@@ -1803,7 +1793,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _currentSkillsList: []
   skillCode: 2
-  magicSkillScrollModel: {fileID: 186957433}
+  upgradeMagicScroll: {fileID: 0}
   magicSkillScrollPanel: {fileID: 1440274952}
 --- !u!1 &108891950
 GameObject:
@@ -2359,6 +2349,7 @@ GameObject:
   - component: {fileID: 153751808}
   - component: {fileID: 153751807}
   - component: {fileID: 153751810}
+  - component: {fileID: 153751811}
   m_Layer: 0
   m_Name: EnemyAnim
   m_TagString: Untagged
@@ -2469,6 +2460,19 @@ MonoBehaviour:
   spriteRenderer: {fileID: 153751807}
   enemyCtrl: {fileID: 0}
   animator: {fileID: 153751808}
+--- !u!114 &153751811
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 153751806}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dc4459842d8eac4cacda8cc9eb4fdc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 153751807}
 --- !u!1 &157477318
 GameObject:
   m_ObjectHideFlags: 0
@@ -3075,17 +3079,6 @@ Transform:
   m_Father: {fileID: 500105102}
   m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &186957433 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 904999685}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!224 &186957435 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
@@ -3327,17 +3320,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 1456955525}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &216055683 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 1456955525}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &220939566
 GameObject:
   m_ObjectHideFlags: 0
@@ -3678,7 +3660,8 @@ PrefabInstance:
       propertyPath: scrollMagicSlotItem
       value: 
       objectReference: {fileID: 708875190}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
 --- !u!1 &230497188
 GameObject:
@@ -4197,17 +4180,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 1695263691}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &245306918 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 1695263691}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &258943242
 GameObject:
   m_ObjectHideFlags: 0
@@ -23160,134 +23132,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   direction: {x: 1, y: 0, z: 0}
   speed: 20
---- !u!1 &512732329
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 512732331}
-  - component: {fileID: 512732330}
-  m_Layer: 0
-  m_Name: BMG_Player
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!82 &512732330
-AudioSource:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 512732329}
-  m_Enabled: 1
-  serializedVersion: 4
-  OutputAudioMixerGroup: {fileID: 566384655787025084, guid: 4bb215e682eaaa746aa4a9cd137846d5, type: 2}
-  m_audioClip: {fileID: 8300000, guid: 88ef5b81c29fb1e4396e9e2517f13243, type: 3}
-  m_PlayOnAwake: 1
-  m_Volume: 1
-  m_Pitch: 1
-  Loop: 1
-  Mute: 0
-  Spatialize: 0
-  SpatializePostEffects: 0
-  Priority: 128
-  DopplerLevel: 1
-  MinDistance: 1
-  MaxDistance: 500
-  Pan2D: 0
-  rolloffMode: 0
-  BypassEffects: 0
-  BypassListenerEffects: 0
-  BypassReverbZones: 0
-  rolloffCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    - serializedVersion: 3
-      time: 1
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  panLevelCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  spreadCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 0
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
-  reverbZoneMixCustomCurve:
-    serializedVersion: 2
-    m_Curve:
-    - serializedVersion: 3
-      time: 0
-      value: 1
-      inSlope: 0
-      outSlope: 0
-      tangentMode: 0
-      weightedMode: 0
-      inWeight: 0.33333334
-      outWeight: 0.33333334
-    m_PreInfinity: 2
-    m_PostInfinity: 2
-    m_RotationOrder: 4
---- !u!4 &512732331
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 512732329}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -2.0447714, y: 3.8832343, z: -15.952997}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_RootOrder: 8
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &513905018
 GameObject:
   m_ObjectHideFlags: 0
@@ -23679,6 +23523,7 @@ Transform:
   - {fileID: 297237930}
   - {fileID: 244026629}
   - {fileID: 1489269341}
+  - {fileID: 1754201739}
   m_Father: {fileID: 0}
   m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -30722,7 +30567,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 1044134467}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!222 &637629972
@@ -31015,17 +30860,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 3298707511938989913}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &661981550 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 3298707511938989913}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &666528451
 GameObject:
   m_ObjectHideFlags: 0
@@ -31400,7 +31234,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 65616567}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 106761453}
 --- !u!222 &683458886
@@ -31917,7 +31751,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 2054183704}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!1 &715623990
@@ -32125,17 +31959,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: be90f271fe9b1f143ba3e8355f4b0390, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
---- !u!114 &726051495 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 73809747}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &727498141
 GameObject:
   m_ObjectHideFlags: 0
@@ -32294,6 +32117,7 @@ GameObject:
   - component: {fileID: 729390873}
   - component: {fileID: 729390872}
   - component: {fileID: 729390871}
+  - component: {fileID: 729390874}
   m_Layer: 0
   m_Name: EnemyAnim
   m_TagString: Untagged
@@ -32404,6 +32228,19 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &729390874
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 729390869}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dc4459842d8eac4cacda8cc9eb4fdc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 729390872}
 --- !u!224 &732414074 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 8305998142207995796, guid: ce18d4ea3d1514540907db47db1a6dae, type: 3}
@@ -35132,7 +34969,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 186957433}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 106761453}
 --- !u!1 &927568804
@@ -35745,7 +35582,7 @@ Transform:
   m_GameObject: {fileID: 966898370}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 0.5, y: 0.5, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1930980604}
@@ -36050,6 +35887,51 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f1171d59207888f4cab7008b53a59447, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!1 &999831440
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 999831442}
+  - component: {fileID: 999831441}
+  m_Layer: 0
+  m_Name: SceneMusic
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &999831441
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 999831440}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9c8335a58fe18984fa69eb326e6de8a4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nameMusic: BGM_Zachz_Winner_Carpe
+--- !u!4 &999831442
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 999831440}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 2.7744758, y: -0.26083156, z: -0.029438391}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_RootOrder: 8
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1017411783
 GameObject:
   m_ObjectHideFlags: 0
@@ -36442,17 +36324,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 1085015883}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1044134467 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 1085015883}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1044813207
 GameObject:
   m_ObjectHideFlags: 0
@@ -36617,33 +36488,11 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 1166392100}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1047434529 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 1166392100}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!224 &1047445857 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 230650069}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1047445860 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 230650069}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1050753170
 GameObject:
   m_ObjectHideFlags: 0
@@ -36870,7 +36719,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 1996966721}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!1 &1066627743
@@ -38375,7 +38224,6 @@ MonoBehaviour:
   - {fileID: 120081421}
   - {fileID: 286453051}
   skillsUsed: []
-  duration: 30
   cooldown: 15
   isCooldown: 0
   timer: 0
@@ -38491,17 +38339,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 1982135435}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1141584492 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 1982135435}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1142108479
 GameObject:
   m_ObjectHideFlags: 0
@@ -39548,7 +39385,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 245306918}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!222 &1200673050
@@ -39669,6 +39506,7 @@ GameObject:
   - component: {fileID: 1203143798}
   - component: {fileID: 1203143797}
   - component: {fileID: 1203143800}
+  - component: {fileID: 1203143801}
   m_Layer: 0
   m_Name: EnemyAnim
   m_TagString: Untagged
@@ -39779,6 +39617,19 @@ MonoBehaviour:
   spriteRenderer: {fileID: 1203143797}
   enemyCtrl: {fileID: 0}
   animator: {fileID: 1203143798}
+--- !u!114 &1203143801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1203143796}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dc4459842d8eac4cacda8cc9eb4fdc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 1203143797}
 --- !u!1 &1205290926
 GameObject:
   m_ObjectHideFlags: 0
@@ -39924,7 +39775,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 1047445860}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!222 &1216322299
@@ -40069,7 +39920,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 1047434529}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!222 &1235704036
@@ -43749,7 +43600,8 @@ PrefabInstance:
       propertyPath: scrollMagicSlotItem
       value: 
       objectReference: {fileID: 1719620579}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
 --- !u!1 &1458313821
 GameObject:
@@ -45072,7 +44924,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _currentSkillsList: []
   skillCode: 1
-  magicSkillScrollModel: {fileID: 661981550}
+  upgradeMagicScroll: {fileID: 2027713922}
   magicSkillScrollPanel: {fileID: 1440274952}
 --- !u!1 &1525265907
 GameObject:
@@ -45547,7 +45399,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1545407387
 Transform:
   m_ObjectHideFlags: 0
@@ -47010,6 +46862,7 @@ GameObject:
   - component: {fileID: 1637620946}
   - component: {fileID: 1637620945}
   - component: {fileID: 1637620947}
+  - component: {fileID: 1637620949}
   m_Layer: 0
   m_Name: EnemyAnim
   m_TagString: Untagged
@@ -47120,6 +46973,19 @@ Transform:
   m_Father: {fileID: 724801967}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 180, z: 0}
+--- !u!114 &1637620949
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1637620944}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dc4459842d8eac4cacda8cc9eb4fdc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 1637620945}
 --- !u!1 &1640673213
 GameObject:
   m_ObjectHideFlags: 0
@@ -48390,7 +48256,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 216055683}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!1 &1721184763
@@ -48915,6 +48781,51 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1753382447}
   m_CullTransparentMesh: 1
+--- !u!1 &1754201738
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1754201739}
+  - component: {fileID: 1754201740}
+  m_Layer: 0
+  m_Name: SortingManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1754201739
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1754201738}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 526951904}
+  m_RootOrder: 5
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1754201740
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1754201738}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ad3567defc2280e4d8d4bc8a4562c02a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sprites: []
 --- !u!1001 &1763461191
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49222,7 +49133,8 @@ PrefabInstance:
       propertyPath: scrollMagicSlotItem
       value: 
       objectReference: {fileID: 1064347119}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
 --- !u!1 &1770664884
 GameObject:
@@ -50668,7 +50580,7 @@ BoxCollider2D:
   m_IsTrigger: 1
   m_UsedByEffector: 0
   m_UsedByComposite: 0
-  m_Offset: {x: 0.5908713, y: -0.066142306}
+  m_Offset: {x: 0.23303854, y: -0.052889243}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -50679,7 +50591,7 @@ BoxCollider2D:
     adaptiveTiling: 0
   m_AutoTiling: 0
   serializedVersion: 2
-  m_Size: {x: 0.9999999, y: 0.25038734}
+  m_Size: {x: 0.6554203, y: 0.17086896}
   m_EdgeRadius: 0
 --- !u!1 &1841235573
 GameObject:
@@ -51208,7 +51120,7 @@ MonoBehaviour:
     endTime: 300
     minType: 3
     maxType: 3
-  limitEnemy: 10000
+  limitEnemy: 1000
   currentEnemy: 0
   timeSpawnPerEnemy: 0.5
 --- !u!1 &1874486369
@@ -51583,6 +51495,7 @@ GameObject:
   - component: {fileID: 1905046143}
   - component: {fileID: 1905046142}
   - component: {fileID: 1905046144}
+  - component: {fileID: 1905046146}
   m_Layer: 0
   m_Name: EnemyAnim
   m_TagString: Untagged
@@ -51693,6 +51606,19 @@ Transform:
   m_Father: {fileID: 1070055718}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1905046146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1905046141}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dc4459842d8eac4cacda8cc9eb4fdc0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 1905046142}
 --- !u!224 &1906872078 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 1443412542129388145, guid: f00d1ac008a39ba4a8724dba584f3b68, type: 3}
@@ -52116,6 +52042,17 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   charCtrl: {fileID: 0}
   skillDamageSender: {fileID: 1205290929}
+--- !u!114 &1932139164 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 683312148, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
+  m_PrefabInstance: {fileID: 73809747}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19c8ac59fff041a4499ce580bb22de27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1938500808
 GameObject:
   m_ObjectHideFlags: 0
@@ -52839,7 +52776,8 @@ PrefabInstance:
       propertyPath: scrollMagicSlotItem
       value: 
       objectReference: {fileID: 2142485834}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_SourcePrefab: {fileID: 100100000, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
 --- !u!1 &1983527434
 GameObject:
@@ -53205,7 +53143,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 726051495}
+  modelSkillCtrl: {fileID: 1932139164}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 1525263995}
 --- !u!1 &1994907064
@@ -53377,17 +53315,6 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 3298707511426430515, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
   m_PrefabInstance: {fileID: 1767418293}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &1996966721 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 1767418293}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &1999045314
 GameObject:
   m_ObjectHideFlags: 0
@@ -53745,6 +53672,17 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &2027713922 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 683312148, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
+  m_PrefabInstance: {fileID: 3298707511938989913}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19c8ac59fff041a4499ce580bb22de27, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2030440499
 GameObject:
   m_ObjectHideFlags: 0
@@ -54221,17 +54159,6 @@ Transform:
   m_Father: {fileID: 1137940690}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2054183704 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-  m_PrefabInstance: {fileID: 227125717}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: abc6e7a450893034db9eca1e2daed9cb, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &2058478241
 GameObject:
   m_ObjectHideFlags: 0
@@ -55535,7 +55462,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4d0beba353abca74eb8dded3a6ae3836, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  modelSkillCtrl: {fileID: 1141584492}
+  modelSkillCtrl: {fileID: 0}
   skillNameInSlot: {fileID: 0}
   pushToPanelScrollMagic: {fileID: 0}
 --- !u!1 &2143881293
@@ -56779,6 +56706,10 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 56961808}
     m_Modifications:
+    - target: {fileID: 683312148, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
+      propertyPath: scrollMagicSlotItem
+      value: 
+      objectReference: {fileID: 56961811}
     - target: {fileID: 3298707511426430512, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
       propertyPath: m_Name
       value: ScrollMagicModelSkill
@@ -56867,30 +56798,6 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
-    - target: {fileID: 3298707512466494166, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-      propertyPath: m_Sprite
-      value: 
-      objectReference: {fileID: 21300000, guid: 02021e0ed062d6a4a9a4b72f21c5ef76, type: 3}
-    - target: {fileID: 3298707512466494167, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-      propertyPath: m_SizeDelta.x
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 3298707512466494167, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-      propertyPath: m_SizeDelta.y
-      value: 100
-      objectReference: {fileID: 0}
-    - target: {fileID: 3298707512466494167, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 3298707512466494167, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.2
-      objectReference: {fileID: 0}
-    - target: {fileID: 4137220212300843637, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
-      propertyPath: scrollMagicSlotItem
-      value: 
-      objectReference: {fileID: 56961811}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 2913b1be207bb9d4fb0263f235713d81, type: 3}
 --- !u!1001 &3771552759173806424

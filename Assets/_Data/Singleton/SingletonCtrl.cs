@@ -14,6 +14,7 @@ public class SingletonCtrl<T> : MonoBehaviourCtrl where T : MonoBehaviour
         //    return;
         //}
         //Instance = this as T;
+
         if (Instance == null)
         {
             Instance = this as T;

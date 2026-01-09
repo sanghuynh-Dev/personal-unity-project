@@ -57,7 +57,7 @@ public class CharacterSelectUI : MonoBehaviourCtrl
             PlayerPrefs.SetString("SelectedCharacter", characterDataSO.name);
 
             // Go to main game screen
-            SceneManager.LoadScene("GameScreen");
+            SceneManager.LoadScene("GameScene");
         }
     }
 }

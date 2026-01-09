@@ -38,7 +38,6 @@ public class ModelSkillCtrl : MonoBehaviourCtrl
         this.image = transform.Find("Model").GetComponent<Image>();
         Debug.Log(transform.name + ": LoadSpriteRenderer", gameObject);
     }
-
     public virtual void SkillFilter(Transform skillName, SkillCode type)
     {
         if (type == SkillCode.Skills)

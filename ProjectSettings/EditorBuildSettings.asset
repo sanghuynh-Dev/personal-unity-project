@@ -12,9 +12,10 @@ EditorBuildSettings:
     path: Assets/Scenes/CharacterSelectPanel.unity
     guid: 9dfc3fb3838cf54449fe86c3ddd7a1e5
   - enabled: 1
-    path: Assets/Scenes/GameScreen.unity
+    path: Assets/Scenes/GameScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
   - enabled: 1
     path: Assets/Scenes/ShopScene.unity
     guid: 39f8445cdd89caf40a333f05d3dba615
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: c9b9573096a03f44681711f0fccb5327, type: 2}

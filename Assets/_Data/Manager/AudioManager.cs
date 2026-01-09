@@ -7,6 +7,11 @@ public class AudioManager : SingletonCtrl<AudioManager>
 {
     [SerializeField] protected AudioMixer audioMixer;
     public AudioMixer AudioMixer => audioMixer;
+    protected override void Awake()
+    {
+        base.Awake();
+        DontDestroyOnLoad(gameObject);
+    }
 
     protected override void Start()
     {

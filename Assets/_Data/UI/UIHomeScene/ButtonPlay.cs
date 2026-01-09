@@ -8,7 +8,6 @@ public class ButtonPlay : OnClickButtons
 {
     protected override void Onclick()
     {
-        BmgManager.Instance.EnableBMG(true);
         SceneManager.LoadScene("CharacterSelectPanel");
     }
 }

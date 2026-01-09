@@ -8,7 +8,6 @@ public class ButtonShop : OnClickButtons
 {
     protected override void Onclick()
     {
-        BmgManager.Instance.EnableBMG(true);
         SceneManager.LoadScene("ShopScene");
     }
 }
