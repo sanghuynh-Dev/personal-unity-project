@@ -6,11 +6,7 @@ public class BreadFollowPlayer : ItemFollowPlayer
 {
     [SerializeField] protected BreadCtrl breadCtrl;
     public BreadCtrl BreadCtrl => breadCtrl;
-    protected override void OnEnable()
-    {
-        base.OnEnable();
-        this.alreadyAdded = false;
-    }
+   
     protected override void LoadComponents()
     {
         base.LoadComponents();

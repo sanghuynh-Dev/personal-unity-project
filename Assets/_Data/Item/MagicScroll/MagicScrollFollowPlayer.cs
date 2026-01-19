@@ -6,11 +6,6 @@ public class MagicScrollFollowPlayer : ItemFollowPlayer
 {
     [SerializeField] protected MagicScrollCtrl magicScrollCtrl;
     public MagicScrollCtrl MagicScrollCtrl => magicScrollCtrl;
-    protected override void OnEnable()
-    {
-        base.OnEnable();
-        this.alreadyAdded = false;
-    }
     protected override void LoadComponents()
     {
         base.LoadComponents();

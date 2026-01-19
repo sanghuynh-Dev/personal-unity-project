@@ -31,6 +31,7 @@ public class ShockWaveImpact : MonoBehaviourCtrl
             Collider2D[] hits = Physics2D.OverlapCircleAll(transform.position, radius,this.layer);
             foreach (var hit in hits)
             {
+                if (!hit.CompareTag("Player")) continue;
                 float dist = Vector2.Distance(hit.transform.position, transform.position);
                 if (Mathf.Abs(dist - radius) <= 0.1f)
                     this.shockWaveCtrl.ShockWaveDamageSender.Send(hit.transform.parent);

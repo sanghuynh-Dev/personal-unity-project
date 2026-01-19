@@ -8,6 +8,6 @@ public class ButtonRestart : SaveDataWhenRunCompleted
     protected override void Onclick()
     {
         this.SaveData();
-        SceneManager.LoadScene("GameScreen");
+        SceneManager.LoadScene("GameScene");
     }
 }

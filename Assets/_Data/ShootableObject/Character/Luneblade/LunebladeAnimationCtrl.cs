@@ -7,16 +7,16 @@ public class LunebladeAnimationCtrl : AnimChar
     private int comboStep = 0;
     private float lastAttackTime = 0f;
     private float comboDelay = 0.4f;
-    protected override void OnEnable()
-    {
-        base.OnEnable();
-        InputManager.Instance.OnAttack += OnAttack;
-    }
-    protected override void OnDisable()
-    {
-        base.OnDisable();
-        InputManager.Instance.OnAttack -= OnAttack;
-    }
+    //protected override void OnEnable()
+    //{
+    //    base.OnEnable();
+    //    InputManager.Instance.OnAttack += OnAttack;
+    //}
+    //protected override void OnDisable()
+    //{
+    //    base.OnDisable();
+    //    InputManager.Instance.OnAttack -= OnAttack;
+    //}
 
     protected void OnAttack()
     {

@@ -16,7 +16,7 @@ MonoBehaviour:
   itemCode: 1
   listTypes:
   - type: 0
-    experienceNumber: 70
+    experienceNumber: 10
     sprite: {fileID: 21300000, guid: 96a501695c3631546aad1de1a92c24c4, type: 3}
   - type: 1
     experienceNumber: 30

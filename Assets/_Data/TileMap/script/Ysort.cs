@@ -15,7 +15,6 @@ public class Ysort : MonoBehaviourCtrl
         base.LoadComponents();
         this.LoadSprite();
     }
-   
     protected virtual void LoadSprite()
     {
         if (this.sprite != null) return;

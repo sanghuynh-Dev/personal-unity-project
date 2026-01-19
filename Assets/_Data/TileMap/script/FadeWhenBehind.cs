@@ -22,7 +22,6 @@ public class FadeWhenBehind : MonoBehaviourCtrl
         base.LoadComponents();
         this.LoadSprite();
     }
-   
     protected virtual void LoadSprite()
     {
         if (this.sr != null) return;
@@ -30,8 +29,8 @@ public class FadeWhenBehind : MonoBehaviourCtrl
     }
     protected void OnTriggerEnter2D(Collider2D collision)
     {
-        CharImpact charImpact = collision.GetComponent<CharImpact>();
-        if (charImpact == null) return;
+        CharFadeSersor charFadeSersor = collision.transform.parent.GetComponentInChildren<CharFadeSersor>();
+        if (charFadeSersor == null) return;
 
         if (this.anim != null) StopCoroutine(this.FadeToAlpha(fadeAlpha));
 
@@ -40,9 +39,9 @@ public class FadeWhenBehind : MonoBehaviourCtrl
 
     protected void OnTriggerExit2D(Collider2D collision)
     {
-        CharImpact charImpact = collision.GetComponent<CharImpact>();
-        if (charImpact == null) return;
-
+        CharFadeSersor charFadeSersor = collision.transform.parent.GetComponentInChildren<CharFadeSersor>();
+        if (charFadeSersor == null) return;
+        Debug.LogWarning("Not fade");
         if (this.anim != null) StopCoroutine(this.FadeToAlpha(originalAlpha));
         this.anim = StartCoroutine(this.FadeToAlpha(originalAlpha));
     }

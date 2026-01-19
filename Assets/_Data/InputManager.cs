@@ -13,14 +13,14 @@ public class InputManager : SingletonAndUpdate<InputManager>
     [SerializeField] protected float firing;
     public float Firing => firing;
     public event Action EscapeEvent;
-    public event Action OnAttack;
+    //public event Action OnAttack;
     public override void OnUpdate()
     {
         this.GetHotKey();
         //this.GetFiring();
         this.GetMouse();
         this.GetButton();
-        this.GetAttacking();
+        //this.GetAttacking();
     }
     protected virtual void GetHotKey()
     {
@@ -33,11 +33,11 @@ public class InputManager : SingletonAndUpdate<InputManager>
         if (Input.GetKeyDown(KeyCode.Escape))
             EscapeEvent?.Invoke();
     }
-    protected virtual void GetAttacking()
-    {
-        if (Input.GetMouseButtonDown(0))
-            OnAttack?.Invoke();
-    }
+    //protected virtual void GetAttacking()
+    //{
+    //    if (Input.GetMouseButtonDown(0))
+    //        OnAttack?.Invoke();
+    //}
     protected virtual void GetFiring()
     {
         this.firing = Input.GetAxis("Fire1");

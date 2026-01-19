@@ -10,16 +10,7 @@ public abstract class FollowTarget : MonoBehaviourCtrl
     {
         this.Follow();
     }
-    //protected virtual Transform GetPlayer()
-    //{
-    //    Transform holder = GameObject.Find("PlayerHolder").transform;
-    //    foreach (Transform child in holder)
-    //    {
-    //        Transform player = child.transform;
-    //        return player;
-    //    }
-    //    return null;
-    //}
+  
     protected abstract void Follow();
    
 }

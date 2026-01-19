@@ -29,6 +29,10 @@ MonoBehaviour:
     m_Address: BGM_Zachz_Winner_Carpe
     m_ReadOnly: 0
     m_SerializedLabels: []
+  - m_GUID: 9ffd1cd5727c43a44aa6a7c95da98aae
+    m_Address: BGM_Cassette_Tape_Dream_2
+    m_ReadOnly: 0
+    m_SerializedLabels: []
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: c1671276242599f45806651c29673b96, type: 2}
   m_SchemaSet:

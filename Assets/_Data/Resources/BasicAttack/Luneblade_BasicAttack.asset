@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: Luneblade_BasicAttack
   m_EditorClassIdentifier: 
   image: {fileID: -135880048, guid: 45959a25851e5a94f9f2d2c421be3341, type: 3}
+  skillCode: 0
   levelMax: 7
   listUpgrade:
   - objNumber: 0
@@ -20,33 +21,47 @@ MonoBehaviour:
     damage: 0
     noteSkill: 
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 0
     speedlimit: 3
-    damage: 2
-    noteSkill: 
+    damage: 1
+    noteSkill: Increase damage by 10%.
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 0
-    speedlimit: 2
+    speedlimit: 3
     damage: 3
-    noteSkill: 
+    noteSkill: Increase damage by 20%.
     radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 2.5
+    damage: 3
+    noteSkill: Reduce cooldown by 15%.
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 2.5
+    damage: 5
+    noteSkill: Increase damage by 20%.
+    radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 0
     speedlimit: 2
     damage: 5
-    noteSkill: 
+    noteSkill: Reduce cooldown by 15%.
     radius: 0
+    distance: 0
+    percentExp: 0
   - objNumber: 0
-    speedlimit: 2
-    damage: 7
-    noteSkill: 
+    speedlimit: 1.5
+    damage: 9
+    noteSkill: Reduce cooldown by 15% and Increase damage by 40%.
     radius: 0
-  - objNumber: 0
-    speedlimit: 2
-    damage: 10
-    noteSkill: 
-    radius: 0
-  - objNumber: 0
-    speedlimit: 1
-    damage: 10
-    noteSkill: 
-    radius: 0
+    distance: 0
+    percentExp: 0

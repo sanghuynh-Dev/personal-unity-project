@@ -62,7 +62,7 @@ MonoBehaviour:
   - objNumber: 4
     speedlimit: 3
     damage: 18
-    noteSkill: Increases arrow count by 4
+    noteSkill: Increases arrow count by 4.
     radius: 0
     distance: 0
     percentExp: 0

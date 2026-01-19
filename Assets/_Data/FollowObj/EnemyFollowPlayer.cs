@@ -34,8 +34,15 @@ public class EnemyFollowPlayer : FollowTarget
 
         Vector3 objPos = Vector3.MoveTowards(rb.position, target.position, this.speed);
         rb.MovePosition(objPos);
+        this.IncreaseSpeedByTime();
     }
-
+    protected virtual void IncreaseSpeedByTime()
+    {
+        float timer = GameManager.Instance.TimerCtrl.timer;
+        if (timer >= 150f) this.speed = 0.02f;
+        if (timer >= 300f) this.speed = 0.03f;
+        if (timer >= 400f) this.speed = 0.04f;
+    }
     // Check if the enemy is trapped.
     protected virtual bool IsStuck()
     {

@@ -7,7 +7,7 @@ public class MapGenarator : MonoBehaviourCtrl
     [SerializeField] protected List<Transform> allChunks;
     [SerializeField] protected MapSpawner mapSpawner;
     public Transform player;
-    public int chunkSize = 20;
+    public int chunkSize = 21;
 
     private Vector2Int currentChunkCoord = Vector2Int.zero;
     private Dictionary<Vector2Int, GameObject> spawnedChunks = new ();
@@ -19,31 +19,25 @@ public class MapGenarator : MonoBehaviourCtrl
   
     protected override void Start()
     {
-        base.Start();
-       this.CallSpawnChunk(Vector2Int.zero);
+        this.LoadPlayer();
+        this.CallSpawnChunk(Vector2Int.zero);
     }
     void Update()
     {
-        if (this.player == null) return;
         this.PosCalculationPlayer();
     }
-
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadMapSpawner();
         this.LoadListChunk();
-        this.LoadPlayer();
+        //this.LoadPlayer();
     }
-   
+
     protected virtual void LoadPlayer()
     {
-        Transform holder = GameObject.Find("PlayerHolder").transform;
-        foreach(Transform child in holder)
-        {
-            this.player = child.transform;
-        }
-     
+        if (this.player != null) return;
+        this.player = PlayerHolder.Instance.GetObj();
     }
     protected virtual void LoadMapSpawner()
     {
@@ -83,19 +77,19 @@ public class MapGenarator : MonoBehaviourCtrl
     protected virtual void DespawnChunk()
     {
         List<Vector2Int> toRemove = new List<Vector2Int>();
-        foreach (var pair in activeChunks)
+        foreach (var pair in spawnedChunks)
         {
             int dist = Mathf.Abs(pair.Key.x - currentChunkCoord.x) + Mathf.Abs(pair.Key.y - currentChunkCoord.y);
             if (dist > maxDistance)
             {
                 this.mapSpawner.Despawn(pair.Value.transform);
                 toRemove.Add(pair.Key);
-                spawnedChunks.Remove(pair.Key);
+                //spawnedChunks.Remove(pair.Key);
             }
         }
 
         foreach (var key in toRemove)
-            activeChunks.Remove(key);
+            spawnedChunks.Remove(key);
     }
     protected virtual void SpawnChunkAt(Vector2Int coord)
     {
@@ -104,7 +98,7 @@ public class MapGenarator : MonoBehaviourCtrl
         Vector3 pos = new Vector3(coord.x * chunkSize, coord.y * chunkSize, 0);
         Transform instance = this.mapSpawner.Spawn(prefab.name, pos, Quaternion.identity);
         instance.gameObject.SetActive(true);
-        activeChunks.Add(coord, instance.gameObject);
+        //activeChunks.Add(coord, instance.gameObject);
         spawnedChunks.Add(coord, instance.gameObject);
     }
 
@@ -112,21 +106,33 @@ public class MapGenarator : MonoBehaviourCtrl
     {
         List<Transform> candidates = new List<Transform>(this.allChunks);
 
-        foreach( Vector2Int dir in this.directions)
-        {
-            Vector2Int neighborPos = pos + dir;
-            if (this.spawnedChunks.ContainsKey(neighborPos))
+        for (int x = -1; x <= 1; x++)
+            for (int y = -1; y <= 1; y++)
             {
-                GameObject neighbor = this.spawnedChunks[neighborPos];
-                candidates.RemoveAll(c => c.name == neighbor.name);
+                Vector2Int neighborPos = pos + new Vector2Int(x, y);
+                if (this.spawnedChunks.ContainsKey(neighborPos))
+                {
+                    GameObject neighbor = this.spawnedChunks[neighborPos];
+                    candidates.RemoveAll(c => c.name == neighbor.name);
+                }
             }
-        }
+
+       
         if (candidates.Count == 0)
             candidates = new List<Transform>(this.allChunks);
 
         return candidates[Random.Range(0, candidates.Count)];
 
+        //foreach ( Vector2Int dir in this.directions)
+        //{
+        //    Vector2Int neighborPos = pos + dir;
+        //    if (this.spawnedChunks.ContainsKey(neighborPos))
+        //    {
+        //        GameObject neighbor = this.spawnedChunks[neighborPos];
+        //        candidates.RemoveAll(c => c.name == neighbor.name);
+        //    }
+        //}
     }
-   
+
 }
 

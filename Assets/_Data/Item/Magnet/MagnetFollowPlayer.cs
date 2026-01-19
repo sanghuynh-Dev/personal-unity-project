@@ -6,11 +6,6 @@ public class MagnetFollowPlayer : ItemFollowPlayer
 {
     [SerializeField] protected MagnetCtrl magnetCtrl;
     public MagnetCtrl MagnetCtrl => magnetCtrl;
-    protected override void OnEnable()
-    {
-        base.OnEnable();
-        this.alreadyAdded = false;
-    }
     protected override void LoadComponents()
     {
         base.LoadComponents();

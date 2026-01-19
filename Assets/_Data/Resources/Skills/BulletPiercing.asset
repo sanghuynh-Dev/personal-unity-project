@@ -17,51 +17,51 @@ MonoBehaviour:
   levelMax: 7
   listUpgrade:
   - objNumber: 21
-    speedlimit: 5
+    speedlimit: 10
     damage: 7
-    noteSkill: 
+    noteSkill: Every 10 seconds, fire 21 bullets in a circular pattern.
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 21
-    speedlimit: 5
-    damage: 15
-    noteSkill: 
+    speedlimit: 9
+    damage: 7
+    noteSkill: Reduce cooldown by 10%
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 21
+    speedlimit: 9
+    damage: 9
+    noteSkill: Increase damage by 30%
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 25
-    speedlimit: 4
-    damage: 15
-    noteSkill: 
+    speedlimit: 9
+    damage: 9
+    noteSkill: Increase the number of bullets to 25.
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 25
-    speedlimit: 4
-    damage: 20
-    noteSkill: 
+    speedlimit: 9
+    damage: 11
+    noteSkill: Increase damage by 30%
     radius: 0
     distance: 0
     percentExp: 0
-  - objNumber: 29
-    speedlimit: 4
-    damage: 20
-    noteSkill: 
+  - objNumber: 25
+    speedlimit: 8
+    damage: 11
+    noteSkill: Reduce cooldown by 10%
     radius: 0
     distance: 0
     percentExp: 0
-  - objNumber: 29
-    speedlimit: 3
-    damage: 20
-    noteSkill: 
-    radius: 0
-    distance: 0
-    percentExp: 0
-  - objNumber: 35
-    speedlimit: 3
-    damage: 25
-    noteSkill: 
+  - objNumber: 25
+    speedlimit: 7
+    damage: 13
+    noteSkill: Reduce cooldown by 10% and Increase damage by 30%.
     radius: 0
     distance: 0
     percentExp: 0

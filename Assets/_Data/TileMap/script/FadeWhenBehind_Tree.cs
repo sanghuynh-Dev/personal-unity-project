@@ -12,13 +12,11 @@ public class FadeWhenBehind_Tree : FadeWhenBehind
         base.Start();
         this.SetOriginalAlpha();
     }
-
     protected override void LoadComponents()
     {
         base.LoadComponents();
         this.LoadSprites();
     }
-
     public void RegisterTriggerEnter(TriggerPart part)
     {
         if (activeParts.Add(part) && activeParts.Count == 1)

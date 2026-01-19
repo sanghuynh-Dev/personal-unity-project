@@ -67,8 +67,10 @@ public abstract class PushToPanel : MonoBehaviourCtrl
     }
     protected virtual bool CheckSkillstoAdd(Transform nameSkill)
     {
+        if (nameSkill == null) return false;
         foreach (Transform child in PushToPanel.currentSkillsList)
         {
+            if (child == null) continue;
             if (child.name == nameSkill.name) return true;
         }
         return false;

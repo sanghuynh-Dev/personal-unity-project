@@ -20,6 +20,7 @@ public class StonePillarImpact : MonoBehaviourCtrl
 
     protected void OnTriggerEnter2D(Collider2D collision)
     {
+        if (!collision.CompareTag("Player")) return; 
         this.stonePillarCtrl.StonePillarDamageSender.Send(collision.transform.parent);
     }
 }

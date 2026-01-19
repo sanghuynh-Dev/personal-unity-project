@@ -19,49 +19,49 @@ MonoBehaviour:
   - objNumber: 2
     speedlimit: 5
     damage: 7
-    noteSkill: 
+    noteSkill: Throw 2 jade staffs at the enemy.
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 2
     speedlimit: 5
-    damage: 13
-    noteSkill: 
+    damage: 9
+    noteSkill: Increase damage by 30%
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 3
-    speedlimit: 4
-    damage: 13
-    noteSkill: 
+    speedlimit: 4.5
+    damage: 9
+    noteSkill: Reduce cooldown by 10%
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 3
-    speedlimit: 4
-    damage: 15
-    noteSkill: 
+    speedlimit: 4.5
+    damage: 9
+    noteSkill: Increase the number of jade staff to 3.
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 3
+    speedlimit: 4.5
+    damage: 11
+    noteSkill: Increase damage by 30%
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 3
     speedlimit: 3.5
-    damage: 17
-    noteSkill: 
+    damage: 11
+    noteSkill: Reduce cooldown by 10%
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 4
     speedlimit: 3.5
-    damage: 17
-    noteSkill: 
-    radius: 0
-    distance: 0
-    percentExp: 0
-  - objNumber: 4
-    speedlimit: 3
-    damage: 20
-    noteSkill: 
+    damage: 13
+    noteSkill: Increase the number of jade staff to 4 and Increase damage by 30%.
     radius: 0
     distance: 0
     percentExp: 0

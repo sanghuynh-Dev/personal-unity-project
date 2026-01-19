@@ -17,51 +17,51 @@ MonoBehaviour:
   levelMax: 7
   listUpgrade:
   - objNumber: 2
-    speedlimit: 6
+    speedlimit: 10
     damage: 8
-    noteSkill: 
+    noteSkill: Summon 2 magic books that fly around the player.
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 3
-    speedlimit: 6
+    speedlimit: 10
     damage: 8
-    noteSkill: 
+    noteSkill: Increases the number of magic books to 3.
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 3
-    speedlimit: 5
-    damage: 11
-    noteSkill: 
+    speedlimit: 10
+    damage: 10
+    noteSkill: Increase damage by 30%
+    radius: 0
+    distance: 0
+    percentExp: 0
+  - objNumber: 3
+    speedlimit: 9
+    damage: 10
+    noteSkill: Reduce cooldown by 10%
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 4
-    speedlimit: 5
-    damage: 17
-    noteSkill: 
+    speedlimit: 9
+    damage: 10
+    noteSkill: Increases the number of magic books to 4.
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 4
-    speedlimit: 4
-    damage: 20
-    noteSkill: 
+    speedlimit: 8
+    damage: 12
+    noteSkill: Increase damage by 30% and Reduce cooldown by 10%.
     radius: 0
     distance: 0
     percentExp: 0
   - objNumber: 5
-    speedlimit: 4
-    damage: 20
-    noteSkill: 
-    radius: 0
-    distance: 0
-    percentExp: 0
-  - objNumber: 5
-    speedlimit: 3
-    damage: 25
-    noteSkill: 
+    speedlimit: 8
+    damage: 12
+    noteSkill: Increases the number of magic books to 5.
     radius: 0
     distance: 0
     percentExp: 0

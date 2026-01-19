@@ -1,4 +1,4 @@
-using System.Collections;
+﻿using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -10,12 +10,14 @@ public class ItemFollowPlayer : MonoBehaviourCtrl
     [SerializeField] protected float duration = 1f;
     [SerializeField] protected float timePasses = 0f;
     [SerializeField] protected float radius = 0.5f;
+   
     protected bool alreadyAdded = false;
     protected override void OnEnable()
     {
         base.OnEnable();
         //StartCoroutine(this.FollowPlayer());
         this.timePasses = 0f;
+        this.alreadyAdded = false;
     }
     protected virtual void Update()
     {
@@ -38,14 +40,23 @@ public class ItemFollowPlayer : MonoBehaviourCtrl
             float dist = Vector2.Distance(transform.parent.position, this.player.position);
             if (dist <= this.radius)
             {
-                Transform sound = SoundSpawner.Instance.Spawn(transform.parent.name, Vector3.zero, Quaternion.identity);
-                sound.gameObject.SetActive(true);
+                this.PlaySoundSFX();
                 this.Event();
                 this.alreadyAdded = true;
             }
         }
     }
     
+    protected virtual void PlaySoundSFX()
+    {
+        Transform sound = SoundSpawner.Instance.Spawn(transform.parent.name, Vector3.zero, Quaternion.identity);
+
+        if (sound != null)
+        {
+            sound.gameObject.SetActive(true);
+        }
+    }
+
     protected virtual void Event() { }
    
 }

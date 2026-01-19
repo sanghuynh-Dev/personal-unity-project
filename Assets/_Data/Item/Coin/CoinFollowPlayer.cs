@@ -6,11 +6,7 @@ public class CoinFollowPlayer : ItemFollowPlayer
 {
     [SerializeField] protected CoinCtrl coinCtrl;
     public CoinCtrl CoinCtrl => coinCtrl;
-    protected override void OnEnable()
-    {
-        base.OnEnable();
-        this.alreadyAdded = false;
-    }
+   
     protected override void LoadComponents()
     {
         base.LoadComponents();

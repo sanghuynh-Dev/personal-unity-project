@@ -32,7 +32,7 @@ public class UpgradeIndexBasic : UpgradeButtonBase
             case "AddCoin":
                 this.AddCoin();
                 break;
-            case "RecoverHP":
+            case "Meat":
                 this.RecoverHP();
                 break;
         }

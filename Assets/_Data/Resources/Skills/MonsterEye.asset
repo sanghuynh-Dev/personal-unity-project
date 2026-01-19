@@ -19,49 +19,50 @@ MonoBehaviour:
   - objNumber: 0
     speedlimit: 0.75
     damage: 7
-    noteSkill: 
+    noteSkill: Creates an area of effect around the player that affects nearby enemies.
     radius: 3
     distance: 0
     percentExp: 0
   - objNumber: 0
     speedlimit: 0.75
     damage: 11
-    noteSkill: 
+    noteSkill: Increase damage by 30%
+    radius: 3
+    distance: 0
+    percentExp: 0
+  - objNumber: 0
+    speedlimit: 0.75
+    damage: 11
+    noteSkill: Increase Radius by 30%
     radius: 4
     distance: 0
     percentExp: 0
   - objNumber: 0
     speedlimit: 0.75
     damage: 13
-    noteSkill: 
+    noteSkill: Increase damage by 30%
     radius: 4
     distance: 0
     percentExp: 0
   - objNumber: 0
     speedlimit: 0.75
-    damage: 13
-    noteSkill: 
-    radius: 5
+    damage: 15
+    noteSkill: Increase damage by 30%
+    radius: 4
     distance: 0
     percentExp: 0
   - objNumber: 0
     speedlimit: 0.75
-    damage: 16
-    noteSkill: 
+    damage: 15
+    noteSkill: Increase Radius by 30%
     radius: 5
     distance: 0
     percentExp: 0
   - objNumber: 0
-    speedlimit: 0.75
+    speedlimit: 0.5
     damage: 17
-    noteSkill: 
-    radius: 6
-    distance: 0
-    percentExp: 0
-  - objNumber: 0
-    speedlimit: 0.75
-    damage: 20
-    noteSkill: 
-    radius: 7
+    noteSkill: Damage interval reduced from 0.75s to 0.5s and Increase damage by
+      30%.
+    radius: 5
     distance: 0
     percentExp: 0

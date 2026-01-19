@@ -6,11 +6,6 @@ public class ExperienceOrbsFollowPlayer : ItemFollowPlayer
 {
     [SerializeField] protected ExperienceOrbsCtrl experienceOrbsCtrl;
     public ExperienceOrbsCtrl ExperienceOrbsCtrl => experienceOrbsCtrl;
-    protected override void OnEnable()
-    {
-        base.OnEnable();
-        this.alreadyAdded = false;
-    }
     protected override void LoadComponents()
     {
         base.LoadComponents();

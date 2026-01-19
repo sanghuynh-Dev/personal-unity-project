@@ -6,10 +6,9 @@ public class TriggerPart : MonoBehaviourCtrl
 {
     public FadeWhenBehind_Tree parent;
 
-    protected override void LoadComponents()
+    protected override void Start()
     {
-        base.LoadComponents();
-        parent = GetComponentInParent<FadeWhenBehind_Tree>();
+        parent = transform.parent.GetComponent<FadeWhenBehind_Tree>();
     }
 
     private void OnTriggerEnter2D(Collider2D other)
